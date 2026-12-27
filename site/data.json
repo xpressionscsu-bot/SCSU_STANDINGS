@@ -1,0 +1,919 @@
+{
+  "generated_at": "2026-12-27T04:22:07Z",
+  "womens": {
+    "poll": {
+      "source": "https://www.uscho.com/rankings/d-i-womens-poll/",
+      "name": "USCHO.com Division I Women's Poll",
+      "poll_date": "2026-12-14",
+      "week_of": "Week of Dec. 14",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Ohio State",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Ohio State.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Ohio State_2.png",
+          "first_place_votes": 20,
+          "record": "17-1-0",
+          "points": 300,
+          "last_rank": 1
+        },
+        {
+          "rank": 2,
+          "team": "Wisconsin",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin_2.png",
+          "first_place_votes": 0,
+          "record": "18-2-0",
+          "points": 280,
+          "last_rank": 2
+        },
+        {
+          "rank": 3,
+          "team": "Clarkson",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Clarkson.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Clarkson_2.png",
+          "first_place_votes": 0,
+          "record": "19-3-0",
+          "points": 252,
+          "last_rank": 3
+        },
+        {
+          "rank": 4,
+          "team": "Minnesota",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota_2.png",
+          "first_place_votes": 0,
+          "record": "16-4-0",
+          "points": 245,
+          "last_rank": 4
+        },
+        {
+          "rank": 5,
+          "team": "Northeastern",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern_2.png",
+          "first_place_votes": 0,
+          "record": "15-2-2",
+          "points": 222,
+          "last_rank": 5
+        },
+        {
+          "rank": 6,
+          "team": "Connecticut",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Connecticut.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Connecticut_2.png",
+          "first_place_votes": 0,
+          "record": "13-4-3",
+          "points": 194,
+          "last_rank": 6
+        },
+        {
+          "rank": 7,
+          "team": "Penn State",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Penn State.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Penn State_2.png",
+          "first_place_votes": 0,
+          "record": "16-5-0",
+          "points": 176,
+          "last_rank": 8
+        },
+        {
+          "rank": 8,
+          "team": "Quinnipiac",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac_2.png",
+          "first_place_votes": 0,
+          "record": "14-5-1",
+          "points": 154,
+          "last_rank": 9
+        },
+        {
+          "rank": 9,
+          "team": "Princeton",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Princeton.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Princeton_2.png",
+          "first_place_votes": 0,
+          "record": "11-5-0",
+          "points": 146,
+          "last_rank": 7
+        },
+        {
+          "rank": 10,
+          "team": "Minnesota Duluth",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth_2.png",
+          "first_place_votes": 0,
+          "record": "10-8-0",
+          "points": 113,
+          "last_rank": 10
+        },
+        {
+          "rank": 11,
+          "team": "Cornell",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Cornell.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Cornell_2.png",
+          "first_place_votes": 0,
+          "record": "8-6-2",
+          "points": 102,
+          "last_rank": 11
+        },
+        {
+          "rank": 12,
+          "team": "Yale",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Yale.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Yale_2.png",
+          "first_place_votes": 0,
+          "record": "8-4-2",
+          "points": 82,
+          "last_rank": 12
+        },
+        {
+          "rank": 13,
+          "team": "Mercyhurst",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Mercyhurst.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Mercyhurst_2.png",
+          "first_place_votes": 0,
+          "record": "14-5-3",
+          "points": 58,
+          "last_rank": 13
+        },
+        {
+          "rank": 14,
+          "team": "Brown",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Brown.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Brown_2.png",
+          "first_place_votes": 0,
+          "record": "10-4-1",
+          "points": 32,
+          "last_rank": 15
+        },
+        {
+          "rank": 15,
+          "team": "Colgate",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colgate.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colgate_2.png",
+          "first_place_votes": 0,
+          "record": "10-9-0",
+          "points": 29,
+          "last_rank": 14
+        }
+      ],
+      "status": "ok",
+      "updated_at": "2026-12-27T04:22:03+00:00"
+    },
+    "standings": {
+      "source": "https://wcha.com/standings.aspx?standings=7&path=whockey",
+      "name": "WCHA Women's Standings",
+      "season": "2026-27",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Ohio State",
+          "conference": {
+            "gp": 14,
+            "pts": 39,
+            "pt_pct": 0.929,
+            "w": 13,
+            "l": 1,
+            "t": 0,
+            "ow": 0,
+            "ol": 0,
+            "sow": 0,
+            "gf": 62,
+            "ga": 31,
+            "combined": "13-1-0 (0-0-0)",
+            "gf_ga": "62-31"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 17,
+            "l": 1,
+            "t": 0,
+            "gf": 77,
+            "ga": 33,
+            "combined": "17-1-0",
+            "gf_ga": "77-33"
+          }
+        },
+        {
+          "rank": 2,
+          "team": "Wisconsin",
+          "conference": {
+            "gp": 14,
+            "pts": 36,
+            "pt_pct": 0.857,
+            "w": 12,
+            "l": 2,
+            "t": 0,
+            "ow": 0,
+            "ol": 0,
+            "sow": 0,
+            "gf": 76,
+            "ga": 24,
+            "combined": "12-2-0 (0-0-0)",
+            "gf_ga": "76-24"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 18,
+            "l": 2,
+            "t": 0,
+            "gf": 115,
+            "ga": 28,
+            "combined": "18-2-0",
+            "gf_ga": "115-28"
+          }
+        },
+        {
+          "rank": 3,
+          "team": "Minnesota",
+          "conference": {
+            "gp": 14,
+            "pts": 32,
+            "pt_pct": 0.762,
+            "w": 11,
+            "l": 3,
+            "t": 0,
+            "ow": 1,
+            "ol": 0,
+            "sow": 0,
+            "gf": 56,
+            "ga": 34,
+            "combined": "11-3-0 (1-0-0)",
+            "gf_ga": "56-34"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 16,
+            "l": 4,
+            "t": 0,
+            "gf": 83,
+            "ga": 42,
+            "combined": "16-4-0",
+            "gf_ga": "83-42"
+          }
+        },
+        {
+          "rank": 4,
+          "team": "Minnesota Duluth",
+          "conference": {
+            "gp": 14,
+            "pts": 22,
+            "pt_pct": 0.524,
+            "w": 7,
+            "l": 7,
+            "t": 0,
+            "ow": 0,
+            "ol": 1,
+            "sow": 0,
+            "gf": 40,
+            "ga": 28,
+            "combined": "7-7-0 (0-1-0)",
+            "gf_ga": "40-28"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 10,
+            "l": 8,
+            "t": 0,
+            "gf": 49,
+            "ga": 33,
+            "combined": "10-8-0",
+            "gf_ga": "49-33"
+          }
+        },
+        {
+          "rank": 5,
+          "team": "St. Cloud State",
+          "conference": {
+            "gp": 14,
+            "pts": 17,
+            "pt_pct": 0.405,
+            "w": 6,
+            "l": 8,
+            "t": 0,
+            "ow": 1,
+            "ol": 0,
+            "sow": 0,
+            "gf": 24,
+            "ga": 42,
+            "combined": "6-8-0 (1-0-0)",
+            "gf_ga": "24-42"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 8,
+            "l": 12,
+            "t": 0,
+            "gf": 40,
+            "ga": 59,
+            "combined": "8-12-0",
+            "gf_ga": "40-59"
+          }
+        },
+        {
+          "rank": 6,
+          "team": "St. Thomas",
+          "conference": {
+            "gp": 14,
+            "pts": 11,
+            "pt_pct": 0.262,
+            "w": 3,
+            "l": 11,
+            "t": 0,
+            "ow": 0,
+            "ol": 2,
+            "sow": 0,
+            "gf": 25,
+            "ga": 46,
+            "combined": "3-11-0 (0-2-0)",
+            "gf_ga": "25-46"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 7,
+            "l": 11,
+            "t": 0,
+            "gf": 40,
+            "ga": 49,
+            "combined": "7-11-0",
+            "gf_ga": "40-49"
+          }
+        },
+        {
+          "rank": 7,
+          "team": "Minnesota State",
+          "conference": {
+            "gp": 14,
+            "pts": 6,
+            "pt_pct": 0.143,
+            "w": 2,
+            "l": 12,
+            "t": 0,
+            "ow": 0,
+            "ol": 0,
+            "sow": 0,
+            "gf": 21,
+            "ga": 59,
+            "combined": "2-12-0 (0-0-0)",
+            "gf_ga": "21-59"
+          },
+          "overall": {
+            "gp": 19,
+            "w": 6,
+            "l": 12,
+            "t": 1,
+            "gf": 41,
+            "ga": 70,
+            "combined": "6-12-1",
+            "gf_ga": "41-70"
+          }
+        },
+        {
+          "rank": 8,
+          "team": "Bemidji State",
+          "conference": {
+            "gp": 14,
+            "pts": 5,
+            "pt_pct": 0.119,
+            "w": 2,
+            "l": 12,
+            "t": 0,
+            "ow": 1,
+            "ol": 0,
+            "sow": 0,
+            "gf": 20,
+            "ga": 60,
+            "combined": "2-12-0 (1-0-0)",
+            "gf_ga": "20-60"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 4,
+            "l": 14,
+            "t": 0,
+            "gf": 31,
+            "ga": 71,
+            "combined": "4-14-0",
+            "gf_ga": "31-71"
+          }
+        }
+      ],
+      "status": "ok",
+      "updated_at": "2026-12-27T04:22:04+00:00"
+    },
+    "generated_at": "2026-12-27T04:22:04+00:00"
+  },
+  "mens": {
+    "poll": {
+      "source": "https://www.uscho.com/rankings/d-i-mens-poll/",
+      "name": "USCHO.com Division I Men's Poll",
+      "poll_date": "2026-12-14",
+      "week_of": "Week of Dec. 14",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Providence",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Providence_2.png",
+          "first_place_votes": 32,
+          "record": "14-2-0",
+          "points": 967,
+          "last_rank": 2
+        },
+        {
+          "rank": 2,
+          "team": "Wisconsin",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Wisconsin_2.png",
+          "first_place_votes": 11,
+          "record": "14-2-2",
+          "points": 927,
+          "last_rank": 1
+        },
+        {
+          "rank": 3,
+          "team": "Michigan",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan_2.png",
+          "first_place_votes": 3,
+          "record": "13-4-0",
+          "points": 898,
+          "last_rank": 3
+        },
+        {
+          "rank": 4,
+          "team": "Minnesota Duluth",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Minnesota Duluth_2.png",
+          "first_place_votes": 2,
+          "record": "13-4-3",
+          "points": 849,
+          "last_rank": 4
+        },
+        {
+          "rank": 5,
+          "team": "Dartmouth",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Dartmouth.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Dartmouth_2.png",
+          "first_place_votes": 2,
+          "record": "10-1-1",
+          "points": 814,
+          "last_rank": 5
+        },
+        {
+          "rank": 6,
+          "team": "Denver",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Denver.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Denver_2.png",
+          "first_place_votes": 0,
+          "record": "12-5-3",
+          "points": 718,
+          "last_rank": 7
+        },
+        {
+          "rank": 7,
+          "team": "Augustana",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Augustana.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Augustana_2.png",
+          "first_place_votes": 0,
+          "record": "13-2-3",
+          "points": 628,
+          "last_rank": 6
+        },
+        {
+          "rank": 8,
+          "team": "Quinnipiac",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Quinnipiac_2.png",
+          "first_place_votes": 0,
+          "record": "12-4-1",
+          "points": 614,
+          "last_rank": 11
+        },
+        {
+          "rank": 9,
+          "team": "North Dakota",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\North Dakota_2.png",
+          "first_place_votes": 0,
+          "record": "11-6-2",
+          "points": 581,
+          "last_rank": 8
+        },
+        {
+          "rank": 10,
+          "team": "Omaha",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Omaha.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Omaha_2.png",
+          "first_place_votes": 0,
+          "record": "11-5-2",
+          "points": 558,
+          "last_rank": 14
+        },
+        {
+          "rank": 11,
+          "team": "Michigan State",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan State.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan State_2.png",
+          "first_place_votes": 0,
+          "record": "10-5-1",
+          "points": 511,
+          "last_rank": 9
+        },
+        {
+          "rank": 12,
+          "team": "Western Michigan",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Western Michigan.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Western Michigan_2.png",
+          "first_place_votes": 0,
+          "record": "10-5-2",
+          "points": 483,
+          "last_rank": 10
+        },
+        {
+          "rank": 13,
+          "team": "Merrimack",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Merrimack.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Merrimack_2.png",
+          "first_place_votes": 0,
+          "record": "12-4-2",
+          "points": 424,
+          "last_rank": 15
+        },
+        {
+          "rank": 14,
+          "team": "Miami",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Miami.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Miami_2.png",
+          "first_place_votes": 0,
+          "record": "12-6-0",
+          "points": 367,
+          "last_rank": 13
+        },
+        {
+          "rank": 15,
+          "team": "Michigan Tech",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan Tech.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Michigan Tech_2.png",
+          "first_place_votes": 0,
+          "record": "10-5-3",
+          "points": 257,
+          "last_rank": 12
+        },
+        {
+          "rank": 16,
+          "team": "Boston College",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston College.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston College_2.png",
+          "first_place_votes": 0,
+          "record": "9-6-2",
+          "points": 218,
+          "last_rank": 17
+        },
+        {
+          "rank": 17,
+          "team": "Northeastern",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Northeastern_2.png",
+          "first_place_votes": 0,
+          "record": "9-6-1",
+          "points": 183,
+          "last_rank": 19
+        },
+        {
+          "rank": 18,
+          "team": "Colorado College",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colorado College.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Colorado College_2.png",
+          "first_place_votes": 0,
+          "record": "11-8-1",
+          "points": 162,
+          "last_rank": 18
+        },
+        {
+          "rank": 19,
+          "team": "Army",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Army.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Army_2.png",
+          "first_place_votes": 0,
+          "record": "11-5-0",
+          "points": 105,
+          "last_rank": 16
+        },
+        {
+          "rank": 20,
+          "team": "Boston University",
+          "image_path": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University.png",
+          "image_path_2": "D:\\HOCKEY\\Images\\TEAM COLORS\\Boston University_2.png",
+          "first_place_votes": 0,
+          "record": "10-9-1",
+          "points": 91,
+          "last_rank": 20
+        }
+      ],
+      "status": "ok",
+      "updated_at": "2026-12-27T04:22:06+00:00"
+    },
+    "standings": {
+      "source": "https://nchchockey.com/standings.aspx?path=mhockey",
+      "name": "NCHC Standings",
+      "season": "2026-27",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Minnesota Duluth",
+          "conference": {
+            "gp": 10,
+            "pts": 21,
+            "w": 7,
+            "l": 2,
+            "t": 1,
+            "ow": 1,
+            "ol": 0,
+            "sw": 0,
+            "gf": 31,
+            "ga": 18,
+            "combined": "7-2-1 (1-0-0)",
+            "gf_ga": "31-18"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 13,
+            "l": 4,
+            "t": 3,
+            "win_pct": 0.75,
+            "gf": 70,
+            "ga": 36,
+            "combined": "13-4-3",
+            "gf_ga": "70-36"
+          }
+        },
+        {
+          "rank": 2,
+          "team": "Denver",
+          "conference": {
+            "gp": 10,
+            "pts": 21,
+            "w": 6,
+            "l": 2,
+            "t": 2,
+            "ow": 2,
+            "ol": 2,
+            "sw": 1,
+            "gf": 31,
+            "ga": 18,
+            "combined": "6-2-2 (2-2-1)",
+            "gf_ga": "31-18"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 12,
+            "l": 5,
+            "t": 3,
+            "win_pct": 0.75,
+            "gf": 72,
+            "ga": 43,
+            "combined": "12-5-3",
+            "gf_ga": "72-43"
+          }
+        },
+        {
+          "rank": 3,
+          "team": "North Dakota",
+          "conference": {
+            "gp": 10,
+            "pts": 21,
+            "w": 6,
+            "l": 2,
+            "t": 2,
+            "ow": 1,
+            "ol": 1,
+            "sw": 1,
+            "gf": 31,
+            "ga": 18,
+            "combined": "6-2-2 (1-1-1)",
+            "gf_ga": "31-18"
+          },
+          "overall": {
+            "gp": 19,
+            "w": 11,
+            "l": 6,
+            "t": 2,
+            "win_pct": 0.658,
+            "gf": 66,
+            "ga": 41,
+            "combined": "11-6-2",
+            "gf_ga": "66-41"
+          }
+        },
+        {
+          "rank": 4,
+          "team": "Omaha",
+          "conference": {
+            "gp": 10,
+            "pts": 20,
+            "w": 6,
+            "l": 3,
+            "t": 1,
+            "ow": 0,
+            "ol": 0,
+            "sw": 1,
+            "gf": 30,
+            "ga": 26,
+            "combined": "6-3-1 (0-0-1)",
+            "gf_ga": "30-26"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 11,
+            "l": 5,
+            "t": 2,
+            "win_pct": 0.694,
+            "gf": 59,
+            "ga": 46,
+            "combined": "11-5-2",
+            "gf_ga": "59-46"
+          }
+        },
+        {
+          "rank": 5,
+          "team": "Miami",
+          "conference": {
+            "gp": 10,
+            "pts": 16,
+            "w": 5,
+            "l": 5,
+            "t": 0,
+            "ow": 0,
+            "ol": 1,
+            "sw": 0,
+            "gf": 28,
+            "ga": 29,
+            "combined": "5-5-0 (0-1-0)",
+            "gf_ga": "28-29"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 12,
+            "l": 6,
+            "t": 0,
+            "win_pct": 0.694,
+            "gf": 56,
+            "ga": 40,
+            "combined": "12-6-0",
+            "gf_ga": "56-40"
+          }
+        },
+        {
+          "rank": 6,
+          "team": "Western Michigan",
+          "conference": {
+            "gp": 10,
+            "pts": 14,
+            "w": 4,
+            "l": 4,
+            "t": 2,
+            "ow": 2,
+            "ol": 0,
+            "sw": 2,
+            "gf": 26,
+            "ga": 27,
+            "combined": "4-4-2 (2-0-2)",
+            "gf_ga": "26-27"
+          },
+          "overall": {
+            "gp": 17,
+            "w": 10,
+            "l": 5,
+            "t": 2,
+            "win_pct": 0.647,
+            "gf": 66,
+            "ga": 38,
+            "combined": "10-5-2",
+            "gf_ga": "66-38"
+          }
+        },
+        {
+          "rank": 7,
+          "team": "Colorado College",
+          "conference": {
+            "gp": 10,
+            "pts": 13,
+            "w": 4,
+            "l": 6,
+            "t": 0,
+            "ow": 0,
+            "ol": 1,
+            "sw": 0,
+            "gf": 30,
+            "ga": 31,
+            "combined": "4-6-0 (0-1-0)",
+            "gf_ga": "30-31"
+          },
+          "overall": {
+            "gp": 20,
+            "w": 11,
+            "l": 8,
+            "t": 1,
+            "win_pct": 0.6,
+            "gf": 65,
+            "ga": 45,
+            "combined": "11-8-1",
+            "gf_ga": "65-45"
+          }
+        },
+        {
+          "rank": 8,
+          "team": "St. Thomas",
+          "conference": {
+            "gp": 10,
+            "pts": 10,
+            "w": 3,
+            "l": 6,
+            "t": 1,
+            "ow": 1,
+            "ol": 0,
+            "sw": 1,
+            "gf": 21,
+            "ga": 29,
+            "combined": "3-6-1 (1-0-1)",
+            "gf_ga": "21-29"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 8,
+            "l": 9,
+            "t": 1,
+            "win_pct": 0.472,
+            "gf": 45,
+            "ga": 50,
+            "combined": "8-9-1",
+            "gf_ga": "45-50"
+          }
+        },
+        {
+          "rank": 9,
+          "team": "Arizona State",
+          "conference": {
+            "gp": 10,
+            "pts": 9,
+            "w": 2,
+            "l": 7,
+            "t": 1,
+            "ow": 0,
+            "ol": 2,
+            "sw": 0,
+            "gf": 21,
+            "ga": 32,
+            "combined": "2-7-1 (0-2-0)",
+            "gf_ga": "21-32"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 8,
+            "l": 9,
+            "t": 1,
+            "win_pct": 0.528,
+            "gf": 60,
+            "ga": 64,
+            "combined": "8-9-1",
+            "gf_ga": "60-64"
+          }
+        },
+        {
+          "rank": 10,
+          "team": "St. Cloud State",
+          "conference": {
+            "gp": 10,
+            "pts": 5,
+            "w": 1,
+            "l": 7,
+            "t": 2,
+            "ow": 0,
+            "ol": 0,
+            "sw": 0,
+            "gf": 15,
+            "ga": 36,
+            "combined": "1-7-2 (0-0-0)",
+            "gf_ga": "15-36"
+          },
+          "overall": {
+            "gp": 18,
+            "w": 4,
+            "l": 11,
+            "t": 3,
+            "win_pct": 0.389,
+            "gf": 35,
+            "ga": 58,
+            "combined": "4-11-3",
+            "gf_ga": "35-58"
+          }
+        }
+      ],
+      "status": "ok",
+      "updated_at": "2026-12-27T04:22:07+00:00"
+    },
+    "generated_at": "2026-12-27T04:22:07+00:00"
+  }
+}
