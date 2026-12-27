@@ -162,11 +162,144 @@ def parse_calendar_row(text):
             "sport": name, "sport_key": key, "gender": gender, "final": bool(re.search(r"\bFinal\b", after))}
 
 
+# ---------------------------------------------------------------- calendar API
+# The calendar page loads its events from  /api/v2/Calendar/previews/from/M-D-YYYY/to/M-D-YYYY
+# as [{"date": ..., "events": [{id, date, sport:{title}, opponent..., ...}]}]. Reading that
+# directly gives every game, with no clicking through months.
+
+def _walk(obj):
+    """Yield (lowercase key, value) for every key in a nested JSON object."""
+    stack = [obj]
+    while stack:
+        cur = stack.pop(0)
+        if isinstance(cur, dict):
+            for k, v in cur.items():
+                yield str(k).lower(), v
+                if isinstance(v, (dict, list)):
+                    stack.append(v)
+        elif isinstance(cur, list):
+            stack.extend(x for x in cur if isinstance(x, (dict, list)))
+
+
+def _find(obj, *names):
+    for k, v in _walk(obj):
+        if k in names and v not in (None, "", [], {}):
+            return v
+    return None
+
+
+def _text(v):
+    if isinstance(v, dict):
+        for k in ("title", "name", "displayname", "fullname", "shortname", "school"):
+            for kk, vv in v.items():
+                if str(kk).lower() == k and isinstance(vv, str) and vv.strip():
+                    return clean(vv)
+        return ""
+    return clean(v) if isinstance(v, str) else ""
+
+
+def _home_flag(ev):
+    """True / False / None from whichever home-away field the event carries."""
+    for key in ("locationindicator", "homeaway", "home_away", "athome", "ishome", "home", "atvs", "vsat", "indicator"):
+        v = _find(ev, key)
+        if v is None:
+            continue
+        if isinstance(v, bool):
+            return v
+        s = str(v).strip().lower()
+        if s in ("h", "home", "vs", "vs.", "true", "1"):
+            return True
+        if s in ("a", "away", "at", "false", "0"):
+            return False
+        if s in ("n", "neutral"):
+            return False
+    opp = _find(ev, "opponent")
+    label = (opp.get("title") if isinstance(opp, dict) else opp) or ""
+    low = str(label).strip().lower()
+    if low.startswith("vs"):
+        return True
+    if low.startswith("at "):
+        return False
+    return None
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")
+
+
+def parse_api_event(ev):
+    when = str(ev.get("date") or _find(ev, "startdate", "start") or "")
+    m = re.match(r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}):(\d{2}))?", when)
+    if not m:
+        return None
+    tm = None
+    if m.group(2) and (m.group(2), m.group(3)) != ("00", "00"):
+        h = int(m.group(2))
+        tm = f"{(h % 12) or 12}:{m.group(3)} {'PM' if h >= 12 else 'AM'}"
+    sport = ev.get("sport")
+    sport_name = _text(sport) or clean(str(sport or "")) or "Other"
+    opp = _find(ev, "opponent")
+    opponent = _text(opp) or (clean(opp) if isinstance(opp, str) else "")
+    opponent = re.sub(r"^(vs\.?|at)\s+", "", opponent, flags=re.I).strip()
+    if not opponent:
+        opponent = clean(str(ev.get("name") or ev.get("title") or _find(ev, "eventname") or ""))
+    if not opponent:
+        return None
+    home = _home_flag(ev)
+    loc = _find(ev, "location", "venue", "facility", "site")
+    venue = _text(loc) if isinstance(loc, dict) else clean(loc) if isinstance(loc, str) else ""
+    key = slug(sport_name)
+    name_key = next((v for v in CODES.values() if v[1].lower() == sport_name.lower()), None)
+    if name_key:
+        key = name_key[0]
+    state = str(ev.get("gameStateDisplay") or "")
+    return {"date": m.group(1), "time": tm, "opponent": opponent,
+            "venue": venue or (VENUES.get(key, "") if home else ""),
+            "city": HOME_CITY if home and (venue or VENUES.get(key)) else "",
+            "home": bool(home), "home_known": home is not None,
+            "conference": bool(_find(ev, "isconference", "conference") is True),
+            "sport": sport_name, "sport_key": key,
+            "gender": "women" if "women" in sport_name.lower() else "men" if "men" in sport_name.lower() else "",
+            "final": state.upper() == "GAMECOMPLETE", "id": ev.get("id")}
+
+
+def fetch_api_games(context, base, days=300, chunk=30):
+    """Ask the calendar API for today .. today+days in month-sized pieces."""
+    today = dt.date.today()
+    seen, games, sample, raw = set(), [], [], 0
+    start = today - dt.timedelta(days=3)
+    end = today + dt.timedelta(days=days)
+    while start <= end:
+        stop = min(start + dt.timedelta(days=chunk), end)
+        url = f"{base}/api/v2/Calendar/previews/from/{start.month}-{start.day}-{start.year}/to/{stop.month}-{stop.day}-{stop.year}"
+        try:
+            resp = context.request.get(url, headers={"Accept": "application/json"}, timeout=30000)
+            days_list = resp.json() if resp.ok else []
+        except Exception as exc:
+            print(f"[schedule] calendar API request failed ({url[-40:]}): {exc}", file=sys.stderr)
+            days_list = []
+        for day in days_list if isinstance(days_list, list) else []:
+            for ev in (day or {}).get("events") or []:
+                raw += 1
+                if len(sample) < 2:
+                    sample.append(ev)
+                g = parse_api_event(ev)
+                k = g and (g["id"] or (g["date"], g["sport_key"], g["opponent"]))
+                if g and k not in seen:
+                    seen.add(k)
+                    games.append(g)
+        start = stop + dt.timedelta(days=1)
+    return games, sample, raw
+
+
 def collect_rows(page):
     return page.evaluate(ROWS_JS)
 
 
 MORE_RE = re.compile(r"^\s*(next|›|»|>|(load|show|view|see)\s+more( events| games)?)\s*(month|week)?\s*$", re.I)
+
+
+BASE_FOR_API = [BASE]
 
 
 def scrape_calendar(url, max_clicks=40):
@@ -183,6 +316,18 @@ def scrape_calendar(url, max_clicks=40):
         except Exception:
             pass
         text = page.inner_text("body")
+        try:
+            api_games, sample, raw = fetch_api_games(page.context, BASE_FOR_API[0])
+        except Exception as exc:
+            api_games, sample, raw = [], [], 0
+            print(f"[schedule] calendar API failed: {exc}", file=sys.stderr)
+        print(f"[schedule] calendar API: {raw} events, {len(api_games)} usable")
+        if sample:
+            print("[schedule] SAMPLE API EVENT (paste this if opponents, home/away or venues look wrong):")
+            print(json.dumps(sample[0], indent=1, default=str)[:2500])
+        if api_games:
+            b.close()
+            return api_games, text
         rows += collect_rows(page)
         try:  # the month grid shows only sport codes; the list view carries opponent and time
             lv = page.locator("a, button").filter(has_text=re.compile(r"^\s*list( view)?\s*$", re.I))
@@ -279,6 +424,7 @@ def main():
     except ValueError:
         old = {}
     url = f"{a.base}/calendar"
+    BASE_FOR_API[0] = a.base
     try:
         if a.rows_file:
             rows, text = json.loads(Path(a.rows_file).read_text()), ""
@@ -286,6 +432,9 @@ def main():
             rows, text = scrape_calendar(url)
         games, seen = [], set()
         for r in rows:
+            if isinstance(r, dict):          # already parsed from the calendar API
+                games.append(r)
+                continue
             g = parse_calendar_row(r)
             k = g and (g["date"], g["sport_key"], g["opponent"], g["time"])
             if g and k not in seen:
@@ -305,6 +454,12 @@ def main():
             out.write_text(json.dumps(old, indent=2, ensure_ascii=False) + "\n")
         return 1
 
+    unknown = sum(1 for g in games if g.get("home_known") is False)
+    if unknown:
+        print(f"[schedule] WARNING: {unknown} events had no readable home/away field and are treated as away")
+    for g in games:
+        g.pop("home_known", None)
+        g.pop("id", None)
     games.sort(key=lambda g: (g["date"], g["time"] or "", g["sport"]))
     by = {}
     for g in games:
