@@ -183,6 +183,36 @@ def scrape_calendar(url, max_clicks=40):
                     break
             else:
                 idle = 0
+        # Still short of what a season should hold? Try asking the calendar for later months directly.
+        # Several address styles are tried; the first one that yields new events is reused and logged.
+        have = set(rows)
+        dates = [d for d in (DATE_RE.search(r) for r in have) if d]
+        last = max((dt.date(2000 + int(d.group(3)), int(d.group(1)), int(d.group(2))) for d in dates), default=None)
+        horizon = dt.date.today() + dt.timedelta(days=75)
+        if last is None or last < horizon:
+            styles = [
+                "{u}?date={m}/1/{y}", "{u}?date={m}%2F1%2F{y}&vtype=list", "{u}?vtype=month&date={m}/1/{y}",
+                "{u}?vtype=list&date={m}/1/{y}", "{u}?month={m}&year={y}", "{u}?date={y}-{m:02d}-01",
+            ]
+            good = None
+            cur = (last or dt.date.today()).replace(day=1)
+            for _ in range(6):
+                cur = (cur + dt.timedelta(days=32)).replace(day=1)
+                for style in ([good] if good else styles):
+                    link = style.format(u=url, m=cur.month, y=cur.year)
+                    try:
+                        page.goto(link, wait_until="domcontentloaded", timeout=45000)
+                        page.wait_for_timeout(2500)
+                        new_rows = [r for r in collect_rows(page) if r not in have]
+                    except Exception:
+                        new_rows = []
+                    if new_rows:
+                        if not good:
+                            good = style
+                            print(f"[schedule] later months load with: {style.replace('{u}', url)}")
+                        rows += new_rows
+                        have.update(new_rows)
+                        break
         b.close()
     return rows, text
 
