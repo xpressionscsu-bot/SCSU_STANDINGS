@@ -106,15 +106,22 @@ ROWS_JS = """() => {
 DIAG_JS = """() => {
   const out = [];
   out.push('TITLE: ' + document.title);
-  const ctl = [];
-  document.querySelectorAll('a, button, [role=button]').forEach(e => {
-    const s = ((e.innerText || '') + ' | ' + (e.getAttribute('aria-label') || '') + ' | ' + (e.getAttribute('href') || '')).replace(/\\s+/g, ' ').trim();
-    if (s.length > 4 && s.length < 140 && ctl.length < 60 && !ctl.includes(s)) ctl.push(s);
-  });
-  out.push('CONTROLS:\\n' + ctl.join('\\n'));
-  const hit = [...document.querySelectorAll('*')].find(e => e.children.length === 0 && /^\\s*(MHOCKEY|WHOCKEY|MBB|WBB)\\s*$/.test(e.textContent || ''));
-  if (hit) { let n = hit; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; out.push('EVENT HTML:\\n' + n.outerHTML.slice(0, 2500)); }
-  out.push('BODY TEXT:\\n' + (document.body.innerText || '').slice(0, 1500));
+  const txt = e => (e.innerText || e.textContent || '').replace(/\\s+/g, ' ').trim();
+  // 1) the month grid: find a day cell that lists events and print its HTML
+  const leaf = [...document.querySelectorAll('*')].filter(e => e.children.length === 0 && /^\\s*(MHOCKEY|WHOCKEY|MBB|WBB|WREST)\\s*$/.test(e.textContent || ''));
+  out.push('SPORT-CODE LEAVES FOUND: ' + leaf.length);
+  const inGrid = leaf.filter(e => !e.closest('.swiper, .c-scoreboard__item'));
+  out.push('OF THOSE OUTSIDE THE SCOREBOARD CAROUSEL: ' + inGrid.length);
+  const hit = inGrid[0];
+  if (hit) {
+    let n = hit;
+    for (let i = 0; i < 8 && n.parentElement; i++) { n = n.parentElement; if (/event/i.test(txt(n)) && txt(n).length < 200) break; }
+    out.push('DAY CELL HTML:\\n' + n.outerHTML.slice(0, 3500));
+  }
+  // 2) the month navigation arrows
+  const nav = [...document.querySelectorAll('a, button, [role=button]')].filter(e => /[«»‹›<>]|prev|next/i.test(txt(e) + ' ' + (e.getAttribute('aria-label') || '')) && txt(e).length < 30);
+  out.push('NAV CONTROLS:\\n' + nav.slice(0, 8).map(e => e.outerHTML.slice(0, 300)).join('\\n'));
+  out.push('VISIBLE TEXT AROUND THE GRID: ' + (document.body.innerText || '').split('\\n').filter(s => /20\\d\\d|Events?|Sun|Mon|List|Grid|View/.test(s)).slice(0, 25).join(' | '));
   return out.join('\\n\\n');
 }"""
 
@@ -240,11 +247,20 @@ def scrape_calendar(url, max_clicks=40):
                         break
         if os.environ.get("SCHEDULE_DIAG", "1") == "1" and (last is None or last < horizon):
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=45000)
-                page.wait_for_timeout(2500)
-                diag = page.evaluate(DIAG_JS)
-                print("[schedule] DIAGNOSTIC (paste this if later months are missing)", file=sys.stderr)
-                print(diag[:6000], file=sys.stderr)
+                dpage = page.context.new_page()
+                seen_json = []
+                dpage.on("response", lambda r: seen_json.append(r) if "json" in (r.headers.get("content-type", "")) else None)
+                dpage.goto(url, wait_until="domcontentloaded", timeout=45000)
+                dpage.wait_for_timeout(6000)
+                print("[schedule] DIAGNOSTIC (paste everything from here to the end of this step)", file=sys.stderr)
+                print(dpage.evaluate(DIAG_JS)[:7000], file=sys.stderr)
+                print("\nJSON RESPONSES THE PAGE LOADED:", file=sys.stderr)
+                for r in seen_json[:25]:
+                    try:
+                        body = r.text()
+                    except Exception:
+                        body = ""
+                    print(f"- {r.status} {r.url[:200]}  ({len(body)} bytes)  {body[:300]!r}", file=sys.stderr)
             except Exception as exc:
                 print(f"[schedule] diagnostic failed: {exc}", file=sys.stderr)
         b.close()
