@@ -142,8 +142,12 @@ def collect_rows(page):
     return page.evaluate(ROWS_JS)
 
 
-def scrape_calendar(url, max_pages=8):
-    """Open the composite calendar, then keep clicking a Next control (if there is one)."""
+MORE_RE = re.compile(r"^\s*(next|›|»|>|(load|show|view|see)\s+more( events| games)?)\s*(month|week)?\s*$", re.I)
+
+
+def scrape_calendar(url, max_clicks=40):
+    """Open the composite calendar and keep going until no more events appear:
+    scroll to the bottom (lazy loading) and click any Next / Load more / Show more control."""
     from playwright.sync_api import sync_playwright
     rows, text = [], ""
     with sync_playwright() as p:
@@ -156,21 +160,29 @@ def scrape_calendar(url, max_pages=8):
             pass
         text = page.inner_text("body")
         rows += collect_rows(page)
-        for _ in range(max_pages):
-            nxt = page.locator("a, button").filter(has_text=re.compile(r"^\s*(next|›|»|>)\s*(month|week)?\s*$", re.I))
-            if not nxt.count():
-                nxt = page.locator("[aria-label*='next' i], [title*='next' i]")
-            if not nxt.count():
-                break
+        idle = 0
+        for _ in range(max_clicks):
+            before = len(set(rows))
             try:
-                before = len(rows)
-                nxt.first.click(timeout=5000)
-                page.wait_for_timeout(1500)
-                rows += collect_rows(page)
-                if len(rows) == before:
-                    break
+                page.mouse.wheel(0, 20000)
             except Exception:
-                break
+                pass
+            ctl = page.locator("a, button").filter(has_text=MORE_RE)
+            if not ctl.count():
+                ctl = page.locator("[aria-label*='next' i], [aria-label*='more' i], [title*='next' i]")
+            if ctl.count():
+                try:
+                    ctl.first.click(timeout=5000)
+                except Exception:
+                    pass
+            page.wait_for_timeout(1500)
+            rows += collect_rows(page)
+            if len(set(rows)) == before:
+                idle += 1
+                if idle >= 2 or not ctl.count():
+                    break
+            else:
+                idle = 0
         b.close()
     return rows, text
 
