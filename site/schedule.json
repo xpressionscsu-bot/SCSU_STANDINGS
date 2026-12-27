@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-12-27T05:29:11Z",
+  "source": "https://scsuhuskies.com/calendar",
+  "status": "error",
+  "sports": [
+    {
+      "key": "mens-ice-hockey",
+      "name": "Men's Hockey",
+      "gender": "men",
+      "slug": "mens-ice-hockey",
+      "url": "https://scsuhuskies.com/sports/mens-ice-hockey/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-ice-hockey",
+      "name": "Women's Hockey",
+      "gender": "women",
+      "slug": "womens-ice-hockey",
+      "url": "https://scsuhuskies.com/sports/womens-ice-hockey/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "mens-basketball",
+      "name": "Men's Basketball",
+      "gender": "men",
+      "slug": "mens-basketball",
+      "url": "https://scsuhuskies.com/sports/mens-basketball/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-basketball",
+      "name": "Women's Basketball",
+      "gender": "women",
+      "slug": "womens-basketball",
+      "url": "https://scsuhuskies.com/sports/womens-basketball/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-volleyball",
+      "name": "Volleyball",
+      "gender": "women",
+      "slug": "womens-volleyball",
+      "url": "https://scsuhuskies.com/sports/womens-volleyball/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "wrestling",
+      "name": "Wrestling",
+      "gender": "men",
+      "slug": "wrestling",
+      "url": "https://scsuhuskies.com/sports/wrestling/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "baseball",
+      "name": "Baseball",
+      "gender": "men",
+      "slug": "baseball",
+      "url": "https://scsuhuskies.com/sports/baseball/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "softball",
+      "name": "Softball",
+      "gender": "women",
+      "slug": "softball",
+      "url": "https://scsuhuskies.com/sports/softball/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "mens-soccer",
+      "name": "Men's Soccer",
+      "gender": "men",
+      "slug": "msoccer",
+      "url": "https://scsuhuskies.com/sports/msoccer/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-soccer",
+      "name": "Women's Soccer",
+      "gender": "women",
+      "slug": "womens-soccer",
+      "url": "https://scsuhuskies.com/sports/womens-soccer/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "mens-swimming",
+      "name": "Men's Swim & Dive",
+      "gender": "men",
+      "slug": "swimming-and-diving",
+      "url": "https://scsuhuskies.com/sports/swimming-and-diving/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-swimming",
+      "name": "Women's Swim & Dive",
+      "gender": "women",
+      "slug": "womens-swimming-and-diving",
+      "url": "https://scsuhuskies.com/sports/womens-swimming-and-diving/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-tennis",
+      "name": "Women's Tennis",
+      "gender": "women",
+      "slug": "womens-tennis",
+      "url": "https://scsuhuskies.com/sports/womens-tennis/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-track",
+      "name": "Women's Track & Field",
+      "gender": "women",
+      "slug": "womens-track-and-field",
+      "url": "https://scsuhuskies.com/sports/womens-track-and-field/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "mens-cross-country",
+      "name": "Men's Cross Country",
+      "gender": "men",
+      "slug": "mens-cross-country",
+      "url": "https://scsuhuskies.com/sports/mens-cross-country/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-cross-country",
+      "name": "Women's Cross Country",
+      "gender": "women",
+      "slug": "cross-country",
+      "url": "https://scsuhuskies.com/sports/cross-country/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "mens-golf",
+      "name": "Men's Golf",
+      "gender": "men",
+      "slug": "golf",
+      "url": "https://scsuhuskies.com/sports/golf/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "womens-golf",
+      "name": "Women's Golf",
+      "gender": "women",
+      "slug": "womens-golf",
+      "url": "https://scsuhuskies.com/sports/womens-golf/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    },
+    {
+      "key": "nordic-skiing",
+      "name": "Nordic Skiing",
+      "gender": "women",
+      "slug": "nordic-skiing",
+      "url": "https://scsuhuskies.com/sports/nordic-skiing/schedule",
+      "status": "error",
+      "error": "no games found on the page (the season may not be posted yet)",
+      "games": []
+    }
+  ],
+  "home_games": []
+}
