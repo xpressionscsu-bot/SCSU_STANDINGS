@@ -15,6 +15,7 @@ If it loads but nothing can be parsed, the start of the page text is printed in 
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import sys
 import time
@@ -102,6 +103,22 @@ ROWS_JS = """() => {
 }"""
 
 
+DIAG_JS = """() => {
+  const out = [];
+  out.push('TITLE: ' + document.title);
+  const ctl = [];
+  document.querySelectorAll('a, button, [role=button]').forEach(e => {
+    const s = ((e.innerText || '') + ' | ' + (e.getAttribute('aria-label') || '') + ' | ' + (e.getAttribute('href') || '')).replace(/\\s+/g, ' ').trim();
+    if (s.length > 4 && s.length < 140 && ctl.length < 60 && !ctl.includes(s)) ctl.push(s);
+  });
+  out.push('CONTROLS:\\n' + ctl.join('\\n'));
+  const hit = [...document.querySelectorAll('*')].find(e => e.children.length === 0 && /^\\s*(MHOCKEY|WHOCKEY|MBB|WBB)\\s*$/.test(e.textContent || ''));
+  if (hit) { let n = hit; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; out.push('EVENT HTML:\\n' + n.outerHTML.slice(0, 2500)); }
+  out.push('BODY TEXT:\\n' + (document.body.innerText || '').slice(0, 1500));
+  return out.join('\\n\\n');
+}"""
+
+
 def code_info(code):
     code = code.upper()
     if code in CODES:
@@ -160,6 +177,14 @@ def scrape_calendar(url, max_clicks=40):
             pass
         text = page.inner_text("body")
         rows += collect_rows(page)
+        try:  # the month grid shows only sport codes; the list view carries opponent and time
+            lv = page.locator("a, button").filter(has_text=re.compile(r"^\s*list( view)?\s*$", re.I))
+            if lv.count():
+                lv.first.click(timeout=5000)
+                page.wait_for_timeout(1500)
+                rows += collect_rows(page)
+        except Exception:
+            pass
         idle = 0
         for _ in range(max_clicks):
             before = len(set(rows))
@@ -213,6 +238,15 @@ def scrape_calendar(url, max_clicks=40):
                         rows += new_rows
                         have.update(new_rows)
                         break
+        if os.environ.get("SCHEDULE_DIAG", "1") == "1" and (last is None or last < horizon):
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(2500)
+                diag = page.evaluate(DIAG_JS)
+                print("[schedule] DIAGNOSTIC (paste this if later months are missing)", file=sys.stderr)
+                print(diag[:6000], file=sys.stderr)
+            except Exception as exc:
+                print(f"[schedule] diagnostic failed: {exc}", file=sys.stderr)
         b.close()
     return rows, text
 
