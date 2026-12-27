@@ -69,7 +69,7 @@ section { background: var(--surface); border: 1px solid var(--line); border-radi
   <p class="asof" id="sources"></p>
 </div>
 <script>
-var DATA = null, SPORT = "all", SHOW_PAST = false;
+var DATA = null, SPORT = "all", SHOW_PAST = false, HOME_ONLY = true;
 
 function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -85,9 +85,16 @@ function fmtDay(iso) { return parts(iso).toLocaleDateString("en-US", { weekday: 
 function fmtMonth(iso) { return parts(iso).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }); }
 function fmtStamp(iso) { return iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : ""; }
 
+function pool() {
+  if (HOME_ONLY) return DATA.home_games || [];
+  var all = [];
+  (DATA.sports || []).forEach(function (s) { (s.games || []).forEach(function (g) { all.push(g); }); });
+  return all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.time || "") < (b.time || "") ? -1 : 1; });
+}
+
 function visibleGames() {
   var today = todayCentral();
-  return (DATA.home_games || []).filter(function (g) {
+  return pool().filter(function (g) {
     return (SPORT === "all" || g.sport_key === SPORT) && (SHOW_PAST || g.date >= today);
   });
 }
@@ -95,8 +102,9 @@ function visibleGames() {
 function render() {
   var today = todayCentral(), games = visibleGames();
   var counts = {};
-  (DATA.home_games || []).forEach(function (g) { if (SHOW_PAST || g.date >= today) counts[g.sport_key] = (counts[g.sport_key] || 0) + 1; });
-  var chips = '<button type="button" class="chip" data-sport="all" aria-pressed="' + (SPORT === "all") + '">All sports</button>' +
+  pool().forEach(function (g) { if (SHOW_PAST || g.date >= today) counts[g.sport_key] = (counts[g.sport_key] || 0) + 1; });
+  var chips = '<button type="button" class="chip" data-home="1" aria-pressed="' + HOME_ONLY + '">Home games only</button>' +
+    '<button type="button" class="chip" data-sport="all" aria-pressed="' + (SPORT === "all") + '">All sports</button>' +
     (DATA.sports || []).filter(function (s) { return counts[s.key]; }).map(function (s) {
       return '<button type="button" class="chip" data-sport="' + esc(s.key) + '" aria-pressed="' + (SPORT === s.key) + '">' + esc(s.name) + "</button>";
     }).join("") +
@@ -110,12 +118,12 @@ function render() {
     var where = [g.venue, g.city].filter(Boolean).join(" · ");
     html += '<div class="game' + (g.date < today ? " past" : "") + '"><div class="when">' + esc(fmtDay(g.date)) +
       "<small>" + esc(g.time || "Time TBA") + "</small></div>" +
-      '<div class="what"><span class="sport">' + esc(g.sport) + "</span>vs " + esc(g.opponent) +
+      '<div class="what"><span class="sport">' + esc(g.sport) + "</span>" + (g.home ? "vs " : "at ") + esc(g.opponent) +
       (g.conference ? '<span class="tag">Conf.</span>' : "") + "</div>" +
       (where ? '<div class="where">' + esc(where) + "</div>" : "") + "</div>";
   });
   var stale = (DATA.sports || []).filter(function (s) { return s.status !== "ok"; });
-  if (!html) html = '<div class="empty">No ' + (SHOW_PAST ? "" : "upcoming ") + "home games found" + (SPORT === "all" ? "." : " for this sport.") + "</div>";
+  if (!html) html = '<div class="empty">No ' + (SHOW_PAST ? "" : "upcoming ") + (HOME_ONLY ? "home " : "") + "games found" + (SPORT === "all" ? "." : " for this sport.") + "</div>";
   if (stale.length) {
     html += '<div class="stale">Could not refresh: ' + stale.map(function (s) { return esc(s.name); }).join(", ") +
       ". Showing the last copy that worked, if any.</div>";
@@ -131,6 +139,7 @@ if (typeof document !== "undefined" && typeof module === "undefined") {
     if (!b || !DATA) return;
     if (b.hasAttribute("data-sport")) SPORT = b.getAttribute("data-sport");
     else if (b.hasAttribute("data-past")) SHOW_PAST = !SHOW_PAST;
+    else if (b.hasAttribute("data-home")) { HOME_ONLY = !HOME_ONLY; SPORT = "all"; }
     else return;
     render();
   });
@@ -139,7 +148,7 @@ if (typeof document !== "undefined" && typeof module === "undefined") {
     .then(function (d) {
       DATA = d;
       $("asof").innerHTML = (d.generated_at ? "Updated " + esc(fmtStamp(d.generated_at)) + ". " : "") +
-        'Home games only. <a href="schedule.json">View the JSON</a>.';
+        '<a href="schedule.json">View the JSON</a>.';
       $("sources").innerHTML = d.source ? 'Source: <a href="' + esc(d.source) + '">scsuhuskies.com</a>.' : "";
       $("controls").hidden = false; $("list").hidden = false;
       render();
