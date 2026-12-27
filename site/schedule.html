@@ -53,6 +53,15 @@ section { background: var(--surface); border: 1px solid var(--line); border-radi
 .game .where { color: var(--muted); font-size: 0.88rem; }
 .game.past { opacity: 0.55; }
 .tag { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 0.72rem; letter-spacing: 0.08em; padding: 1px 6px; border-radius: 3px; background: var(--ice); color: var(--surface); margin-left: 6px; vertical-align: 2px; }
+.next { display: flex; flex-direction: column; gap: 10px; }
+.next h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ice); margin: 0; }
+.cards { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.card .sport { color: var(--accent); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.9rem; }
+.card .opp { font-weight: 600; }
+.card .date { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+.card .meta { color: var(--muted); font-size: 0.85rem; }
+.card.none { border-left-color: var(--line); opacity: 0.7; }
 .stale { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 16px; font-size: 0.85rem; }
 .empty { padding: 20px 16px; color: var(--muted); }
 </style>
@@ -64,6 +73,7 @@ section { background: var(--surface); border: 1px solid var(--line); border-radi
     <h1>SCSU Home Games</h1>
     <p class="asof" id="asof">Loading the schedule…</p>
   </header>
+  <div class="next" id="next" hidden></div>
   <div class="controls" id="controls" hidden></div>
   <section id="list" hidden></section>
   <p class="asof" id="sources"></p>
@@ -92,6 +102,25 @@ function pool() {
   return all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.time || "") < (b.time || "") ? -1 : 1; });
 }
 
+function renderNext() {
+  var today = todayCentral(), seen = {}, cards = [];
+  (DATA.home_games || []).forEach(function (g) {
+    if (g.date >= today && !seen[g.sport_key]) { seen[g.sport_key] = g; cards.push(g); }
+  });
+  cards.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.sport < b.sport ? -1 : 1); });
+  var none = (DATA.sports || []).filter(function (s) { return !seen[s.key]; });
+  var html = '<h2>Next home game for each team</h2><div class="cards">' + cards.map(function (g) {
+    var where = [g.venue, g.city].filter(Boolean).join(" · ");
+    return '<div class="card"><span class="sport">' + esc(g.sport) + '</span><span class="date">' + esc(fmtDay(g.date)) +
+      " · " + esc(g.time || "Time TBA") + '</span><span class="opp">vs ' + esc(g.opponent) + "</span>" +
+      (where ? '<span class="meta">' + esc(where) + "</span>" : "") + "</div>";
+  }).join("") + none.map(function (s) {
+    return '<div class="card none"><span class="sport">' + esc(s.name) + '</span><span class="meta">No home games scheduled yet</span></div>';
+  }).join("") + "</div>";
+  $("next").innerHTML = html;
+  $("next").hidden = !(cards.length || none.length);
+}
+
 function visibleGames() {
   var today = todayCentral();
   return pool().filter(function (g) {
@@ -100,6 +129,7 @@ function visibleGames() {
 }
 
 function render() {
+  renderNext();
   var today = todayCentral(), games = visibleGames();
   var counts = {};
   pool().forEach(function (g) { if (SHOW_PAST || g.date >= today) counts[g.sport_key] = (counts[g.sport_key] || 0) + 1; });
