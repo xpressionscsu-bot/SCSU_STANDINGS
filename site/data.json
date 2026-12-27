@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:48:59Z",
+  "generated_at": "2026-12-27T17:08:37Z",
   "womens": {
     "poll": {
       "source": "https://www.uscho.com/rankings/d-i-womens-poll/",
@@ -158,9 +158,8 @@
           "last_rank": 14
         }
       ],
-      "status": "stale",
-      "updated_at": "2026-12-27T04:22:03+00:00",
-      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://www.uscho.com/rankings/d-i-womens-poll/\nCall log:\n  - navigating to \"https://www.uscho.com/rankings/d-i-womens-poll/\", waiting until \"domcontentloaded\"\n"
+      "status": "ok",
+      "updated_at": "2026-12-27T17:08:34+00:00"
     },
     "standings": {
       "source": "https://wcha.com/standings.aspx?standings=7&path=whockey",
@@ -403,7 +402,7 @@
       "status": "ok",
       "updated_at": "2026-12-27T04:22:04+00:00"
     },
-    "generated_at": "2026-12-27T16:48:58+00:00"
+    "generated_at": "2026-12-27T17:08:34+00:00"
   },
   "mens": {
     "poll": {
@@ -613,9 +612,8 @@
           "last_rank": 20
         }
       ],
-      "status": "stale",
-      "updated_at": "2026-12-27T04:22:06+00:00",
-      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://www.uscho.com/rankings/d-i-mens-poll/\nCall log:\n  - navigating to \"https://www.uscho.com/rankings/d-i-mens-poll/\", waiting until \"domcontentloaded\"\n"
+      "status": "ok",
+      "updated_at": "2026-12-27T17:08:37+00:00"
     },
     "standings": {
       "source": "https://nchchockey.com/standings.aspx?path=mhockey",
@@ -916,6 +914,6 @@
       "status": "ok",
       "updated_at": "2026-12-27T04:22:07+00:00"
     },
-    "generated_at": "2026-12-27T16:48:59+00:00"
+    "generated_at": "2026-12-27T17:08:37+00:00"
   }
 }
