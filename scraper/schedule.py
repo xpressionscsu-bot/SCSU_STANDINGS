@@ -409,8 +409,6 @@ def main():
 
     args = parser.parse_args()
 
-    global BASE
-    BASE = args.base.rstrip("/")
 
     output = Path(args.out)
 
