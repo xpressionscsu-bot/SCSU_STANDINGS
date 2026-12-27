@@ -112,7 +112,7 @@ function render() {
       "<small>" + esc(g.time || "Time TBA") + "</small></div>" +
       '<div class="what"><span class="sport">' + esc(g.sport) + "</span>vs " + esc(g.opponent) +
       (g.conference ? '<span class="tag">Conf.</span>' : "") + "</div>" +
-      '<div class="where">' + esc(where || "Venue to be announced") + "</div></div>";
+      (where ? '<div class="where">' + esc(where) + "</div>" : "") + "</div>";
   });
   var stale = (DATA.sports || []).filter(function (s) { return s.status !== "ok"; });
   if (!html) html = '<div class="empty">No ' + (SHOW_PAST ? "" : "upcoming ") + "home games found" + (SPORT === "all" ? "." : " for this sport.") + "</div>";
