@@ -1,11 +1,4 @@
 
-"""SCSU Huskies complete home-game schedule scraper.
-
-Fetches the SCSU athletics calendar and creates site/schedule.json.
-Includes every sport in the sport catalog, even when no upcoming
-home games are currently scheduled.
-"""
-
 import argparse
 import datetime as dt
 import json
@@ -13,45 +6,12 @@ import re
 import sys
 from pathlib import Path
 
+import requests
+
 BASE = "https://scsuhuskies.com"
+SOURCE = BASE + "/calendar"
 
-HOME_CITY = "St. Cloud, Minn."
-
-# Complete sport catalog. Sports without games still appear on the website.
-CODES = {
-    "MHOCKEY": ("mens-ice-hockey", "Men's Hockey", "men"),
-    "WHOCKEY": ("womens-ice-hockey", "Women's Hockey", "women"),
-    "MBB": ("mens-basketball", "Men's Basketball", "men"),
-    "WBB": ("womens-basketball", "Women's Basketball", "women"),
-    "WREST": ("wrestling", "Wrestling", "men"),
-    "WRES": ("wrestling", "Wrestling", "men"),
-    "WRESTLING": ("wrestling", "Wrestling", "men"),
-    "VB": ("volleyball", "Volleyball", "women"),
-    "WVB": ("volleyball", "Volleyball", "women"),
-    "VOLLEYBALL": ("volleyball", "Volleyball", "women"),
-    "SB": ("softball", "Softball", "women"),
-    "SOFT": ("softball", "Softball", "women"),
-    "SOFTBALL": ("softball", "Softball", "women"),
-    "BASE": ("baseball", "Baseball", "men"),
-    "BSB": ("baseball", "Baseball", "men"),
-    "BASEBALL": ("baseball", "Baseball", "men"),
-    "MSOC": ("mens-soccer", "Men's Soccer", "men"),
-    "WSOC": ("womens-soccer", "Women's Soccer", "women"),
-    "MSWIM": ("mens-swimming", "Men's Swim & Dive", "men"),
-    "WSWIM": ("womens-swimming", "Women's Swim & Dive", "women"),
-    "MSD": ("mens-swimming", "Men's Swim & Dive", "men"),
-    "WSD": ("womens-swimming", "Women's Swim & Dive", "women"),
-    "WTEN": ("womens-tennis", "Women's Tennis", "women"),
-    "WTENNIS": ("womens-tennis", "Women's Tennis", "women"),
-    "WTF": ("womens-track", "Women's Track & Field", "women"),
-    "WTRACK": ("womens-track", "Women's Track & Field", "women"),
-    "MXC": ("mens-cross-country", "Men's Cross Country", "men"),
-    "WXC": ("womens-cross-country", "Women's Cross Country", "women"),
-    "MGOLF": ("mens-golf", "Men's Golf", "men"),
-    "WGOLF": ("womens-golf", "Women's Golf", "women"),
-    "NORDIC": ("nordic-skiing", "Nordic Skiing", "women"),
-    "WNORDIC": ("nordic-skiing", "Nordic Skiing", "women"),
-}
+UA = "Mozilla/5.0 (compatible; SCSUHomeSchedule/2.0)"
 
 VENUES = {
     "mens-ice-hockey": "Herb Brooks National Hockey Center",
@@ -62,14 +22,29 @@ VENUES = {
     "wrestling": "Halenbeck Hall",
 }
 
+ALIASES = {
+    "men's hockey": ("mens-ice-hockey", "Men's Hockey", "men"),
+    "women's hockey": ("womens-ice-hockey", "Women's Hockey", "women"),
+    "men's basketball": ("mens-basketball", "Men's Basketball", "men"),
+    "women's basketball": ("womens-basketball", "Women's Basketball", "women"),
+    "wrestling": ("wrestling", "Wrestling", "men"),
+    "volleyball": ("volleyball", "Volleyball", "women"),
+    "softball": ("softball", "Softball", "women"),
+    "baseball": ("baseball", "Baseball", "men"),
+    "men's soccer": ("mens-soccer", "Men's Soccer", "men"),
+    "women's soccer": ("womens-soccer", "Women's Soccer", "women"),
+    "men's swimming": ("mens-swimming", "Men's Swim & Dive", "men"),
+    "women's swimming": ("womens-swimming", "Women's Swim & Dive", "women"),
+    "women's tennis": ("womens-tennis", "Women's Tennis", "women"),
+    "men's golf": ("mens-golf", "Men's Golf", "men"),
+    "women's golf": ("womens-golf", "Women's Golf", "women"),
+}
+
 
 def now_iso():
-    return (
-        dt.datetime.now(dt.timezone.utc)
-        .replace(microsecond=0)
-        .isoformat()
-        .replace("+00:00", "Z")
-    )
+    return dt.datetime.now(dt.timezone.utc).replace(
+        microsecond=0
+    ).isoformat().replace("+00:00", "Z")
 
 
 def clean(value):
@@ -77,127 +52,190 @@ def clean(value):
 
 
 def slug(value):
-    return re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
-
-
-def walk(obj):
-    """Walk every key in a nested API response."""
-    stack = [obj]
-
-    while stack:
-        current = stack.pop(0)
-
-        if isinstance(current, dict):
-            for key, value in current.items():
-                yield str(key).lower(), value
-
-                if isinstance(value, (dict, list)):
-                    stack.append(value)
-
-        elif isinstance(current, list):
-            stack.extend(
-                item for item in current
-                if isinstance(item, (dict, list))
-            )
-
-
-def find_value(obj, *names):
-    for key, value in walk(obj):
-        if key in names and value not in (None, "", [], {}):
-            return value
-
-    return None
+    return re.sub(r"[^a-z0-9]+", "-", clean(value).lower()).strip("-")
 
 
 def text_value(value):
     if isinstance(value, dict):
         for key in (
-            "title", "name", "displayname",
-            "fullname", "shortname", "school"
+            "title", "name", "displayName", "fullName",
+            "shortName", "school", "value"
         ):
-            for k, v in value.items():
-                if str(k).lower() == key and isinstance(v, str):
-                    return clean(v)
-
+            for actual, val in value.items():
+                if actual.lower() == key.lower() and isinstance(val, str):
+                    if val.strip():
+                        return clean(val)
         return ""
 
-    return clean(value) if isinstance(value, str) else ""
+    if isinstance(value, str):
+        return clean(value)
+
+    return ""
+
+
+def find_value(obj, names):
+    if not isinstance(obj, dict):
+        return None
+
+    names = {n.lower() for n in names}
+
+    for key, value in obj.items():
+        if key.lower() in names and value not in (None, "", [], {}):
+            return value
+
+    for value in obj.values():
+        if isinstance(value, dict):
+            result = find_value(value, names)
+            if result is not None:
+                return result
+
+        elif isinstance(value, list):
+            for item in value:
+                if isinstance(item, dict):
+                    result = find_value(item, names)
+                    if result is not None:
+                        return result
+
+    return None
+
+
+def sport_info(value):
+    name = text_value(value) or clean(value) or "Other"
+    normalized = name.lower()
+
+    if normalized in ALIASES:
+        return ALIASES[normalized]
+
+    key = slug(name)
+
+    gender = ""
+    if "women" in normalized:
+        gender = "women"
+    elif "men" in normalized:
+        gender = "men"
+
+    return key, name, gender
+
+
+def parse_date(value):
+    if not value:
+        return None, None
+
+    value = clean(value)
+
+    match = re.search(
+        r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}):(\d{2}))?",
+        value
+    )
+
+    if match:
+        date = match.group(1)
+        time = None
+
+        if match.group(2):
+            hour = int(match.group(2))
+            minute = match.group(3)
+
+            if hour or int(minute):
+                time = (
+                    f"{hour % 12 or 12}:{minute} "
+                    f"{'PM' if hour >= 12 else 'AM'}"
+                )
+
+        return date, time
+
+    formats = [
+        "%m/%d/%Y",
+        "%Y/%m/%d",
+        "%b %d, %Y",
+        "%B %d, %Y",
+    ]
+
+    for fmt in formats:
+        try:
+            parsed = dt.datetime.strptime(value, fmt)
+            return parsed.date().isoformat(), None
+        except ValueError:
+            pass
+
+    return None, None
 
 
 def home_flag(event):
-    """Determine whether an event is home or away."""
+    keys = [
+        "locationIndicator",
+        "homeAway",
+        "home_away",
+        "atHome",
+        "isHome",
+        "home",
+        "atVs",
+        "vsAt",
+        "indicator",
+    ]
 
-    keys = (
-        "locationindicator", "homeaway", "home_away",
-        "athome", "ishome", "home", "atvs",
-        "vsat", "indicator"
-    )
+    value = find_value(event, keys)
 
-    for key in keys:
-        value = find_value(event, key)
+    if isinstance(value, bool):
+        return value
 
-        if value is None:
-            continue
-
-        if isinstance(value, bool):
-            return value
-
-        value = str(value).strip().lower()
+    if value is not None:
+        value = clean(value).lower()
 
         if value in ("h", "home", "vs", "vs.", "true", "1"):
             return True
 
-        if value in ("a", "away", "at", "false", "0", "n", "neutral"):
+        if value in ("a", "away", "at", "false", "0"):
             return False
 
-    opponent = find_value(event, "opponent")
-    label = text_value(opponent).lower()
+        if value in ("n", "neutral"):
+            return False
 
-    if label.startswith("vs"):
+    opponent = find_value(event, ["opponent"])
+
+    opponent = text_value(opponent).lower()
+
+    if opponent.startswith(("vs ", "vs.", "vs")):
         return True
 
-    if label.startswith("at "):
+    if opponent.startswith("at "):
         return False
 
     return None
 
 
 def parse_event(event):
-    """Convert one calendar API event into a schedule game."""
-
-    when = str(
-        event.get("date")
-        or find_value(event, "startdate", "start")
-        or ""
-    )
-
-    match = re.match(
-        r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}):(\d{2}))?",
-        when
-    )
-
-    if not match:
+    if not isinstance(event, dict):
         return None
 
-    date = match.group(1)
-    game_time = None
+    date_value = find_value(
+        event,
+        ["date", "startDate", "start", "eventDate"]
+    )
 
-    if match.group(2) and (match.group(2), match.group(3)) != ("00", "00"):
-        hour = int(match.group(2))
-        minute = match.group(3)
-        game_time = (
-            f"{(hour % 12) or 12}:{minute} "
-            f"{'PM' if hour >= 12 else 'AM'}"
-        )
+    date, time = parse_date(date_value)
 
-    sport_value = event.get("sport")
-    sport_name = text_value(sport_value) or clean(sport_value) or "Other"
+    if not date:
+        return None
 
-    opponent_value = find_value(event, "opponent")
+    sport_value = find_value(
+        event,
+        ["sport", "sportName", "sportTitle"]
+    )
+
+    sport_key, sport_name, gender = sport_info(sport_value)
+
+    opponent_value = find_value(
+        event,
+        ["opponent", "opponentName", "opponentSchool"]
+    )
+
     opponent = text_value(opponent_value)
 
-    if not opponent and isinstance(opponent_value, str):
-        opponent = clean(opponent_value)
+    if not opponent:
+        opponent = text_value(
+            find_value(event, ["eventName", "title", "name"])
+        )
 
     opponent = re.sub(
         r"^(vs\.?|at)\s+",
@@ -207,52 +245,28 @@ def parse_event(event):
     ).strip()
 
     if not opponent:
-        opponent = clean(
-            event.get("name")
-            or event.get("title")
-            or find_value(event, "eventname")
-            or ""
-        )
-
-    if not opponent:
         return None
 
     home = home_flag(event)
 
-    # Match the calendar's sport name to our catalog.
-    sport_match = next(
-        (
-            item for item in dict.fromkeys(CODES.values())
-            if item[1].lower() == sport_name.lower()
-        ),
-        None
-    )
-
-    key = sport_match[0] if sport_match else slug(sport_name)
-
-    gender = (
-        sport_match[2] if sport_match
-        else "women" if "women" in sport_name.lower()
-        else "men" if "men" in sport_name.lower()
-        else ""
-    )
+    if home is None:
+        return None
 
     location = find_value(
-        event, "location", "venue", "facility", "site"
+        event,
+        ["location", "venue", "facility", "site"]
     )
 
     venue = text_value(location)
 
-    if not venue and isinstance(location, str):
-        venue = clean(location)
-
     if home and not venue:
-        venue = VENUES.get(key, "")
+        venue = VENUES.get(sport_key, "")
 
-    city = HOME_CITY if home and venue else ""
+    city = "St. Cloud, Minn." if home else ""
 
     conference_value = find_value(
-        event, "isconference", "conference"
+        event,
+        ["isConference", "conferenceGame"]
     )
 
     conference = (
@@ -260,138 +274,122 @@ def parse_event(event):
         or str(conference_value).lower() == "true"
     )
 
-    state = str(event.get("gameStateDisplay") or "")
+    final_value = find_value(
+        event,
+        ["gameStateDisplay", "status", "gameStatus"]
+    )
+
+    final = "complete" in clean(final_value).lower() or (
+        clean(final_value).lower() == "final"
+    )
 
     return {
         "date": date,
-        "time": game_time,
+        "time": time,
         "opponent": opponent,
         "venue": venue if home else "",
-        "city": city if home else "",
-        "home": bool(home),
+        "city": city,
+        "home": home,
         "conference": conference,
         "sport": sport_name,
-        "sport_key": key,
+        "sport_key": sport_key,
         "gender": gender,
-        "final": state.upper() == "GAMECOMPLETE"
+        "final": final,
     }
 
 
-def fetch_games(context, days=365):
-    """Fetch calendar events using the SCSU calendar API."""
-
+def fetch_games(days=370):
     today = dt.date.today()
     end = today + dt.timedelta(days=days)
 
-    start = today - dt.timedelta(days=3)
-
-    games = []
+    all_events = []
     seen = set()
-    raw_count = 0
 
-    while start <= end:
-        stop = min(start + dt.timedelta(days=29), end)
+    with requests.Session() as session:
+        session.headers.update({
+            "User-Agent": UA,
+            "Accept": "application/json",
+            "Referer": SOURCE,
+        })
 
-        url = (
-            f"{BASE}/api/v2/Calendar/previews/from/"
-            f"{start.month}-{start.day}-{start.year}/to/"
-            f"{stop.month}-{stop.day}-{stop.year}"
-        )
+        start = today - dt.timedelta(days=7)
 
-        print(f"[schedule] Fetching {start} to {stop}")
-
-        response = context.request.get(
-            url,
-            headers={"Accept": "application/json"},
-            timeout=30000
-        )
-
-        if not response.ok:
-            raise RuntimeError(
-                f"Calendar API returned HTTP {response.status}"
+        while start <= end:
+            stop = min(
+                start + dt.timedelta(days=29),
+                end
             )
 
-        data = response.json()
+            url = (
+                f"{BASE}/api/v2/Calendar/previews/from/"
+                f"{start.month}-{start.day}-{start.year}/to/"
+                f"{stop.month}-{stop.day}-{stop.year}"
+            )
 
-        if not isinstance(data, list):
-            raise RuntimeError("Unexpected calendar API response")
+            print(
+                f"[schedule] Fetching {start} to {stop}"
+            )
 
-        for day in data:
-            for event in (day or {}).get("events") or []:
-                raw_count += 1
+            try:
+                response = session.get(url, timeout=40)
+                response.raise_for_status()
+                payload = response.json()
 
-                game = parse_event(event)
-
-                if not game:
-                    continue
-
-                identity = (
-                    game["date"],
-                    game["sport_key"],
-                    game["opponent"],
-                    game["time"]
+            except Exception as exc:
+                print(
+                    f"[schedule] Request failed: {exc}",
+                    file=sys.stderr
                 )
+                start = stop + dt.timedelta(days=1)
+                continue
 
-                if identity not in seen:
-                    seen.add(identity)
-                    games.append(game)
+            if isinstance(payload, list):
+                for day in payload:
+                    if not isinstance(day, dict):
+                        continue
 
-        start = stop + dt.timedelta(days=1)
+                    events = day.get("events", [])
 
-    print(
-        f"[schedule] Found {raw_count} calendar events; "
-        f"{len(games)} usable games."
-    )
+                    if isinstance(events, list):
+                        for event in events:
+                            if not isinstance(event, dict):
+                                continue
 
-    return games
+                            identifier = event.get("id")
 
+                            if identifier is None:
+                                identifier = json.dumps(
+                                    event,
+                                    sort_keys=True,
+                                    default=str
+                                )
 
-def build_sports(games):
-    """Build every sport, including sports with zero games."""
+                            if identifier not in seen:
+                                seen.add(identifier)
+                                all_events.append(event)
 
-    catalog = {}
+            elif isinstance(payload, dict):
+                events = payload.get("events", [])
 
-    # Add all sports before adding games.
-    # This is the important change that makes every team appear.
-    for key, name, gender in dict.fromkeys(CODES.values()):
-        if key not in catalog:
-            catalog[key] = {
-                "key": key,
-                "name": name,
-                "gender": gender,
-                "status": "ok",
-                "games": []
-            }
+                if isinstance(events, list):
+                    for event in events:
+                        if isinstance(event, dict):
+                            identifier = event.get("id")
 
-    # Add discovered games to the matching sport.
-    for game in games:
-        key = game["sport_key"]
+                            if identifier is None:
+                                identifier = json.dumps(
+                                    event,
+                                    sort_keys=True,
+                                    default=str
+                                )
 
-        if key not in catalog:
-            catalog[key] = {
-                "key": key,
-                "name": game["sport"],
-                "gender": game.get("gender", ""),
-                "status": "ok",
-                "games": []
-            }
+                            if identifier not in seen:
+                                seen.add(identifier)
+                                all_events.append(event)
 
-        catalog[key]["games"].append(game)
+            start = stop + dt.timedelta(days=1)
 
-    # Sort games within each sport.
-    for sport in catalog.values():
-        sport["games"].sort(
-            key=lambda g: (
-                g["date"],
-                g.get("time") or ""
-            )
-        )
-
-    # Sort the sport cards alphabetically.
-    return sorted(
-        catalog.values(),
-        key=lambda sport: sport["name"].lower()
-    )
+    return all_events
 
 
 def main():
@@ -407,74 +405,115 @@ def main():
         default=BASE
     )
 
+    parser.add_argument(
+        "--days",
+        type=int,
+        default=370
+    )
+
     args = parser.parse_args()
 
+    global_source = args.base.rstrip("/")
+    global SOURCE
+    SOURCE = global_source + "/calendar"
 
     output = Path(args.out)
 
     try:
-        old = (
-            json.loads(output.read_text(encoding="utf-8"))
-            if output.exists()
-            else {}
-        )
-    except (ValueError, OSError):
+        old = json.loads(output.read_text()) if output.exists() else {}
+    except Exception:
         old = {}
 
     try:
-        from playwright.sync_api import sync_playwright
+        events = fetch_games(args.days)
 
-        with sync_playwright() as playwright:
-            browser = playwright.chromium.launch()
+        print(
+            f"\n[schedule] Found {len(events)} calendar events."
+        )
 
-            context = browser.new_context(
-                user_agent=(
-                    "Mozilla/5.0 "
-                    "(compatible; HockeyBoard/1.0; personal project)"
+        if events:
+            print("\n===== FIRST RAW CALENDAR EVENT =====")
+            print(
+                json.dumps(
+                    events[0],
+                    indent=2,
+                    ensure_ascii=False,
+                    default=str
                 )
             )
+            print("===== END RAW EVENT =====\n")
 
-            # Load the calendar first to establish the site session.
-            page = context.new_page()
+        games = []
+        seen = set()
 
-            page.goto(
-                f"{BASE}/calendar",
-                wait_until="domcontentloaded",
-                timeout=60000
+        for event in events:
+            game = parse_event(event)
+
+            if not game:
+                continue
+
+            key = (
+                game["date"],
+                game["sport_key"],
+                game["opponent"],
+                game["home"],
+                game["time"],
             )
 
-            games = fetch_games(context)
+            if key not in seen:
+                seen.add(key)
+                games.append(game)
 
-            browser.close()
+        print(
+            f"[schedule] Found {len(events)} calendar events; "
+            f"{len(games)} usable games."
+        )
 
         if not games:
-            raise RuntimeError("No games were returned by the calendar")
+            raise ValueError(
+                "No games were returned by the calendar parser."
+            )
 
         games.sort(
-            key=lambda game: (
-                game["date"],
-                game.get("time") or "",
-                game["sport"]
+            key=lambda g: (
+                g["date"],
+                g["time"] or "",
+                g["sport"]
             )
         )
 
-        sports = build_sports(games)
+        by_sport = {}
 
-        home_games = sorted(
-            [game for game in games if game["home"]],
-            key=lambda game: (
-                game["date"],
-                game.get("time") or "",
-                game["sport"]
-            )
-        )
+        for game in games:
+            by_sport.setdefault(
+                game["sport_key"], []
+            ).append(game)
 
-        result = {
+        sports = []
+
+        for key, sport_games in sorted(
+            by_sport.items(),
+            key=lambda item: item[1][0]["sport"]
+        ):
+            sports.append({
+                "key": key,
+                "name": sport_games[0]["sport"],
+                "gender": sport_games[0]["gender"],
+                "status": "ok",
+                "games": sport_games,
+            })
+
+        home_games = [
+            game for game in games
+            if game["home"]
+        ]
+
+        new_data = {
             "generated_at": now_iso(),
-            "source": f"{BASE}/calendar",
+            "source": SOURCE,
             "status": "ok",
             "sports": sports,
-            "home_games": home_games
+            "home_games": home_games,
         }
 
         output.parent.mkdir(
@@ -484,7 +523,7 @@ def main():
 
         output.write_text(
             json.dumps(
-                result,
+                new_data,
                 indent=2,
                 ensure_ascii=False
             ) + "\n",
@@ -492,36 +531,35 @@ def main():
         )
 
         print(
-            f"[schedule] Successfully saved {len(home_games)} home games."
+            f"[schedule] Successfully saved {len(games)} games."
         )
 
         print(
-            f"[schedule] Displaying {len(sports)} sports."
+            f"[schedule] Home games: {len(home_games)}"
         )
 
         for sport in sports:
-            home_count = sum(
+            count = sum(
                 1 for game in sport["games"]
                 if game["home"]
             )
 
             print(
                 f"[schedule] {sport['name']}: "
-                f"{home_count} home games"
+                f"{count} home games"
             )
 
         return 0
 
-    except Exception as error:
+    except Exception as exc:
         print(
-            f"[schedule] ERROR: {error}",
+            f"[schedule] ERROR: {exc}",
             file=sys.stderr
         )
 
-        # Preserve the previous schedule if scraping fails.
         if old.get("sports"):
             old["status"] = "stale"
-            old["error"] = str(error)[:200]
+            old["error"] = str(exc)[:300]
 
             for sport in old["sports"]:
                 sport["status"] = "stale"
@@ -532,12 +570,12 @@ def main():
             )
 
             output.write_text(
-                json.dumps(
-                    old,
-                    indent=2,
-                    ensure_ascii=False
-                ) + "\n",
+                json.dumps(old, indent=2, ensure_ascii=False) + "\n",
                 encoding="utf-8"
+            )
+
+            print(
+                "[schedule] Preserved previous working schedule."
             )
 
         return 1
