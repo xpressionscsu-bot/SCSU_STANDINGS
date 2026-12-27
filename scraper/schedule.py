@@ -1,7 +1,7 @@
 """St. Cloud State home schedule, all sports.
 
-Reads each sport's schedule page on scsuhuskies.com (a Sidearm Sports site) and writes
-site/schedule.json:
+Reads the composite calendar on scsuhuskies.com/calendar (every sport on one page) in a headless
+browser and writes site/schedule.json:
 
   {generated_at, source, status,
    sports: [{key, name, gender, slug, url, status, games: [...]}],
@@ -9,7 +9,8 @@ site/schedule.json:
 
 Each game: {date "YYYY-MM-DD", time "7:07 PM" or null, sport, sport_key, gender, opponent, venue, city, home, conference}
 
-A sport whose page cannot be read keeps its last good games and is marked stale.
+If the calendar cannot be read, the last good file is kept and marked stale.
+If it loads but nothing can be parsed, the start of the page text is printed in the log so the parser can be adjusted.
 """
 import argparse
 import datetime as dt
@@ -24,29 +25,6 @@ from bs4 import BeautifulSoup
 
 BASE = "https://scsuhuskies.com"
 UA = "Mozilla/5.0 (compatible; HockeyBoard/1.0; personal project)"
-
-# (key, display name, gender, URL slug).  Add or remove sports here.
-SPORTS = [
-    ("mens-ice-hockey", "Men's Hockey", "men", "mens-ice-hockey"),
-    ("womens-ice-hockey", "Women's Hockey", "women", "womens-ice-hockey"),
-    ("mens-basketball", "Men's Basketball", "men", "mens-basketball"),
-    ("womens-basketball", "Women's Basketball", "women", "womens-basketball"),
-    ("womens-volleyball", "Volleyball", "women", "womens-volleyball"),
-    ("wrestling", "Wrestling", "men", "wrestling"),
-    ("baseball", "Baseball", "men", "baseball"),
-    ("softball", "Softball", "women", "softball"),
-    ("mens-soccer", "Men's Soccer", "men", "msoccer"),
-    ("womens-soccer", "Women's Soccer", "women", "womens-soccer"),
-    ("mens-swimming", "Men's Swim & Dive", "men", "swimming-and-diving"),
-    ("womens-swimming", "Women's Swim & Dive", "women", "womens-swimming-and-diving"),
-    ("womens-tennis", "Women's Tennis", "women", "womens-tennis"),
-    ("womens-track", "Women's Track & Field", "women", "womens-track-and-field"),
-    ("mens-cross-country", "Men's Cross Country", "men", "mens-cross-country"),
-    ("womens-cross-country", "Women's Cross Country", "women", "cross-country"),
-    ("mens-golf", "Men's Golf", "men", "golf"),
-    ("womens-golf", "Women's Golf", "women", "womens-golf"),
-    ("nordic-skiing", "Nordic Skiing", "women", "nordic-skiing"),
-]
 
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -84,183 +62,175 @@ def parse_time(text):
         return None
     return f"{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}M"
 
+# Calendar codes as scsuhuskies.com prints them -> (key, name, gender). Unknown codes are kept
+# and shown under the code itself, so a sport is never silently dropped.
+CODES = {
+    "MHOCKEY": ("mens-ice-hockey", "Men's Hockey", "men"), "WHOCKEY": ("womens-ice-hockey", "Women's Hockey", "women"),
+    "MBB": ("mens-basketball", "Men's Basketball", "men"), "WBB": ("womens-basketball", "Women's Basketball", "women"),
+    "WREST": ("wrestling", "Wrestling", "men"), "WRES": ("wrestling", "Wrestling", "men"), "WRESTLING": ("wrestling", "Wrestling", "men"),
+    "VB": ("volleyball", "Volleyball", "women"), "WVB": ("volleyball", "Volleyball", "women"), "VOLLEYBALL": ("volleyball", "Volleyball", "women"),
+    "SB": ("softball", "Softball", "women"), "SOFT": ("softball", "Softball", "women"), "SOFTBALL": ("softball", "Softball", "women"),
+    "BASE": ("baseball", "Baseball", "men"), "BSB": ("baseball", "Baseball", "men"), "BASEBALL": ("baseball", "Baseball", "men"),
+    "MSOC": ("mens-soccer", "Men's Soccer", "men"), "WSOC": ("womens-soccer", "Women's Soccer", "women"),
+    "MSWIM": ("mens-swimming", "Men's Swim & Dive", "men"), "WSWIM": ("womens-swimming", "Women's Swim & Dive", "women"),
+    "MSD": ("mens-swimming", "Men's Swim & Dive", "men"), "WSD": ("womens-swimming", "Women's Swim & Dive", "women"),
+    "WTEN": ("womens-tennis", "Women's Tennis", "women"), "WTENNIS": ("womens-tennis", "Women's Tennis", "women"),
+    "WTF": ("womens-track", "Women's Track & Field", "women"), "WTRACK": ("womens-track", "Women's Track & Field", "women"),
+    "MXC": ("mens-cross-country", "Men's Cross Country", "men"), "WXC": ("womens-cross-country", "Women's Cross Country", "women"),
+    "MGOLF": ("mens-golf", "Men's Golf", "men"), "WGOLF": ("womens-golf", "Women's Golf", "women"),
+    "NORDIC": ("nordic-skiing", "Nordic Skiing", "women"), "WNORDIC": ("nordic-skiing", "Nordic Skiing", "women"),
+}
+# Home venue by sport. The calendar page does not print venues, so these are filled in here.
+# Edit freely; a sport that is not listed simply shows no venue.
+VENUES = {
+    "mens-ice-hockey": "Herb Brooks National Hockey Center", "womens-ice-hockey": "Herb Brooks National Hockey Center",
+    "mens-basketball": "Halenbeck Hall", "womens-basketball": "Halenbeck Hall",
+    "volleyball": "Halenbeck Hall", "wrestling": "Halenbeck Hall",
+}
+HOME_CITY = "St. Cloud, Minn."
 
-def parse_html(html, start_year):
-    """Sidearm 'sidearm-schedule-game' list items."""
-    soup = BeautifulSoup(html, "html.parser")
-    games = []
-    for li in soup.select("li.sidearm-schedule-game, div.sidearm-schedule-game"):
-        classes = " ".join(li.get("class", []))
-        date_box = li.select_one(".sidearm-schedule-game-opponent-date")
-        date_txt = clean(date_box.get_text(" ")) if date_box else clean(li.get_text(" "))
-        date = parse_md(date_txt, start_year)
-        if not date:
-            continue
-        name_el = li.select_one(".sidearm-schedule-game-opponent-name")
-        opponent = clean(name_el.get_text(" ")) if name_el else ""
-        if not opponent:
-            continue
-        loc_el = li.select_one(".sidearm-schedule-game-location")
-        parts = [clean(x.get_text(" ")) for x in loc_el.select("span")] if loc_el else []
-        parts = [x for x in parts if x] or ([clean(loc_el.get_text(" "))] if loc_el else [])
-        # Sidearm lists the city first and the arena second
-        venue = parts[-1] if parts else ""
-        city = parts[0] if len(parts) > 1 else ""
-        text_el = li.select_one(".sidearm-schedule-game-opponent-text")
-        marker = clean(text_el.get_text(" ")).lower() if text_el else ""
-        if "sidearm-schedule-home-game" in classes:
-            home = True
-        elif "sidearm-schedule-away-game" in classes or "sidearm-schedule-neutral-game" in classes:
-            home = False
-        else:
-            home = marker.startswith("vs") if marker else None
-        conf = "sidearm-schedule-game-conference" in classes or bool(li.select_one(".sidearm-schedule-game-conference-conference"))
-        games.append({"date": date, "time": parse_time(date_txt), "opponent": opponent,
-                      "venue": venue, "city": city, "home": home, "conference": conf})
-    return games
+DATE_RE = re.compile(r"\b(\d{2})\.(\d{2})\.(\d{2})\b")
 
-
-def _flatten_ld(node):
-    if isinstance(node, list):
-        for n in node:
-            yield from _flatten_ld(n)
-    elif isinstance(node, dict):
-        if "@graph" in node:
-            yield from _flatten_ld(node["@graph"])
-        yield node
+ROWS_JS = """() => {
+  const re = /\\b\\d{2}\\.\\d{2}\\.\\d{2}\\b/g;
+  const count = el => ((el.innerText || '').match(re) || []).length;
+  const one = new Set();
+  for (const el of document.body.querySelectorAll('*')) { if (count(el) === 1) one.add(el); }
+  const rows = [];
+  for (const el of one) { if (!one.has(el.parentElement)) rows.push(el.innerText); }
+  return rows;
+}"""
 
 
-def _name(x):
-    if isinstance(x, dict):
-        return clean(x.get("name", ""))
-    return clean(x) if isinstance(x, str) else ""
+def code_info(code):
+    code = code.upper()
+    if code in CODES:
+        return CODES[code]
+    return (code.lower(), code.title(), "")
 
 
-def parse_jsonld(html):
-    """schema.org SportsEvent blocks, which many Sidearm pages include."""
-    soup = BeautifulSoup(html, "html.parser")
-    games = []
-    for tag in soup.find_all("script", type="application/ld+json"):
-        try:
-            data = json.loads(tag.string or "")
-        except ValueError:
-            continue
-        for ev in _flatten_ld(data):
-            if "Event" not in str(ev.get("@type", "")):
-                continue
-            start = str(ev.get("startDate", ""))
-            m = re.match(r"(\d{4}-\d{2}-\d{2})(?:T(\d{2}):(\d{2}))?", start)
-            if not m:
-                continue
-            tm = None
-            if m.group(2) and (m.group(2), m.group(3)) != ("00", "00"):
-                h = int(m.group(2))
-                tm = f"{(h % 12) or 12}:{m.group(3)} {'PM' if h >= 12 else 'AM'}"
-            home_t, away_t = _name(ev.get("homeTeam")), _name(ev.get("awayTeam"))
-            if not (home_t or away_t):
-                continue
-            home = "cloud" in home_t.lower()
-            opp = away_t if home else home_t
-            loc = ev.get("location")
-            venue, city = _name(loc), ""
-            if isinstance(loc, dict) and isinstance(loc.get("address"), dict):
-                a = loc["address"]
-                city = ", ".join(x for x in (a.get("addressLocality"), a.get("addressRegion")) if x)
-            games.append({"date": m.group(1), "time": tm, "opponent": opp, "venue": venue, "city": city,
-                          "home": home, "conference": False})
-    return games
-
-
-def parse_schedule(html, start_year):
-    games = parse_html(html, start_year)
-    if not games:
-        games = parse_jsonld(html)
-    return games
-
-
-def fetch(url, session):
-    last = None
-    for attempt in range(3):
-        try:
-            r = session.get(url, timeout=30)
-            if r.status_code == 200 and len(r.text) > 2000:
-                return r.text
-            if r.status_code == 404:
-                raise RuntimeError("schedule page not found (HTTP 404)")
-            last = f"HTTP {r.status_code}"
-        except requests.RequestException as exc:
-            last = str(exc)
-        time.sleep(2 * (attempt + 1))
-    return fetch_browser(url, last)
-
-
-def fetch_browser(url, why):
+def parse_calendar_row(text):
+    """One event row of visible text -> game dict, or None."""
+    flat = clean(text.replace("\n", " | "))
+    m = re.search(r"([A-Z][A-Z0-9]{1,11})\W+" + DATE_RE.pattern, flat)
+    if not m:
+        return None
+    code, mm, dd, yy = m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4))
     try:
-        from playwright.sync_api import sync_playwright
-        with sync_playwright() as p:
-            b = p.chromium.launch()
-            page = b.new_context(user_agent=UA).new_page()
-            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        date = dt.date(2000 + yy, mm, dd).isoformat()
+    except ValueError:
+        return None
+    after = flat[m.end():]
+    opp_m = re.search(r"\b(vs\.?|at)\b\s*(?:\|\s*)?([^|]+)", after, re.I)
+    if not opp_m:
+        return None
+    opponent = clean(opp_m.group(2))
+    opponent = re.sub(r"\s+\d+$", "", opponent)                    # trailing score
+    opponent = re.sub(r"^#\d+\s+", "", opponent)                    # ranking prefix
+    opponent = re.sub(r"\s*(Final|Postponed|Cancelled|Canceled).*$", "", opponent, flags=re.I).strip()
+    if not opponent:
+        return None
+    key, name, gender = code_info(code)
+    home = opp_m.group(1).lower().startswith("vs")
+    return {"date": date, "time": parse_time(after), "opponent": opponent,
+            "venue": VENUES.get(key, "") if home else "", "city": HOME_CITY if home and VENUES.get(key) else "",
+            "home": home, "conference": False,
+            "sport": name, "sport_key": key, "gender": gender, "final": bool(re.search(r"\bFinal\b", after))}
+
+
+def collect_rows(page):
+    return page.evaluate(ROWS_JS)
+
+
+def scrape_calendar(url, max_pages=8):
+    """Open the composite calendar, then keep clicking a Next control (if there is one)."""
+    from playwright.sync_api import sync_playwright
+    rows, text = [], ""
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        page = b.new_context(user_agent=UA, viewport={"width": 1300, "height": 900}).new_page()
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_function("() => /\\d{2}\\.\\d{2}\\.\\d{2}/.test(document.body.innerText)", timeout=30000)
+        except Exception:
+            pass
+        text = page.inner_text("body")
+        rows += collect_rows(page)
+        for _ in range(max_pages):
+            nxt = page.locator("a, button").filter(has_text=re.compile(r"^\s*(next|›|»|>)\s*(month|week)?\s*$", re.I))
+            if not nxt.count():
+                nxt = page.locator("[aria-label*='next' i], [title*='next' i]")
+            if not nxt.count():
+                break
             try:
-                page.wait_for_selector(".sidearm-schedule-game, script[type='application/ld+json']", timeout=15000)
+                before = len(rows)
+                nxt.first.click(timeout=5000)
+                page.wait_for_timeout(1500)
+                rows += collect_rows(page)
+                if len(rows) == before:
+                    break
             except Exception:
-                pass
-            html = page.content()
-            b.close()
-            return html
-    except Exception as exc:
-        raise RuntimeError(f"{why}; browser: {exc}")
+                break
+        b.close()
+    return rows, text
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="site/schedule.json")
     ap.add_argument("--base", default=BASE)
-    ap.add_argument("--season", type=int, help="year the season starts (default: this season)")
+    ap.add_argument("--rows-file", help="test hook: JSON list of row texts instead of opening the browser")
     a = ap.parse_args()
     out = Path(a.out)
     try:
         old = json.loads(out.read_text()) if out.exists() else {}
     except ValueError:
         old = {}
-    old_by_key = {s["key"]: s for s in old.get("sports", [])}
-    start_year = a.season or season_start_year()
-    sess = requests.Session()
-    sess.headers["User-Agent"] = UA
+    url = f"{a.base}/calendar"
+    try:
+        if a.rows_file:
+            rows, text = json.loads(Path(a.rows_file).read_text()), ""
+        else:
+            rows, text = scrape_calendar(url)
+        games, seen = [], set()
+        for r in rows:
+            g = parse_calendar_row(r)
+            k = g and (g["date"], g["sport_key"], g["opponent"], g["time"])
+            if g and k not in seen:
+                seen.add(k)
+                games.append(g)
+        if not games:
+            print("[schedule] opened the calendar but found no events. First part of the page text:", file=sys.stderr)
+            print((text or "\n---\n".join(rows))[:3000], file=sys.stderr)
+            raise ValueError("no events could be read from the calendar page")
+    except Exception as exc:
+        print(f"[schedule] {exc}", file=sys.stderr)
+        if old.get("sports"):
+            for s in old["sports"]:
+                s["status"] = "stale"
+            old["status"] = "stale"
+            old["error"] = str(exc)[:200]
+            out.write_text(json.dumps(old, indent=2, ensure_ascii=False) + "\n")
+        return 1
 
-    sports, ok_count = [], 0
-    for key, name, gender, slug in SPORTS:
-        url = f"{a.base}/sports/{slug}/schedule"
-        entry = {"key": key, "name": name, "gender": gender, "slug": slug, "url": url}
-        try:
-            games = parse_schedule(fetch(url, sess), start_year)
-            if not games:
-                raise ValueError("no games found on the page (the season may not be posted yet)")
-            for g in games:
-                g.update(sport=name, sport_key=key, gender=gender)
-            games.sort(key=lambda g: (g["date"], g["time"] or ""))
-            entry.update(status="ok", games=games)
-            ok_count += 1
-            print(f"[schedule] {name}: {len(games)} games, {sum(1 for g in games if g['home'])} home")
-        except Exception as exc:  # keep the last good copy for this sport
-            prev = old_by_key.get(key, {})
-            entry.update(status="stale" if prev.get("games") else "error",
-                         error=str(exc)[:200], games=prev.get("games", []))
-            print(f"[schedule] {name}: {exc}", file=sys.stderr)
-        sports.append(entry)
-
-    home = sorted((g for s in sports for g in s["games"] if g.get("home")),
-                  key=lambda g: (g["date"], g["time"] or "", g["sport"]))
-    new = {"source": f"{a.base}/calendar", "status": "ok" if ok_count else "error",
-           "sports": sports, "home_games": home}
-    prev_core = {k: old.get(k) for k in new}
-    if json.dumps(new, sort_keys=True) != json.dumps(prev_core, sort_keys=True):
+    games.sort(key=lambda g: (g["date"], g["time"] or "", g["sport"]))
+    by = {}
+    for g in games:
+        by.setdefault(g["sport_key"], []).append(g)
+    sports = [{"key": k, "name": v[0]["sport"], "gender": v[0]["gender"], "status": "ok", "games": v}
+              for k, v in sorted(by.items(), key=lambda kv: kv[1][0]["sport"])]
+    home = [g for g in games if g["home"]]
+    print(f"[schedule] {len(games)} events from {games[0]['date']} to {games[-1]['date']}, {len(home)} at home")
+    for s in sports:
+        print(f"[schedule]   {s['name']}: {len(s['games'])} events, {sum(1 for g in s['games'] if g['home'])} home")
+    new = {"source": url, "status": "ok", "sports": sports, "home_games": home}
+    if json.dumps(new, sort_keys=True) != json.dumps({k: old.get(k) for k in new}, sort_keys=True):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"generated_at": now_iso(), **new}, indent=2, ensure_ascii=False) + "\n")
-        print(f"[schedule] wrote {out} ({len(home)} home games)")
+        print(f"[schedule] wrote {out}")
     else:
         print("[schedule] unchanged")
-    return 0 if ok_count else 1
+    return 0
 
 
 if __name__ == "__main__":
