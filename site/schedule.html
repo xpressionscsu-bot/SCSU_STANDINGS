@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>SCSU Home Games</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #f2f5f8; --surface: #ffffff; --fg: #0e1b2b; --muted: #5a6b7e; --line: #d5dde6;
+  --accent: #c8102e; --ice: #1d4f7c; --warn-bg: #fff3d6; --warn-fg: #6b4a00;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+    --accent: #ff4d63; --ice: #7fb3e6; --warn-bg: #3a2e10; --warn-fg: #f2d38a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+  --accent: #ff4d63; --ice: #7fb3e6; --warn-bg: #3a2e10; --warn-fg: #f2d38a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 40px;
+}
+.wrap { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+header { display: flex; flex-direction: column; gap: 6px; border-bottom: 3px solid var(--accent); padding-bottom: 14px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; margin: 0; text-wrap: balance; }
+.asof { color: var(--muted); font-size: 0.9rem; margin: 0; }
+.nav a { font-family: var(--font-display); font-weight: 600; font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; }
+a { color: var(--ice); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 0.9rem var(--font-body); padding: 6px 12px; min-height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ice); border-color: var(--ice); color: var(--surface); }
+.chip.toggle { margin-left: auto; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.month { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ice); padding: 12px 16px 6px; margin: 0; border-top: 1px solid var(--line); }
+.month:first-child { border-top: 0; }
+.game { display: grid; grid-template-columns: 5.5rem 1fr; gap: 2px 14px; padding: 10px 16px; border-top: 1px solid var(--line); }
+.game .when { grid-row: span 2; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.15; }
+.game .when small { display: block; font-family: var(--font-body); font-weight: 500; font-size: 0.85rem; color: var(--muted); }
+.game .what { font-weight: 600; }
+.game .sport { color: var(--accent); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.85rem; margin-right: 8px; }
+.game .where { color: var(--muted); font-size: 0.88rem; }
+.game.past { opacity: 0.55; }
+.tag { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 0.72rem; letter-spacing: 0.08em; padding: 1px 6px; border-radius: 3px; background: var(--ice); color: var(--surface); margin-left: 6px; vertical-align: 2px; }
+.stale { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 16px; font-size: 0.85rem; }
+.empty { padding: 20px 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="nav"><a href="index.html">&larr; Poll &amp; standings</a> &nbsp;·&nbsp; <a href="stats.html">Stats</a></nav>
+    <h1>SCSU Home Games</h1>
+    <p class="asof" id="asof">Loading the schedule…</p>
+  </header>
+  <div class="controls" id="controls" hidden></div>
+  <section id="list" hidden></section>
+  <p class="asof" id="sources"></p>
+</div>
+<script>
+var DATA = null, SPORT = "all", SHOW_PAST = false;
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+  });
+}
+function todayCentral() {
+  var p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  return p; // YYYY-MM-DD
+}
+function parts(iso) { var p = iso.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
+function fmtDay(iso) { return parts(iso).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }); }
+function fmtMonth(iso) { return parts(iso).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }); }
+function fmtStamp(iso) { return iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : ""; }
+
+function visibleGames() {
+  var today = todayCentral();
+  return (DATA.home_games || []).filter(function (g) {
+    return (SPORT === "all" || g.sport_key === SPORT) && (SHOW_PAST || g.date >= today);
+  });
+}
+
+function render() {
+  var today = todayCentral(), games = visibleGames();
+  var counts = {};
+  (DATA.home_games || []).forEach(function (g) { if (SHOW_PAST || g.date >= today) counts[g.sport_key] = (counts[g.sport_key] || 0) + 1; });
+  var chips = '<button type="button" class="chip" data-sport="all" aria-pressed="' + (SPORT === "all") + '">All sports</button>' +
+    (DATA.sports || []).filter(function (s) { return counts[s.key]; }).map(function (s) {
+      return '<button type="button" class="chip" data-sport="' + esc(s.key) + '" aria-pressed="' + (SPORT === s.key) + '">' + esc(s.name) + "</button>";
+    }).join("") +
+    '<button type="button" class="chip toggle" data-past="1" aria-pressed="' + SHOW_PAST + '">Show past games</button>';
+  $("controls").innerHTML = chips;
+
+  var html = "", month = "";
+  games.forEach(function (g) {
+    var m = fmtMonth(g.date);
+    if (m !== month) { month = m; html += '<h2 class="month">' + esc(m) + "</h2>"; }
+    var where = [g.venue, g.city].filter(Boolean).join(" · ");
+    html += '<div class="game' + (g.date < today ? " past" : "") + '"><div class="when">' + esc(fmtDay(g.date)) +
+      "<small>" + esc(g.time || "Time TBA") + "</small></div>" +
+      '<div class="what"><span class="sport">' + esc(g.sport) + "</span>vs " + esc(g.opponent) +
+      (g.conference ? '<span class="tag">Conf.</span>' : "") + "</div>" +
+      '<div class="where">' + esc(where || "Venue to be announced") + "</div></div>";
+  });
+  var stale = (DATA.sports || []).filter(function (s) { return s.status !== "ok"; });
+  if (!html) html = '<div class="empty">No ' + (SHOW_PAST ? "" : "upcoming ") + "home games found" + (SPORT === "all" ? "." : " for this sport.") + "</div>";
+  if (stale.length) {
+    html += '<div class="stale">Could not refresh: ' + stale.map(function (s) { return esc(s.name); }).join(", ") +
+      ". Showing the last copy that worked, if any.</div>";
+  }
+  $("list").innerHTML = html;
+}
+
+function $(id) { return document.getElementById(id); }
+
+if (typeof document !== "undefined" && typeof module === "undefined") {
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button") : null;
+    if (!b || !DATA) return;
+    if (b.hasAttribute("data-sport")) SPORT = b.getAttribute("data-sport");
+    else if (b.hasAttribute("data-past")) SHOW_PAST = !SHOW_PAST;
+    else return;
+    render();
+  });
+  fetch("schedule.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      DATA = d;
+      $("asof").innerHTML = (d.generated_at ? "Updated " + esc(fmtStamp(d.generated_at)) + ". " : "") +
+        'Home games only. <a href="schedule.json">View the JSON</a>.';
+      $("sources").innerHTML = d.source ? 'Source: <a href="' + esc(d.source) + '">scsuhuskies.com</a>.' : "";
+      $("controls").hidden = false; $("list").hidden = false;
+      render();
+    })
+    .catch(function (err) {
+      $("asof").textContent = "The schedule is not available yet. It appears here after the next scheduled update has run (" + err.message + ").";
+    });
+}
+</script>
+</body>
+</html>
