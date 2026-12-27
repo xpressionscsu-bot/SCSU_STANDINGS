@@ -1,13 +1,13 @@
 {
   "generated_at": "2026-12-27T05:56:03Z",
   "source": "https://scsuhuskies.com/calendar",
-  "status": "ok",
+  "status": "stale",
   "sports": [
     {
       "key": "mens-basketball",
       "name": "Men's Basketball",
       "gender": "men",
-      "status": "ok",
+      "status": "stale",
       "games": [
         {
           "date": "2026-12-19",
@@ -54,7 +54,7 @@
       "key": "mens-ice-hockey",
       "name": "Men's Hockey",
       "gender": "men",
-      "status": "ok",
+      "status": "stale",
       "games": [
         {
           "date": "2027-01-01",
@@ -88,7 +88,7 @@
       "key": "womens-basketball",
       "name": "Women's Basketball",
       "gender": "women",
-      "status": "ok",
+      "status": "stale",
       "games": [
         {
           "date": "2026-12-17",
@@ -135,7 +135,7 @@
       "key": "wrestling",
       "name": "Wrestling",
       "gender": "men",
-      "status": "ok",
+      "status": "stale",
       "games": [
         {
           "date": "2026-12-19",
@@ -297,5 +297,6 @@
       "gender": "men",
       "final": false
     }
-  ]
+  ],
+  "error": "No games were returned by the calendar"
 }
