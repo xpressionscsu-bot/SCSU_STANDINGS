@@ -298,5 +298,5 @@
       "final": false
     }
   ],
-  "error": "No games were returned by the calendar"
+  "error": "No games were returned by the calendar parser."
 }
