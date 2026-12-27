@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-27T05:56:03Z",
+  "generated_at": "2026-12-27T20:36:45Z",
   "source": "https://scsuhuskies.com/calendar",
-  "status": "stale",
+  "status": "ok",
   "sports": [
     {
       "key": "mens-basketball",
       "name": "Men's Basketball",
       "gender": "men",
-      "status": "stale",
+      "status": "ok",
       "games": [
         {
           "date": "2026-12-19",
           "time": null,
-          "opponent": "Southwest Minnesota State",
+          "opponent": "#24 Southwest Minnesota State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -54,7 +54,7 @@
       "key": "mens-ice-hockey",
       "name": "Men's Hockey",
       "gender": "men",
-      "status": "stale",
+      "status": "ok",
       "games": [
         {
           "date": "2027-01-01",
@@ -88,7 +88,7 @@
       "key": "womens-basketball",
       "name": "Women's Basketball",
       "gender": "women",
-      "status": "stale",
+      "status": "ok",
       "games": [
         {
           "date": "2026-12-17",
@@ -135,15 +135,15 @@
       "key": "wrestling",
       "name": "Wrestling",
       "gender": "men",
-      "status": "stale",
+      "status": "ok",
       "games": [
         {
           "date": "2026-12-19",
           "time": null,
-          "opponent": "Colorado School of Mines",
-          "venue": "",
-          "city": "",
-          "home": false,
+          "opponent": "#9 Central Missouri",
+          "venue": "Halenbeck Hall",
+          "city": "St. Cloud, Minn.",
+          "home": true,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
@@ -153,10 +153,10 @@
         {
           "date": "2026-12-19",
           "time": null,
-          "opponent": "Central Missouri",
-          "venue": "Halenbeck Hall",
-          "city": "St. Cloud, Minn.",
-          "home": true,
+          "opponent": "Colorado School of Mines",
+          "venue": "",
+          "city": "",
+          "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
@@ -209,7 +209,7 @@
     {
       "date": "2026-12-19",
       "time": null,
-      "opponent": "Southwest Minnesota State",
+      "opponent": "#24 Southwest Minnesota State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -235,7 +235,7 @@
     {
       "date": "2026-12-19",
       "time": null,
-      "opponent": "Central Missouri",
+      "opponent": "#9 Central Missouri",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -297,6 +297,5 @@
       "gender": "men",
       "final": false
     }
-  ],
-  "error": "No games were returned by the calendar parser."
+  ]
 }
