@@ -2457,5 +2457,5 @@
     }
   ],
   "home_games": [],
-  "error": "No usable games were returned by the parser"
+  "error": "No usable games were returned by the parser. The event detail endpoint output is needed."
 }
