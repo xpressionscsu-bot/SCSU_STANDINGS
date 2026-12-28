@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-27T22:50:27Z",
   "source": "https://scsuhuskies.com/calendar",
-  "status": "ok",
+  "status": "stale",
   "sports": [
     {
       "key": "baseball",
@@ -2456,5 +2456,6 @@
       ]
     }
   ],
-  "home_games": []
+  "home_games": [],
+  "error": "No usable games were returned by the parser"
 }
