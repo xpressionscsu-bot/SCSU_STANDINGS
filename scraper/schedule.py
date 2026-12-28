@@ -7,12 +7,14 @@ import re
 import sys
 import time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
 BASE = "https://scsuhuskies.com"
 CALENDAR_URL = f"{BASE}/calendar"
-DEFAULT_DAYS = 90
+DEFAULT_DAYS = 150
+TZ = ZoneInfo("America/Chicago")
 
 UA = (
     "Mozilla/5.0 (compatible; "
@@ -63,6 +65,19 @@ VENUES = {
 
 HOME_CITY = "St. Cloud, Minn."
 
+# Sports where the "opponent" is really a meet / invitational
+MEET_SPORTS = {
+    "mens-swimming", "womens-swimming", "womens-track", "mens-track",
+    "mens-cross-country", "womens-cross-country",
+    "mens-golf", "womens-golf", "nordic-skiing",
+}
+EVENT_RE = re.compile(
+    r"championship|invit|classic|tournament|playoff|regional|duals|"
+    r"quarterfinal|semifinal|first round|final faceoff|\bopen\b|"
+    r"early bird|final four|national|\bncaa\b",
+    re.I,
+)
+
 
 def clean(value):
     if value is None:
@@ -107,6 +122,34 @@ def sport_info(sport):
 
 
 def parse_time(event):
+    t = _parse_time(event)
+    if not t or t.upper() in ("TBD", "TBA", "TBA/TBD"):
+        return "TBD"
+    return t
+
+
+def time_minutes(t):
+    m = re.match(r"(\d{1,2}):(\d{2}) ([AP])M", t or "")
+    if not m:
+        return None
+    h = int(m.group(1)) % 12 + (12 if m.group(3) == "P" else 0)
+    return h * 60 + int(m.group(2))
+
+
+def start_iso(date, t):
+    mins = time_minutes(t)
+    if mins is None:
+        return None
+    d = dt.datetime.fromisoformat(date) + dt.timedelta(minutes=mins)
+    return d.replace(tzinfo=TZ).isoformat()
+
+
+def sort_key(g):
+    m = time_minutes(g["time"])
+    return (g["date"], 9999 if m is None else m, g["sport"])
+
+
+def _parse_time(event):
     value = clean(event.get("time"))
 
     if not value:
@@ -237,9 +280,17 @@ def parse_event(event):
 
     location = clean(event.get("location"))
 
-    city = ""
+    # A "home" game played in another city is a neutral-site event
+    neutral_site = bool(
+        home and location and "cloud" not in location.lower()
+    )
+    if neutral_site:
+        home = False
+
     if home:
         city = location or HOME_CITY
+    else:
+        city = location
 
     state = clean(
         event.get("gameStateDisplay")
@@ -250,9 +301,17 @@ def parse_event(event):
     if final:
         return None
 
+    is_event = key in MEET_SPORTS or bool(EVENT_RE.search(opponent))
+    t = parse_time(event)
+
     return {
         "date": game_date,
-        "time": parse_time(event),
+        "time": t,
+        "start": start_iso(game_date, t),
+        "type": "event" if is_event else "game",
+        "location": (
+            "home" if home else ("neutral" if neutral_site else "away")
+        ),
         "opponent": opponent,
         "venue": venue,
         "city": city,
@@ -298,9 +357,7 @@ def fetch_games(days):
         "Referer": CALENDAR_URL,
     })
 
-    today = dt.datetime.now(
-        dt.timezone.utc
-    ).date()
+    today = dt.datetime.now(TZ).date()
 
     games = []
     seen = set()
@@ -314,13 +371,20 @@ def fetch_games(days):
             file=sys.stderr
         )
 
-        try:
-            events = fetch_day(session, date)
+        events = None
+        last_exc = None
+        for attempt in range(3):
+            try:
+                events = fetch_day(session, date)
+                break
+            except Exception as exc:
+                last_exc = exc
+                time.sleep(1.5 * (attempt + 1))
 
-        except Exception as exc:
+        if events is None:
             raise RuntimeError(
-                f"Calendar API failed for {date}: {exc}"
-            ) from exc
+                f"Calendar API failed for {date}: {last_exc}"
+            ) from last_exc
 
         raw_count += len(events)
 
@@ -345,13 +409,8 @@ def fetch_games(days):
 
         time.sleep(0.05)
 
-    games.sort(
-        key=lambda g: (
-            g["date"],
-            g["time"] or "",
-            g["sport"]
-        )
-    )
+    games.sort(key=sort_key)
+    mark_series_conference(games)
 
     print(
         f"[schedule] Raw events: {raw_count}",
@@ -364,6 +423,27 @@ def fetch_games(days):
     )
 
     return games
+
+
+def mark_series_conference(games):
+    """The API sometimes flags only some games of a series as conference.
+    Back-to-back games vs the same opponent share the flag."""
+    groups = {}
+    for g in games:
+        if g["type"] == "game":
+            groups.setdefault((g["sport_key"], g["opponent"]), []).append(g)
+    for lst in groups.values():
+        lst.sort(key=lambda g: g["date"])
+        series = [lst[0]]
+        for g in lst[1:] + [None]:
+            prev = dt.date.fromisoformat(series[-1]["date"])
+            if g and (dt.date.fromisoformat(g["date"]) - prev).days <= 4:
+                series.append(g)
+                continue
+            flag = any(x["conference"] for x in series)
+            for x in series:
+                x["conference"] = flag
+            series = [g] if g else []
 
 
 def build_schedule(games):
@@ -387,6 +467,8 @@ def build_schedule(games):
             "name": first["sport"],
             "gender": first["gender"],
             "status": "ok",
+            "game_count": len(sport_games),
+            "home_count": sum(1 for g in sport_games if g["home"]),
             "games": sport_games,
         })
 
@@ -395,13 +477,7 @@ def build_schedule(games):
         if game["home"] and game["home_known"]
     ]
 
-    home_games.sort(
-        key=lambda g: (
-            g["date"],
-            g["time"] or "",
-            g["sport"]
-        )
-    )
+    home_games.sort(key=sort_key)
 
     # One next upcoming home game per sport
     next_home_games = []
@@ -413,14 +489,7 @@ def build_schedule(games):
         if key not in next_by_sport:
             next_by_sport[key] = game
 
-    next_home_games = sorted(
-        next_by_sport.values(),
-        key=lambda g: (
-            g["date"],
-            g["time"] or "",
-            g["sport"]
-        )
-    )
+    next_home_games = sorted(next_by_sport.values(), key=sort_key)
 
     # Include sports with no scheduled games in the output
     known_sports = {}
@@ -431,6 +500,10 @@ def build_schedule(games):
             "name": name,
             "gender": gender,
             "status": "ok",
+            "game_count": len(by_sport.get(key, [])),
+            "home_count": sum(
+                1 for g in by_sport.get(key, []) if g["home"]
+            ),
             "games": by_sport.get(key, []),
         }
 
@@ -442,14 +515,20 @@ def build_schedule(games):
         key=lambda s: s["name"]
     )
 
-    # Remove internal parser field
+    # Remove internal parser field; make `date` read like "January 23"
+    # (the sortable ISO date is kept in `date_iso`)
     for game in games:
         game.pop("home_known", None)
+        iso = game["date"]
+        d = dt.date.fromisoformat(iso)
+        game["date"] = f"{d.strftime('%B')} {d.day}"
+        game["date_iso"] = iso
 
     return {
         "generated_at": now_iso(),
         "source": f"{BASE}/calendar",
         "status": "ok",
+        "timezone": "America/Chicago",
         "sports": sports,
         "home_games": home_games,
         "next_home_games": next_home_games,
@@ -557,6 +636,14 @@ def main():
             parents=True,
             exist_ok=True
         )
+
+        # Keep the old timestamp when nothing changed, so the workflow
+        # doesn't make a commit every day.
+        if old and old.get("generated_at"):
+            a = {k: v for k, v in old.items() if k != "generated_at"}
+            b = {k: v for k, v in schedule.items() if k != "generated_at"}
+            if a == b:
+                schedule["generated_at"] = old["generated_at"]
 
         temp = out.with_suffix(
             out.suffix + ".tmp"
