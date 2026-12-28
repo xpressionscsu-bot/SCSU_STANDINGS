@@ -9,7 +9,6 @@ from pathlib import Path
 import requests
 
 BASE = "https://scsuhuskies.com"
-SOURCE = BASE + "/calendar"
 UA = "Mozilla/5.0 (compatible; SCSUHomeSchedule/1.0)"
 
 SPORTS = {
@@ -42,7 +41,10 @@ CITY = "St. Cloud, Minn."
 
 
 def clean(value):
-    return re.sub(r"\s+", " ", str(value or "").replace("\xa0", " ")).strip()
+    return re.sub(
+        r"\s+", " ",
+        str(value or "").replace("\xa0", " ")
+    ).strip()
 
 
 def now_iso():
@@ -54,8 +56,21 @@ def now_iso():
     )
 
 
+def text_value(value):
+    if isinstance(value, dict):
+        for key in (
+            "title", "name", "displayname",
+            "fullname", "shortname", "school"
+        ):
+            for k, v in value.items():
+                if k.lower() == key and isinstance(v, str):
+                    return clean(v)
+        return ""
+
+    return clean(value)
+
+
 def find_value(obj, names):
-    """Search nested dictionaries and lists for a matching field."""
     if isinstance(obj, dict):
         for key, value in obj.items():
             if key.lower() in names and value not in (None, "", [], {}):
@@ -75,26 +90,14 @@ def find_value(obj, names):
     return None
 
 
-def text_value(value):
-    if isinstance(value, dict):
-        for key in (
-            "title", "name", "displayname",
-            "fullname", "shortname", "school"
-        ):
-            for k, v in value.items():
-                if k.lower() == key and isinstance(v, str):
-                    return clean(v)
-        return ""
-
-    return clean(value)
-
-
 def get_sport(event):
     sport = event.get("sport") or {}
 
     if isinstance(sport, dict):
         name = clean(sport.get("title"))
-        abbreviation = clean(sport.get("abbreviation")).upper()
+        abbreviation = clean(
+            sport.get("abbreviation")
+        ).upper()
     else:
         name = clean(sport)
         abbreviation = ""
@@ -102,24 +105,18 @@ def get_sport(event):
     if abbreviation in SPORTS:
         return SPORTS[abbreviation]
 
-    for key, value in SPORTS.items():
+    for value in SPORTS.values():
         if name.lower() == value[1].lower():
             return value
 
-    key = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    key = re.sub(
+        r"[^a-z0-9]+", "-", name.lower()
+    ).strip("-")
 
-    if not name:
-        name = "Other"
-
-    return key or "other", name, ""
+    return key or "other", name or "Other", ""
 
 
 def get_home_status(event):
-    """
-    Return True for home, False for away, None if unknown.
-    Check event-level fields before opponent labels.
-    """
-
     fields = (
         "locationindicator",
         "homeaway",
@@ -175,7 +172,6 @@ def parse_event(event):
         return None
 
     date = match.group(1)
-
     time = None
 
     if match.group(2):
@@ -190,15 +186,20 @@ def parse_event(event):
 
     sport_key, sport_name, gender = get_sport(event)
 
-    opponent_value = event.get("opponent")
-    opponent = text_value(opponent_value)
+    opponent = text_value(event.get("opponent"))
 
     if not opponent:
         opponent = clean(
             event.get("name")
             or event.get("title")
-            or find_value(event, {"opponentname", "eventname"})
+            or find_value(
+                event,
+                {"opponentname", "eventname"}
+            )
         )
+
+    if not opponent:
+        return None
 
     home = get_home_status(event)
 
@@ -208,9 +209,6 @@ def parse_event(event):
         opponent,
         flags=re.I
     ).strip()
-
-    if not opponent:
-        return None
 
     location = find_value(
         event,
@@ -222,17 +220,17 @@ def parse_event(event):
     if home and not venue:
         venue = VENUES.get(sport_key, "")
 
-    city = CITY if home and venue else ""
-
     return {
         "date": date,
         "time": time,
         "opponent": opponent,
         "venue": venue if home else "",
-        "city": city if home else "",
+        "city": CITY if home and venue else "",
         "home": home is True,
         "home_known": home is not None,
-        "conference": bool(event.get("isconference", False)),
+        "conference": bool(
+            event.get("isconference", False)
+        ),
         "sport": sport_name,
         "sport_key": sport_key,
         "gender": gender,
@@ -254,9 +252,7 @@ def fetch_events(session, base):
     while start <= end:
         stop = min(start + dt.timedelta(days=29), end)
 
-        print(
-            f"[schedule] Fetching {start} to {stop}"
-        )
+        print(f"[schedule] Fetching {start} to {stop}")
 
         url = (
             f"{base}/api/v2/Calendar/previews/from/"
@@ -264,12 +260,7 @@ def fetch_events(session, base):
             f"{stop.month}-{stop.day}-{stop.year}"
         )
 
-        response = session.get(
-            url,
-            headers={"Accept": "application/json"},
-            timeout=60
-        )
-
+        response = session.get(url, timeout=60)
         response.raise_for_status()
 
         days = response.json()
@@ -292,15 +283,48 @@ def fetch_events(session, base):
                         event, sort_keys=True, default=str
                     )
 
-                if event_id in seen:
-                    continue
-
-                seen.add(event_id)
-                all_events.append(event)
+                if event_id not in seen:
+                    seen.add(event_id)
+                    all_events.append(event)
 
         start = stop + dt.timedelta(days=1)
 
     return all_events
+
+
+def test_event_detail(session, base, events):
+    print("\n===== EVENT DETAIL TEST =====")
+
+    if not events:
+        print("No events available to test.")
+        return
+
+    event_id = events[0].get("id")
+
+    # Test the likely event-detail routes.
+    urls = [
+        f"{base}/api/v2/Calendar/{event_id}",
+        f"{base}/api/v2/Calendar/events/{event_id}",
+        f"{base}/api/v2/Calendar/events/{event_id}/details",
+    ]
+
+    for url in urls:
+        print("\nTesting:", url)
+
+        try:
+            response = session.get(url, timeout=30)
+
+            print("HTTP STATUS:", response.status_code)
+            print("CONTENT TYPE:", response.headers.get(
+                "content-type", ""
+            ))
+            print("RESPONSE:")
+            print(response.text[:5000])
+
+        except Exception as error:
+            print("REQUEST ERROR:", error)
+
+    print("\n===== END EVENT DETAIL TEST =====\n")
 
 
 def main():
@@ -330,7 +354,10 @@ def main():
             pass
 
     session = requests.Session()
-    session.headers.update({"User-Agent": UA})
+    session.headers.update({
+        "User-Agent": UA,
+        "Accept": "application/json",
+    })
 
     try:
         print(f"[schedule] Opening {base}/calendar")
@@ -339,11 +366,22 @@ def main():
 
         print(f"\n[schedule] Found {len(events)} raw events.")
 
-        # DIAGNOSTIC: print the first three complete API events.
+        # Print the first three complete calendar events.
         for index, event in enumerate(events[:3], start=1):
-            print(f"\n===== COMPLETE RAW EVENT {index} =====")
-            print(json.dumps(event, indent=2, ensure_ascii=False))
-            print(f"===== END RAW EVENT {index} =====")
+            print(
+                f"\n===== COMPLETE RAW EVENT {index} ====="
+            )
+            print(json.dumps(
+                event,
+                indent=2,
+                ensure_ascii=False
+            ))
+            print(
+                f"===== END RAW EVENT {index} ====="
+            )
+
+        # Test likely detail endpoints using the first event ID.
+        test_event_detail(session, base, events)
 
         games = []
 
@@ -355,7 +393,8 @@ def main():
 
         if not games:
             raise ValueError(
-                "No usable games were returned by the parser"
+                "No usable games were returned by the parser. "
+                "The event detail endpoint output is needed."
             )
 
         games.sort(
@@ -384,7 +423,7 @@ def main():
                 "name": sport_games[0]["sport"],
                 "gender": sport_games[0]["gender"],
                 "status": "ok",
-                "games": sport_games
+                "games": sport_games,
             })
 
         home_games = [
@@ -392,18 +431,24 @@ def main():
             if game["home"]
         ]
 
+        if not home_games:
+            raise ValueError(
+                "No confirmed home games found. "
+                "Preserving the previous schedule."
+            )
+
         new_data = {
             "generated_at": now_iso(),
             "source": base + "/calendar",
             "status": "ok",
             "sports": sports,
-            "home_games": home_games
+            "home_games": home_games,
         }
 
         print("\n===== SCHEDULE SUMMARY =====")
-        print(f"Total events parsed: {len(games)}")
-        print(f"Sports found: {len(sports)}")
-        print(f"Home games found: {len(home_games)}")
+        print("Total events parsed:", len(games))
+        print("Sports found:", len(sports))
+        print("Home games found:", len(home_games))
 
         for sport in sports:
             count = sum(
@@ -415,21 +460,6 @@ def main():
                 f"{sport['name']}: "
                 f"{len(sport['games'])} total, "
                 f"{count} home"
-            )
-
-        unknown = [
-            sport["name"]
-            for sport in sports
-            if any(
-                not game["home_known"]
-                for game in sport["games"]
-            )
-        ]
-
-        if unknown:
-            print(
-                "\nWARNING: Home/away status unknown for: "
-                + ", ".join(unknown)
             )
 
         output.parent.mkdir(
