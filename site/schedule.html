@@ -1,437 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>SCSU Huskies | Upcoming Home Games</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>SCSU Home Games</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root {
-    --blue: #00529b;
-    --dark-blue: #003865;
-    --light-blue: #eaf3fb;
-    --background: #f4f6f9;
-    --text: #202936;
-    --muted: #687586;
-    --border: #dce3eb;
+  --bg: #f2f5f8; --surface: #ffffff; --fg: #0e1b2b; --muted: #5a6b7e; --line: #d5dde6;
+  --accent: #c8102e; --ice: #1d4f7c; --warn-bg: #fff3d6; --warn-fg: #6b4a00;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-
-* {
-    box-sizing: border-box;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+    --accent: #ff4d63; --ice: #7fb3e6; --warn-bg: #3a2e10; --warn-fg: #f2d38a; color-scheme: dark;
+  }
 }
-
+:root[data-theme="dark"] {
+  --bg: #0b141f; --surface: #111e2d; --fg: #e8eef5; --muted: #93a3b5; --line: #25364a;
+  --accent: #ff4d63; --ice: #7fb3e6; --warn-bg: #3a2e10; --warn-fg: #f2d38a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--background);
-    color: var(--text);
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 40px;
 }
-
-header {
-    background: linear-gradient(
-        135deg,
-        #003865,
-        #0066ad
-    );
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 30px;
-}
-
-header p {
-    margin: 10px 0 0;
-    color: #dceeff;
-}
-
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 25px 18px;
-}
-
-.toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 25px;
-}
-
-.updated {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.download-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.download-btn {
-    display: inline-block;
-    padding: 11px 17px;
-    border-radius: 7px;
-    background: var(--blue);
-    color: white;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-    border: none;
-    cursor: pointer;
-}
-
-.download-btn:hover {
-    background: var(--dark-blue);
-}
-
-.raw-btn {
-    background: #263849;
-}
-
-.section-title {
-    margin: 35px 0 18px;
-    padding-bottom: 10px;
-    border-bottom: 3px solid var(--blue);
-    color: var(--dark-blue);
-    font-size: 22px;
-}
-
-.games-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(260px, 1fr)
-    );
-    gap: 17px;
-}
-
-.game-card {
-    background: white;
-    border-radius: 10px;
-    padding: 20px;
-    border: 1px solid var(--border);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-    border-top: 4px solid var(--blue);
-}
-
-.sport-name {
-    color: var(--blue);
-    font-size: 12px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 0.7px;
-    margin-bottom: 12px;
-}
-
-.opponent {
-    font-size: 21px;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-.game-detail {
-    color: var(--muted);
-    font-size: 14px;
-    margin: 8px 0;
-}
-
-.game-detail strong {
-    color: var(--text);
-}
-
-.home-label {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 5px 9px;
-    background: var(--light-blue);
-    color: var(--dark-blue);
-    font-size: 11px;
-    font-weight: bold;
-    border-radius: 5px;
-}
-
-.empty {
-    background: white;
-    padding: 25px;
-    border-radius: 8px;
-    color: var(--muted);
-    text-align: center;
-    border: 1px solid var(--border);
-}
-
-.error {
-    color: #a52828;
-    background: #fff0f0;
-    padding: 15px;
-    border-radius: 8px;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: var(--muted);
-    font-size: 12px;
-}
-
-@media(max-width: 600px) {
-    header h1 {
-        font-size: 24px;
-    }
-
-    .toolbar {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .download-buttons {
-        width: 100%;
-    }
-
-    .download-btn {
-        text-align: center;
-    }
-}
+.wrap { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+header { display: flex; flex-direction: column; gap: 6px; border-bottom: 3px solid var(--accent); padding-bottom: 14px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; margin: 0; text-wrap: balance; }
+.asof { color: var(--muted); font-size: 0.9rem; margin: 0; }
+.nav a { font-family: var(--font-display); font-weight: 600; font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; }
+a { color: var(--ice); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 0.9rem var(--font-body); padding: 6px 12px; min-height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ice); border-color: var(--ice); color: var(--surface); }
+.chip.toggle { margin-left: auto; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.month { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ice); padding: 12px 16px 6px; margin: 0; border-top: 1px solid var(--line); }
+.month:first-child { border-top: 0; }
+.game { display: grid; grid-template-columns: 5.5rem 1fr; gap: 2px 14px; padding: 10px 16px; border-top: 1px solid var(--line); }
+.game .when { grid-row: span 2; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.15; }
+.game .when small { display: block; font-family: var(--font-body); font-weight: 500; font-size: 0.85rem; color: var(--muted); }
+.game .what { font-weight: 600; }
+.game .sport { color: var(--accent); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.85rem; margin-right: 8px; }
+.game .where { color: var(--muted); font-size: 0.88rem; }
+.game.past { opacity: 0.55; }
+.tag { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 0.72rem; letter-spacing: 0.08em; padding: 1px 6px; border-radius: 3px; background: var(--ice); color: var(--surface); margin-left: 6px; vertical-align: 2px; }
+.next { display: flex; flex-direction: column; gap: 10px; }
+.next h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ice); margin: 0; }
+.cards { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.card .sport { color: var(--accent); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.9rem; }
+.card .opp { font-weight: 600; }
+.card .date { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+.card .meta { color: var(--muted); font-size: 0.85rem; }
+.card.none { border-left-color: var(--line); opacity: 0.7; }
+.stale { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 16px; font-size: 0.85rem; }
+.empty { padding: 20px 16px; color: var(--muted); }
 </style>
 </head>
-
 <body>
-
-<header>
-    <h1>ST. CLOUD STATE HUSKIES</h1>
-    <p>Upcoming Home Games | All Sports</p>
-</header>
-
-<main class="container">
-
-    <div class="toolbar">
-
-        <div class="updated" id="lastUpdated">
-            Loading schedule...
-        </div>
-
-        <div class="download-buttons">
-
-            <a
-                href="./schedule.json"
-                download="scsu-schedule.json"
-                class="download-btn"
-            >
-                ⬇ Download Schedule JSON
-            </a>
-
-            <a
-                href="./schedule.json"
-                target="_blank"
-                rel="noopener"
-                class="download-btn raw-btn"
-            >
-                View Raw JSON
-            </a>
-
-        </div>
-
-    </div>
-
-    <div id="scheduleContent">
-        <div class="empty">
-            Loading upcoming home games...
-        </div>
-    </div>
-
-</main>
-
-<footer>
-    St. Cloud State Huskies Athletics
-    <br>
-    Schedule data: scsuhuskies.com
-</footer>
-
+<div class="wrap">
+  <header>
+    <nav class="nav"><a href="index.html">&larr; Poll &amp; standings</a> &nbsp;·&nbsp; <a href="stats.html">Stats</a></nav>
+    <h1>SCSU Home Games</h1>
+    <p class="asof" id="asof">Loading the schedule…</p>
+  </header>
+  <div class="next" id="next" hidden></div>
+  <div class="controls" id="controls" hidden></div>
+  <section id="list" hidden></section>
+  <p class="asof" id="sources"></p>
+</div>
 <script>
+var DATA = null, SPORT = "all", SHOW_PAST = false, HOME_ONLY = true;
 
-const SCHEDULE_URL = "./schedule.json";
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+  });
+}
+function todayCentral() {
+  var p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  return p; // YYYY-MM-DD
+}
+function parts(iso) { var p = iso.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
+function fmtDay(iso) { return parts(iso).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }); }
+function fmtMonth(iso) { return parts(iso).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }); }
+function fmtStamp(iso) { return iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : ""; }
 
-function formatDate(dateString) {
-    const date = new Date(dateString + "T12:00:00");
+function pool() {
+  if (HOME_ONLY) return DATA.home_games || [];
+  var all = [];
+  (DATA.sports || []).forEach(function (s) { (s.games || []).forEach(function (g) { all.push(g); }); });
+  return all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.time || "") < (b.time || "") ? -1 : 1; });
+}
 
-    return date.toLocaleDateString("en-US", {
-        weekday: "long",
-        month: "long",
-        day: "numeric",
-        year: "numeric"
+function renderNext() {
+  var today = todayCentral(), seen = {}, cards = [];
+  (DATA.home_games || []).forEach(function (g) {
+    if (g.date >= today && !seen[g.sport_key]) { seen[g.sport_key] = g; cards.push(g); }
+  });
+  cards.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.sport < b.sport ? -1 : 1); });
+  var none = (DATA.sports || []).filter(function (s) { return !seen[s.key]; });
+  var html = '<h2>Next home game for each team</h2><div class="cards">' + cards.map(function (g) {
+    var where = [g.venue, g.city].filter(Boolean).join(" · ");
+    return '<div class="card"><span class="sport">' + esc(g.sport) + '</span><span class="date">' + esc(fmtDay(g.date)) +
+      " · " + esc(g.time || "Time TBA") + '</span><span class="opp">vs ' + esc(g.opponent) + "</span>" +
+      (where ? '<span class="meta">' + esc(where) + "</span>" : "") + "</div>";
+  }).join("") + none.map(function (s) {
+    return '<div class="card none"><span class="sport">' + esc(s.name) + '</span><span class="meta">No home games scheduled yet</span></div>';
+  }).join("") + "</div>";
+  $("next").innerHTML = html;
+  $("next").hidden = !(cards.length || none.length);
+}
+
+function visibleGames() {
+  var today = todayCentral();
+  return pool().filter(function (g) {
+    return (SPORT === "all" || g.sport_key === SPORT) && (SHOW_PAST || g.date >= today);
+  });
+}
+
+function render() {
+  renderNext();
+  var today = todayCentral(), games = visibleGames();
+  var counts = {};
+  pool().forEach(function (g) { if (SHOW_PAST || g.date >= today) counts[g.sport_key] = (counts[g.sport_key] || 0) + 1; });
+  var chips = '<button type="button" class="chip" data-home="1" aria-pressed="' + HOME_ONLY + '">Home games only</button>' +
+    '<button type="button" class="chip" data-sport="all" aria-pressed="' + (SPORT === "all") + '">All sports</button>' +
+    (DATA.sports || []).filter(function (s) { return counts[s.key]; }).map(function (s) {
+      return '<button type="button" class="chip" data-sport="' + esc(s.key) + '" aria-pressed="' + (SPORT === s.key) + '">' + esc(s.name) + "</button>";
+    }).join("") +
+    '<button type="button" class="chip toggle" data-past="1" aria-pressed="' + SHOW_PAST + '">Show past games</button>';
+  $("controls").innerHTML = chips;
+
+  var html = "", month = "";
+  games.forEach(function (g) {
+    var m = fmtMonth(g.date);
+    if (m !== month) { month = m; html += '<h2 class="month">' + esc(m) + "</h2>"; }
+    var where = [g.venue, g.city].filter(Boolean).join(" · ");
+    html += '<div class="game' + (g.date < today ? " past" : "") + '"><div class="when">' + esc(fmtDay(g.date)) +
+      "<small>" + esc(g.time || "Time TBA") + "</small></div>" +
+      '<div class="what"><span class="sport">' + esc(g.sport) + "</span>" + (g.home ? "vs " : "at ") + esc(g.opponent) +
+      (g.conference ? '<span class="tag">Conf.</span>' : "") + "</div>" +
+      (where ? '<div class="where">' + esc(where) + "</div>" : "") + "</div>";
+  });
+  var stale = (DATA.sports || []).filter(function (s) { return s.status !== "ok"; });
+  if (!html) html = '<div class="empty">No ' + (SHOW_PAST ? "" : "upcoming ") + (HOME_ONLY ? "home " : "") + "games found" + (SPORT === "all" ? "." : " for this sport.") + "</div>";
+  if (stale.length) {
+    html += '<div class="stale">Could not refresh: ' + stale.map(function (s) { return esc(s.name); }).join(", ") +
+      ". Showing the last copy that worked, if any.</div>";
+  }
+  $("list").innerHTML = html;
+}
+
+function $(id) { return document.getElementById(id); }
+
+if (typeof document !== "undefined" && typeof module === "undefined") {
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button") : null;
+    if (!b || !DATA) return;
+    if (b.hasAttribute("data-sport")) SPORT = b.getAttribute("data-sport");
+    else if (b.hasAttribute("data-past")) SHOW_PAST = !SHOW_PAST;
+    else if (b.hasAttribute("data-home")) { HOME_ONLY = !HOME_ONLY; SPORT = "all"; }
+    else return;
+    render();
+  });
+  fetch("schedule.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      DATA = d;
+      $("asof").innerHTML = (d.generated_at ? "Updated " + esc(fmtStamp(d.generated_at)) + ". " : "") +
+        '<a href="schedule.json">View the JSON</a>.';
+      $("sources").innerHTML = d.source ? 'Source: <a href="' + esc(d.source) + '">scsuhuskies.com</a>.' : "";
+      $("controls").hidden = false; $("list").hidden = false;
+      render();
+    })
+    .catch(function (err) {
+      $("asof").textContent = "The schedule is not available yet. It appears here after the next scheduled update has run (" + err.message + ").";
     });
 }
-
-function escapeHTML(value) {
-    return String(value ?? "").replace(
-        /[&<>"']/g,
-        char => ({
-            "&": "&amp;",
-            "<": "&lt;",
-            ">": "&gt;",
-            '"': "&quot;",
-            "'": "&#039;"
-        })[char]
-    );
-}
-
-function createGameCard(game) {
-
-    return `
-        <article class="game-card">
-
-            <div class="sport-name">
-                ${escapeHTML(game.sport)}
-            </div>
-
-            <div class="opponent">
-                vs. ${escapeHTML(game.opponent)}
-            </div>
-
-            <div class="game-detail">
-                📅 <strong>Date:</strong>
-                ${formatDate(game.date)}
-            </div>
-
-            <div class="game-detail">
-                🕒 <strong>Time:</strong>
-                ${escapeHTML(game.time || "Time TBA")}
-            </div>
-
-            <div class="game-detail">
-                📍 <strong>Venue:</strong>
-                ${escapeHTML(game.venue || "TBA")}
-            </div>
-
-            <div class="game-detail">
-                <strong>Location:</strong>
-                ${escapeHTML(game.city || "St. Cloud, Minn.")}
-            </div>
-
-            <span class="home-label">
-                HOME GAME
-            </span>
-
-        </article>
-    `;
-}
-
-function renderGames(games) {
-
-    const content = document.getElementById(
-        "scheduleContent"
-    );
-
-    const men = games.filter(
-        game => game.gender === "men"
-    );
-
-    const women = games.filter(
-        game => game.gender === "women"
-    );
-
-    const other = games.filter(
-        game => !["men", "women"].includes(game.gender)
-    );
-
-    function renderSection(title, sectionGames) {
-
-        if (!sectionGames.length) {
-            return `
-                <h2 class="section-title">${title}</h2>
-                <div class="empty">
-                    No upcoming home games currently scheduled.
-                </div>
-            `;
-        }
-
-        return `
-            <h2 class="section-title">${title}</h2>
-
-            <div class="games-grid">
-                ${sectionGames.map(createGameCard).join("")}
-            </div>
-        `;
-    }
-
-    content.innerHTML =
-        renderSection("Men's Sports", men) +
-        renderSection("Women's Sports", women) +
-        (other.length
-            ? renderSection("Other Sports", other)
-            : "");
-}
-
-async function loadSchedule() {
-
-    const content = document.getElementById(
-        "scheduleContent"
-    );
-
-    try {
-
-        const response = await fetch(
-            SCHEDULE_URL + "?v=" + Date.now()
-        );
-
-        if (!response.ok) {
-            throw new Error(
-                "Could not load schedule.json"
-            );
-        }
-
-        const schedule = await response.json();
-
-        if (schedule.status === "stale") {
-            document.getElementById(
-                "lastUpdated"
-            ).textContent =
-                "Warning: Schedule data is stale.";
-        } else {
-            const updated = schedule.generated_at
-                ? new Date(schedule.generated_at)
-                : null;
-
-            document.getElementById(
-                "lastUpdated"
-            ).textContent = updated
-                ? "Last updated: " +
-                  updated.toLocaleString()
-                : "Schedule loaded";
-        }
-
-        // Use one upcoming home game per sport
-        const games = schedule.next_home_games || [];
-
-        games.sort((a, b) =>
-            a.date.localeCompare(b.date)
-        );
-
-        renderGames(games);
-
-    } catch (error) {
-
-        console.error(error);
-
-        content.innerHTML = `
-            <div class="error">
-                Unable to load the SCSU schedule.
-                Please try again later.
-            </div>
-        `;
-    }
-}
-
-loadSchedule();
-
 </script>
-
 </body>
 </html>
