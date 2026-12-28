@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-28T02:09:14Z",
+  "generated_at": "2026-12-28T02:19:02Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
-  "range_days": 90,
   "sports": [
     {
       "key": "baseball",
@@ -12,262 +11,215 @@
       "games": [
         {
           "date": "2027-01-30",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "UC Colorado Springs",
           "venue": "",
-          "city": "Colorado Springs, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17001
+          "final": false
         },
         {
           "date": "2027-01-31",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "UC Colorado Springs",
           "venue": "",
-          "city": "Colorado Springs, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17002
+          "final": false
         },
         {
           "date": "2027-02-01",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "UC Colorado Springs",
           "venue": "",
-          "city": "Colorado Springs, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17003
+          "final": false
         },
         {
           "date": "2027-02-04",
-          "time": "2:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "CSU-Pueblo",
           "venue": "",
-          "city": "Pueblo, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17004
+          "final": false
         },
         {
           "date": "2027-02-05",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "CSU-Pueblo",
           "venue": "",
-          "city": "Pueblo, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17005
+          "final": false
         },
         {
           "date": "2027-02-05",
-          "time": "4:00 P.M. CT",
+          "time": "4:00 PM",
           "opponent": "CSU-Pueblo",
           "venue": "",
-          "city": "Pueblo, Colo.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17006
+          "final": false
         },
         {
           "date": "2027-02-19",
           "time": null,
           "opponent": "Northern State",
           "venue": "",
-          "city": "Council Bluffs, Iowa",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17007
+          "final": false
         },
         {
           "date": "2027-02-20",
           "time": null,
           "opponent": "Northern State",
           "venue": "",
-          "city": "Council Bluffs, Iowa",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17008
-        },
-        {
-          "date": "2027-02-20",
-          "time": null,
-          "opponent": "Northern State",
-          "venue": "",
-          "city": "Council Bluffs, Iowa",
-          "home": false,
-          "conference": true,
-          "sport": "Baseball",
-          "sport_key": "baseball",
-          "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17009
+          "final": false
         },
         {
           "date": "2027-02-21",
           "time": null,
           "opponent": "Northern State",
           "venue": "",
-          "city": "Council Bluffs, Iowa",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17010
+          "final": false
         },
         {
           "date": "2027-03-06",
-          "time": "10:00 A.M. CT",
+          "time": "10:00 AM",
           "opponent": "Dominican New York",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17011
+          "final": false
         },
         {
           "date": "2027-03-07",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Wheeling",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17012
+          "final": false
         },
         {
           "date": "2027-03-08",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Wayne State",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17013
+          "final": false
         },
         {
           "date": "2027-03-10",
-          "time": "12:00 P.M. CT",
+          "time": "12:00 PM",
           "opponent": "Catawba",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17014
+          "final": false
         },
         {
           "date": "2027-03-11",
-          "time": "11:00 A.M. CT",
+          "time": "11:00 AM",
           "opponent": "Wayne State",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17016
+          "final": false
         },
         {
           "date": "2027-03-11",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Wayne State",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17015
+          "final": false
         },
         {
           "date": "2027-03-12",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Wayne State",
           "venue": "",
-          "city": "Cary, N.C.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17017
+          "final": false
         },
         {
           "date": "2027-03-20",
-          "time": "12:00 P.M. CT",
+          "time": "12:00 PM",
           "opponent": "Bemidji State",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
@@ -276,13 +228,11 @@
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17018
+          "final": false
         },
         {
           "date": "2027-03-20",
-          "time": "12:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "Bemidji State",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
@@ -291,69 +241,46 @@
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17020
-        },
-        {
-          "date": "2027-03-20",
-          "time": "2:00 P.M. CT",
-          "opponent": "Bemidji State",
-          "venue": "Joe Faber Field",
-          "city": "St. Cloud, Minn.",
-          "home": true,
-          "conference": true,
-          "sport": "Baseball",
-          "sport_key": "baseball",
-          "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17019
+          "final": false
         },
         {
           "date": "2027-03-26",
-          "time": "3:00 P.M. CT",
+          "time": "3:00 PM",
           "opponent": "Augustana",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17021
+          "final": false
         },
         {
           "date": "2027-03-26",
-          "time": "5:00 P.M. CT",
+          "time": "5:00 PM",
           "opponent": "Augustana",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17022
+          "final": false
         },
         {
           "date": "2027-03-27",
-          "time": "12:00 P.M. CT",
+          "time": "12:00 PM",
           "opponent": "Augustana",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Baseball",
           "sport_key": "baseball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 17023
+          "final": false
         }
       ]
     },
@@ -365,7 +292,7 @@
       "games": [
         {
           "date": "2026-12-30",
-          "time": "6:00 P.M CT",
+          "time": "6:00 PM",
           "opponent": "Ripon (WI)",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -374,28 +301,24 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16904
+          "final": false
         },
         {
           "date": "2027-01-02",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "Minnesota State",
           "venue": "",
-          "city": "Mankato, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16818
+          "final": false
         },
         {
           "date": "2027-01-08",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "UMary",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -404,13 +327,11 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16819
+          "final": false
         },
         {
           "date": "2027-01-09",
-          "time": "1:30 P.M. CT",
+          "time": "1:30 PM",
           "opponent": "Minot State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -419,43 +340,37 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16820
+          "final": false
         },
         {
           "date": "2027-01-15",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Minnesota Duluth",
           "venue": "",
-          "city": "Duluth, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16821
+          "final": false
         },
         {
           "date": "2027-01-16",
-          "time": "3:30 P.M. CT",
+          "time": "3:30 PM",
           "opponent": "Bemidji State",
           "venue": "",
-          "city": "Bemidji, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16822
+          "final": false
         },
         {
           "date": "2027-01-22",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Minnesota Crookston",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -464,13 +379,11 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16823
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": "1:30 P.M. CT",
+          "time": "1:30 PM",
           "opponent": "MSU Moorhead",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -479,73 +392,63 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16824
+          "final": false
         },
         {
           "date": "2027-01-29",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Northern State",
           "venue": "",
-          "city": "Aberdeen, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16825
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": "3:00 P.M.",
+          "time": "3:00 PM",
           "opponent": "Jamestown",
           "venue": "",
-          "city": "Jamestown, N.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16826
+          "final": false
         },
         {
           "date": "2027-02-04",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Southwest Minnesota State",
           "venue": "",
-          "city": "Marshall, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16827
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "2:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "Sioux Falls",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16828
+          "final": false
         },
         {
           "date": "2027-02-11",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Wayne State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -554,13 +457,11 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16829
+          "final": false
         },
         {
           "date": "2027-02-13",
-          "time": "1:30 P.M. CT",
+          "time": "1:30 PM",
           "opponent": "Augustana",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -569,28 +470,24 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16830
+          "final": false
         },
         {
           "date": "2027-02-17",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Winona State",
           "venue": "",
-          "city": "Winona, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16831
+          "final": false
         },
         {
           "date": "2027-02-20",
-          "time": "1:30 P.M. CT",
+          "time": "1:30 PM",
           "opponent": "Concordia-St. Paul",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -599,56 +496,62 @@
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16832
+          "final": false
         },
         {
           "date": "2027-02-24",
           "time": null,
           "opponent": "NSIC Tournament",
           "venue": "",
-          "city": "TBD",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16833
+          "final": false
         },
         {
           "date": "2027-03-13",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Division II Men’s Basketball Regional",
           "venue": "",
-          "city": "TBD",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16980
+          "final": false
         },
         {
           "date": "2027-03-23",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Division II Men’s Basketball Championship",
           "venue": "",
-          "city": "Allen County War Memorial Coliseum Arena | Fort Wayne, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Basketball",
           "sport_key": "mens-basketball",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16979
+          "final": false
         }
       ]
+    },
+    {
+      "key": "mens-cross-country",
+      "name": "Men's Cross Country",
+      "gender": "men",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "mens-golf",
+      "name": "Men's Golf",
+      "gender": "men",
+      "status": "ok",
+      "games": []
     },
     {
       "key": "mens-ice-hockey",
@@ -658,7 +561,7 @@
       "games": [
         {
           "date": "2027-01-01",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Alaska",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -667,13 +570,11 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16743
+          "final": false
         },
         {
           "date": "2027-01-02",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "Alaska",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -682,43 +583,37 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16744
+          "final": false
         },
         {
           "date": "2027-01-08",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "St. Thomas",
           "venue": "",
-          "city": "Lee & Penny Anderson Arena | St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16654
+          "final": false
         },
         {
           "date": "2027-01-09",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "St. Thomas",
           "venue": "",
-          "city": "Lee & Penny Anderson Arena | St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16655
+          "final": false
         },
         {
           "date": "2027-01-15",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Miami",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -727,13 +622,11 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16656
+          "final": false
         },
         {
           "date": "2027-01-16",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "Miami",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -742,88 +635,76 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16657
+          "final": false
         },
         {
           "date": "2027-01-22",
-          "time": "8:00 P.M. CT",
+          "time": "8:00 PM",
           "opponent": "Colorado College",
           "venue": "",
-          "city": "Ed Robson Arena | Colorado Springs, Colo.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16658
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Colorado College",
           "venue": "",
-          "city": "Ed Robson Arena | Colorado Springs, Colo.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16659
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": "4:30 P.M. CT",
+          "time": "4:30 PM",
           "opponent": "St. Thomas",
           "venue": "",
-          "city": "Brainerd International Raceway | Brainerd, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16795
+          "final": false
         },
         {
           "date": "2027-02-05",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "Western Michigan",
           "venue": "",
-          "city": "Lawson Arena | Kalamazoo, Mich.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16660
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "5:00 P.M. CT",
+          "time": "5:00 PM",
           "opponent": "Western Michigan",
           "venue": "",
-          "city": "Lawson Arena | Kalamazoo, Mich.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16661
+          "final": false
         },
         {
           "date": "2027-02-12",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Omaha",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -832,13 +713,11 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16662
+          "final": false
         },
         {
           "date": "2027-02-13",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "Omaha",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -847,43 +726,37 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16663
+          "final": false
         },
         {
           "date": "2027-02-19",
-          "time": "8:00 P.M. CT",
+          "time": "8:00 PM",
           "opponent": "Denver",
           "venue": "",
-          "city": "Magness Arena | Denver, Colo.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16664
+          "final": false
         },
         {
           "date": "2027-02-20",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Denver",
           "venue": "",
-          "city": "Magness Arena | Denver, Colo.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16665
+          "final": false
         },
         {
           "date": "2027-02-26",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "St. Thomas",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -892,13 +765,11 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16666
+          "final": false
         },
         {
           "date": "2027-02-27",
-          "time": "6:00 P.M. CT",
+          "time": "6:00 PM",
           "opponent": "St. Thomas",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -907,73 +778,63 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16667
+          "final": false
         },
         {
           "date": "2027-03-05",
           "time": null,
           "opponent": "NCHC First Round (Best-of-3)",
           "venue": "",
-          "city": "at Higher Seed",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16969
+          "final": false
         },
         {
           "date": "2027-03-12",
           "time": null,
           "opponent": "NCHC Quarterfinal (No. 5 seed vs. No. 4 seed)",
           "venue": "",
-          "city": "at No. 1 seed",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16970
+          "final": false
         },
         {
           "date": "2027-03-13",
           "time": null,
           "opponent": "NCHC Semifinals",
           "venue": "",
-          "city": "at Higher Seed",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16971
+          "final": false
         },
         {
           "date": "2027-03-19",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCHC Championship",
           "venue": "",
-          "city": "at Higher Seed",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16972
+          "final": false
         },
         {
           "date": "2027-03-25",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Regionals",
           "venue": "",
           "city": "",
@@ -982,184 +843,188 @@
           "sport": "Men's Hockey",
           "sport_key": "mens-ice-hockey",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16973
+          "final": false
         }
       ]
     },
     {
-      "key": "men-s-swim-dive",
+      "key": "mens-soccer",
+      "name": "Men's Soccer",
+      "gender": "men",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "mens-swimming",
       "name": "Men's Swim & Dive",
       "gender": "men",
       "status": "ok",
       "games": [
         {
           "date": "2027-01-15",
-          "time": null,
+          "time": "TBD",
           "opponent": "South Dakota State",
           "venue": "",
-          "city": "Brookings, S.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16964
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": null,
+          "time": "TBD",
           "opponent": "MSU Moorhead Invite",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16954
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": null,
+          "time": "TBD",
           "opponent": "SCSU Diving Invite",
           "venue": "Halenbeck Hall Aquatic Center",
           "city": "St. Cloud, Minn.",
           "home": true,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16955
+          "final": false
         },
         {
           "date": "2027-02-17",
-          "time": null,
+          "time": "TBD",
           "opponent": "GLIAC Championships",
           "venue": "",
-          "city": "Holland, Mich.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16965
+          "final": false
         },
         {
           "date": "2027-02-18",
-          "time": null,
+          "time": "TBD",
           "opponent": "GLIAC Championships",
           "venue": "",
-          "city": "Holland, Mich.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16966
+          "final": false
         },
         {
           "date": "2027-02-19",
-          "time": null,
+          "time": "TBD",
           "opponent": "GLIAC Championships",
           "venue": "",
-          "city": "Holland, Mich.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16967
+          "final": false
         },
         {
           "date": "2027-02-20",
-          "time": null,
+          "time": "TBD",
           "opponent": "GLIAC Championships",
           "venue": "",
-          "city": "Holland, Mich.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16968
+          "final": false
         },
         {
           "date": "2027-03-10",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
           "city": "Indianapolis, Ind.",
           "home": true,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16960
+          "final": false
         },
         {
           "date": "2027-03-11",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16961
+          "final": false
         },
         {
           "date": "2027-03-12",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16962
+          "final": false
         },
         {
           "date": "2027-03-13",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Men's Swim & Dive",
-          "sport_key": "men-s-swim-dive",
+          "sport_key": "mens-swimming",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16963
+          "final": false
         }
       ]
+    },
+    {
+      "key": "nordic-skiing",
+      "name": "Nordic Ski",
+      "gender": "women",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "softball",
+      "name": "Softball",
+      "gender": "women",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "volleyball",
+      "name": "Volleyball",
+      "gender": "women",
+      "status": "ok",
+      "games": []
     },
     {
       "key": "womens-basketball",
@@ -1169,22 +1034,20 @@
       "games": [
         {
           "date": "2027-01-02",
-          "time": "3:00 P.M. CT",
+          "time": "3:00 PM",
           "opponent": "Minnesota State",
           "venue": "",
-          "city": "Mankato, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16851
+          "final": false
         },
         {
           "date": "2027-01-08",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "UMary",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1193,13 +1056,11 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16852
+          "final": false
         },
         {
           "date": "2027-01-09",
-          "time": "3:30 P.M. CT",
+          "time": "3:30 PM",
           "opponent": "Minot State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1208,43 +1069,37 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16853
+          "final": false
         },
         {
           "date": "2027-01-15",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Minnesota Duluth",
           "venue": "",
-          "city": "Duluth, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16854
+          "final": false
         },
         {
           "date": "2027-01-16",
-          "time": "5:30 P.M. CT",
+          "time": "5:30 PM",
           "opponent": "Bemidji State",
           "venue": "",
-          "city": "Bemidji, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16855
+          "final": false
         },
         {
           "date": "2027-01-22",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Minnesota Crookston",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1253,13 +1108,11 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16856
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": "3:30 P.M. CT",
+          "time": "3:30 PM",
           "opponent": "MSU Moorhead",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1268,73 +1121,63 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16857
+          "final": false
         },
         {
           "date": "2027-01-29",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Northern State",
           "venue": "",
-          "city": "Aberdeen, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16858
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": "5:00 P.M. CT",
+          "time": "5:00 PM",
           "opponent": "Jamestown",
           "venue": "",
-          "city": "Jamestown, N.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16859
+          "final": false
         },
         {
           "date": "2027-02-04",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Southwest Minnesota State",
           "venue": "",
-          "city": "Marshall, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16860
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "4:00 P.M. CT",
+          "time": "4:00 PM",
           "opponent": "Sioux Falls",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16861
+          "final": false
         },
         {
           "date": "2027-02-11",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Wayne State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1343,13 +1186,11 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16862
+          "final": false
         },
         {
           "date": "2027-02-13",
-          "time": "3:30 P.M. CT",
+          "time": "3:30 PM",
           "opponent": "Augustana",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1358,28 +1199,24 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16863
+          "final": false
         },
         {
           "date": "2027-02-17",
-          "time": "7:30 P.M. CT",
+          "time": "7:30 PM",
           "opponent": "Winona State",
           "venue": "",
-          "city": "Winona, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16864
+          "final": false
         },
         {
           "date": "2027-02-20",
-          "time": "3:30 P.M. CT",
+          "time": "3:30 PM",
           "opponent": "Concordia-St. Paul",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -1388,41 +1225,49 @@
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16865
+          "final": false
         },
         {
           "date": "2027-02-24",
           "time": null,
           "opponent": "NSIC Playoffs (First Round)",
           "venue": "",
-          "city": "TBD",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16867
+          "final": false
         },
         {
           "date": "2027-02-27",
           "time": null,
           "opponent": "NSIC Playoffs (QF-Championship)",
           "venue": "",
-          "city": "Sioux Falls, S.D. | Pentagon",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Basketball",
           "sport_key": "womens-basketball",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16866
+          "final": false
         }
       ]
+    },
+    {
+      "key": "womens-cross-country",
+      "name": "Women's Cross Country",
+      "gender": "women",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "womens-golf",
+      "name": "Women's Golf",
+      "gender": "women",
+      "status": "ok",
+      "games": []
     },
     {
       "key": "womens-ice-hockey",
@@ -1432,7 +1277,7 @@
       "games": [
         {
           "date": "2027-01-08",
-          "time": "6 p.m.",
+          "time": "6:00 PM",
           "opponent": "Minnesota State",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1441,13 +1286,11 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16687
+          "final": false
         },
         {
           "date": "2027-01-09",
-          "time": "1 p.m.",
+          "time": "1:00 PM",
           "opponent": "Minnesota State",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1456,13 +1299,11 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16688
+          "final": false
         },
         {
           "date": "2027-01-15",
-          "time": "2 p.m.",
+          "time": "2:00 PM",
           "opponent": "St. Thomas",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1471,13 +1312,11 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16689
+          "final": false
         },
         {
           "date": "2027-01-16",
-          "time": "1 p.m.",
+          "time": "1:00 PM",
           "opponent": "St. Thomas",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1486,43 +1325,37 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16690
+          "final": false
         },
         {
           "date": "2027-01-22",
-          "time": "7 p.m.",
+          "time": "7:00 PM",
           "opponent": "Wisconsin",
           "venue": "",
-          "city": "LaBahn Arena • Madison, Wis.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16691
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": "6 p.m.",
+          "time": "6:00 PM",
           "opponent": "Wisconsin",
           "venue": "",
-          "city": "LaBahn Arena • Madison, Wis.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16692
+          "final": false
         },
         {
           "date": "2027-01-29",
-          "time": "6 p.m.",
+          "time": "6:00 PM",
           "opponent": "Minnesota Duluth",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1531,13 +1364,11 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16693
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": "2 p.m.",
+          "time": "2:00 PM",
           "opponent": "Minnesota Duluth",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1546,73 +1377,63 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16694
+          "final": false
         },
         {
           "date": "2027-02-05",
-          "time": "5 p.m.",
+          "time": "5:00 PM",
           "opponent": "Ohio State",
           "venue": "",
-          "city": "OSU Ice Rink • Columbus, Ohio",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16695
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "2 p.m.",
+          "time": "2:00 PM",
           "opponent": "Ohio State",
           "venue": "",
-          "city": "OSU Ice Rink • Columbus, Ohio",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16696
+          "final": false
         },
         {
           "date": "2027-02-12",
-          "time": "6 p.m.",
+          "time": "6:00 PM",
           "opponent": "Bemidji State",
           "venue": "",
-          "city": "Sanford Center • Bemidji, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16697
+          "final": false
         },
         {
           "date": "2027-02-13",
-          "time": "3 p.m.",
+          "time": "3:00 PM",
           "opponent": "Bemidji State",
           "venue": "",
-          "city": "Sanford Center • Bemidji, Minn.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16698
+          "final": false
         },
         {
           "date": "2027-02-19",
-          "time": "6 p.m.",
+          "time": "6:00 PM",
           "opponent": "Minnesota",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
@@ -1621,71 +1442,68 @@
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16699
+          "final": false
         },
         {
           "date": "2027-02-20",
-          "time": "2 p.m.",
+          "time": "2:00 PM",
           "opponent": "Minnesota",
           "venue": "",
-          "city": "Ridder Arena • Minneapolis",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16700
+          "final": false
         },
         {
           "date": "2027-02-26",
-          "time": null,
+          "time": "TBD",
           "opponent": "WCHA First Round (Best-of-Three Series)",
           "venue": "",
-          "city": "Higher Seed",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16785
+          "final": false
         },
         {
           "date": "2027-03-04",
-          "time": null,
+          "time": "TBD",
           "opponent": "WCHA Final Faceoff Semifinals",
           "venue": "",
-          "city": "Lee & Penny Anderson Arena • St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16786
+          "final": false
         },
         {
           "date": "2027-03-06",
-          "time": null,
+          "time": "TBD",
           "opponent": "WCHA Final Faceoff Championship",
           "venue": "",
-          "city": "Lee & Penny Anderson Arena • St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Hockey",
           "sport_key": "womens-ice-hockey",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16787
+          "final": false
         }
       ]
+    },
+    {
+      "key": "womens-soccer",
+      "name": "Women's Soccer",
+      "gender": "women",
+      "status": "ok",
+      "games": []
     },
     {
       "key": "womens-swimming",
@@ -1695,22 +1513,20 @@
       "games": [
         {
           "date": "2027-01-23",
-          "time": null,
+          "time": "TBD",
           "opponent": "MSU Moorhead Invite",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16923
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": null,
+          "time": "TBD",
           "opponent": "SCSU Diving Invite",
           "venue": "Halenbeck Hall Aquatic Center",
           "city": "St. Cloud, Minn.",
@@ -1719,73 +1535,63 @@
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16924
+          "final": false
         },
         {
           "date": "2027-02-10",
-          "time": null,
+          "time": "TBD",
           "opponent": "NSIC Championships",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16925
+          "final": false
         },
         {
           "date": "2027-02-11",
-          "time": null,
+          "time": "TBD",
           "opponent": "NSIC Championships",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16926
+          "final": false
         },
         {
           "date": "2027-02-12",
-          "time": null,
+          "time": "TBD",
           "opponent": "NSIC Championships",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16927
+          "final": false
         },
         {
           "date": "2027-02-13",
-          "time": null,
+          "time": "TBD",
           "opponent": "NSIC Championships",
           "venue": "",
-          "city": "West Fargo, N.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16928
+          "final": false
         },
         {
           "date": "2027-03-10",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
           "city": "Indianapolis, Ind.",
@@ -1794,197 +1600,178 @@
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16929
+          "final": false
         },
         {
           "date": "2027-03-11",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16933
+          "final": false
         },
         {
           "date": "2027-03-12",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16934
+          "final": false
         },
         {
           "date": "2027-03-13",
-          "time": null,
+          "time": "TBD",
           "opponent": "NCAA Championships",
           "venue": "",
-          "city": "Indianapolis, Ind.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Swim & Dive",
           "sport_key": "womens-swimming",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16935
+          "final": false
         }
       ]
     },
     {
-      "key": "women-s-track-field",
+      "key": "womens-tennis",
+      "name": "Women's Tennis",
+      "gender": "women",
+      "status": "ok",
+      "games": []
+    },
+    {
+      "key": "womens-track",
       "name": "Women's Track & Field",
       "gender": "women",
       "status": "ok",
       "games": [
         {
           "date": "2027-01-15",
-          "time": "1 p.m. (Field) | 4 p.m. (Track)",
+          "time": "1:00 PM",
           "opponent": "Tommie Indoor Invitational",
           "venue": "",
-          "city": "Anderson Athletic and Recreation Complex (AARC) • St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16985
+          "final": false
         },
         {
           "date": "2027-01-22",
-          "time": null,
+          "time": "TBA",
           "opponent": "Larry Wieczorek Invitational",
           "venue": "",
-          "city": "Iowa Indoor Track Building • Iowa City, Iowa",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16986
+          "final": false
         },
         {
           "date": "2027-01-23",
-          "time": "10 a.m. (Field) | 11 a.m. (Track)",
+          "time": "10:00 AM",
           "opponent": "Vanessa Seljeskog Classic",
           "venue": "",
-          "city": "Leonard Center • St. Paul, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16987
+          "final": false
         },
         {
           "date": "2027-01-29",
-          "time": null,
+          "time": "TBA",
           "opponent": "CSB Invitational",
           "venue": "",
-          "city": "Donald McNeely Spectrum • Collegeville, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16988
+          "final": false
         },
         {
           "date": "2027-02-05",
-          "time": null,
+          "time": "TBA",
           "opponent": "Frank Sevigne Husker Invitational",
           "venue": "",
-          "city": "Devaney Center Indoor Track • Lincoln, Neb.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16989
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": null,
+          "time": "TBA",
           "opponent": "Gopher Classic",
           "venue": "",
-          "city": "Minnesota Fieldhouse • Minneapolis",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16990
+          "final": false
         },
         {
           "date": "2027-02-19",
-          "time": null,
+          "time": "TBA",
           "opponent": "Snowshoe Open",
           "venue": "",
-          "city": "Minnesota Fieldhouse • Minneapolis",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16991
+          "final": false
         },
         {
           "date": "2027-02-26",
-          "time": "Noon (Friday) | 9 a.m. (Saturday)",
+          "time": "9:00 AM",
           "opponent": "NSIC Indoor Championships",
           "venue": "",
-          "city": "Myers Field House • Mankato, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16992
+          "final": false
         },
         {
           "date": "2027-03-27",
-          "time": null,
+          "time": "TBA",
           "opponent": "USD Early Bird",
           "venue": "",
-          "city": "Lillibridge Track Complex • Vermillion, S.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Women's Track & Field",
-          "sport_key": "women-s-track-field",
+          "sport_key": "womens-track",
           "gender": "women",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16993
+          "final": false
         }
       ]
     },
@@ -1999,34 +1786,30 @@
           "time": null,
           "opponent": "NWCA National Duals",
           "venue": "",
-          "city": "Cedar Falls, Iowa",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16878
+          "final": false
         },
         {
           "date": "2027-01-16",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Worthington Open",
           "venue": "",
-          "city": "Worthington, Minn.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16879
+          "final": false
         },
         {
           "date": "2027-01-17",
-          "time": "1:00 P.M. CT",
+          "time": "1:00 PM",
           "opponent": "Northern State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -2035,58 +1818,50 @@
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16880
+          "final": false
         },
         {
           "date": "2027-01-21",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "UMary",
           "venue": "",
-          "city": "Bismarck, N.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16881
+          "final": false
         },
         {
           "date": "2027-01-30",
-          "time": "2:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "Sioux Falls",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16882
+          "final": false
         },
         {
           "date": "2027-01-31",
-          "time": "2:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "Augustana",
           "venue": "",
-          "city": "Sioux Falls, S.D.",
+          "city": "",
           "home": false,
           "conference": true,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16883
+          "final": false
         },
         {
           "date": "2027-02-04",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Jamestown",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -2095,13 +1870,11 @@
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16884
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "2:00 P.M. CT",
+          "time": "2:00 PM",
           "opponent": "Minot State",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -2110,28 +1883,24 @@
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16885
+          "final": false
         },
         {
           "date": "2027-02-06",
-          "time": "9:00 A.M. CT",
+          "time": "9:00 AM",
           "opponent": "Don Parker Open",
           "venue": "",
-          "city": "Eau Claire, Wis.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16886
+          "final": false
         },
         {
           "date": "2027-02-12",
-          "time": "7:00 P.M. CT",
+          "time": "7:00 PM",
           "opponent": "Parkside",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
@@ -2140,39 +1909,33 @@
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16887
+          "final": false
         },
         {
           "date": "2027-02-27",
-          "time": "10:00 A.M. CT",
+          "time": "10:00 AM",
           "opponent": "Super Region 5 Championships",
           "venue": "",
-          "city": "Aberdeen, S.D.",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16888
+          "final": false
         },
         {
           "date": "2027-03-12",
           "time": null,
           "opponent": "NCAA Wrestling Championships",
           "venue": "",
-          "city": "Cedar Rapids, Iowa",
+          "city": "",
           "home": false,
           "conference": false,
           "sport": "Wrestling",
           "sport_key": "wrestling",
           "gender": "men",
-          "final": false,
-          "status": "SCHEDULED",
-          "id": 16889
+          "final": false
         }
       ]
     }
@@ -2180,7 +1943,7 @@
   "home_games": [
     {
       "date": "2026-12-30",
-      "time": "6:00 P.M CT",
+      "time": "6:00 PM",
       "opponent": "Ripon (WI)",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2189,13 +1952,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16904
+      "final": false
     },
     {
       "date": "2027-01-01",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Alaska",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2204,13 +1965,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16743
+      "final": false
     },
     {
       "date": "2027-01-02",
-      "time": "6:00 P.M. CT",
+      "time": "6:00 PM",
       "opponent": "Alaska",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2219,13 +1978,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16744
+      "final": false
     },
     {
       "date": "2027-01-08",
-      "time": "5:30 P.M. CT",
+      "time": "5:30 PM",
       "opponent": "UMary",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2234,13 +1991,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16819
+      "final": false
     },
     {
       "date": "2027-01-08",
-      "time": "6 p.m.",
+      "time": "6:00 PM",
       "opponent": "Minnesota State",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2249,13 +2004,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16687
+      "final": false
     },
     {
       "date": "2027-01-08",
-      "time": "7:30 P.M. CT",
+      "time": "7:30 PM",
       "opponent": "UMary",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2264,13 +2017,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16852
+      "final": false
     },
     {
       "date": "2027-01-09",
-      "time": "1 p.m.",
+      "time": "1:00 PM",
       "opponent": "Minnesota State",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2279,13 +2030,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16688
+      "final": false
     },
     {
       "date": "2027-01-09",
-      "time": "1:30 P.M. CT",
+      "time": "1:30 PM",
       "opponent": "Minot State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2294,13 +2043,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16820
+      "final": false
     },
     {
       "date": "2027-01-09",
-      "time": "3:30 P.M. CT",
+      "time": "3:30 PM",
       "opponent": "Minot State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2309,13 +2056,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16853
+      "final": false
     },
     {
       "date": "2027-01-15",
-      "time": "2 p.m.",
+      "time": "2:00 PM",
       "opponent": "St. Thomas",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2324,13 +2069,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16689
+      "final": false
     },
     {
       "date": "2027-01-15",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Miami",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2339,13 +2082,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16656
+      "final": false
     },
     {
       "date": "2027-01-16",
-      "time": "1 p.m.",
+      "time": "1:00 PM",
       "opponent": "St. Thomas",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2354,13 +2095,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16690
+      "final": false
     },
     {
       "date": "2027-01-16",
-      "time": "6:00 P.M. CT",
+      "time": "6:00 PM",
       "opponent": "Miami",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2369,13 +2108,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16657
+      "final": false
     },
     {
       "date": "2027-01-17",
-      "time": "1:00 P.M. CT",
+      "time": "1:00 PM",
       "opponent": "Northern State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2384,13 +2121,11 @@
       "sport": "Wrestling",
       "sport_key": "wrestling",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16880
+      "final": false
     },
     {
       "date": "2027-01-22",
-      "time": "5:30 P.M. CT",
+      "time": "5:30 PM",
       "opponent": "Minnesota Crookston",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2399,13 +2134,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16823
+      "final": false
     },
     {
       "date": "2027-01-22",
-      "time": "7:30 P.M. CT",
+      "time": "7:30 PM",
       "opponent": "Minnesota Crookston",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2414,13 +2147,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16856
+      "final": false
     },
     {
       "date": "2027-01-23",
-      "time": "1:30 P.M. CT",
+      "time": "1:30 PM",
       "opponent": "MSU Moorhead",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2429,13 +2160,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16824
+      "final": false
     },
     {
       "date": "2027-01-23",
-      "time": "3:30 P.M. CT",
+      "time": "3:30 PM",
       "opponent": "MSU Moorhead",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2444,13 +2173,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16857
+      "final": false
     },
     {
       "date": "2027-01-29",
-      "time": "6 p.m.",
+      "time": "6:00 PM",
       "opponent": "Minnesota Duluth",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2459,28 +2186,37 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16693
+      "final": false
     },
     {
       "date": "2027-01-30",
-      "time": null,
+      "time": "2:00 PM",
+      "opponent": "Minnesota Duluth",
+      "venue": "Herb Brooks National Hockey Center",
+      "city": "St. Cloud, Minn.",
+      "home": true,
+      "conference": true,
+      "sport": "Women's Hockey",
+      "sport_key": "womens-ice-hockey",
+      "gender": "women",
+      "final": false
+    },
+    {
+      "date": "2027-01-30",
+      "time": "TBD",
       "opponent": "SCSU Diving Invite",
       "venue": "Halenbeck Hall Aquatic Center",
       "city": "St. Cloud, Minn.",
       "home": true,
       "conference": false,
       "sport": "Men's Swim & Dive",
-      "sport_key": "men-s-swim-dive",
+      "sport_key": "mens-swimming",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16955
+      "final": false
     },
     {
       "date": "2027-01-30",
-      "time": null,
+      "time": "TBD",
       "opponent": "SCSU Diving Invite",
       "venue": "Halenbeck Hall Aquatic Center",
       "city": "St. Cloud, Minn.",
@@ -2489,28 +2225,11 @@
       "sport": "Women's Swim & Dive",
       "sport_key": "womens-swimming",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16924
-    },
-    {
-      "date": "2027-01-30",
-      "time": "2 p.m.",
-      "opponent": "Minnesota Duluth",
-      "venue": "Herb Brooks National Hockey Center",
-      "city": "St. Cloud, Minn.",
-      "home": true,
-      "conference": true,
-      "sport": "Women's Hockey",
-      "sport_key": "womens-ice-hockey",
-      "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16694
+      "final": false
     },
     {
       "date": "2027-02-04",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Jamestown",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2519,13 +2238,11 @@
       "sport": "Wrestling",
       "sport_key": "wrestling",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16884
+      "final": false
     },
     {
       "date": "2027-02-06",
-      "time": "2:00 P.M. CT",
+      "time": "2:00 PM",
       "opponent": "Minot State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2534,13 +2251,11 @@
       "sport": "Wrestling",
       "sport_key": "wrestling",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16885
+      "final": false
     },
     {
       "date": "2027-02-11",
-      "time": "5:30 P.M. CT",
+      "time": "5:30 PM",
       "opponent": "Wayne State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2549,13 +2264,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16829
+      "final": false
     },
     {
       "date": "2027-02-11",
-      "time": "7:30 P.M. CT",
+      "time": "7:30 PM",
       "opponent": "Wayne State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2564,13 +2277,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16862
+      "final": false
     },
     {
       "date": "2027-02-12",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Omaha",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2579,13 +2290,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16662
+      "final": false
     },
     {
       "date": "2027-02-12",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Parkside",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2594,13 +2303,11 @@
       "sport": "Wrestling",
       "sport_key": "wrestling",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16887
+      "final": false
     },
     {
       "date": "2027-02-13",
-      "time": "1:30 P.M. CT",
+      "time": "1:30 PM",
       "opponent": "Augustana",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2609,13 +2316,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16830
+      "final": false
     },
     {
       "date": "2027-02-13",
-      "time": "3:30 P.M. CT",
+      "time": "3:30 PM",
       "opponent": "Augustana",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2624,13 +2329,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16863
+      "final": false
     },
     {
       "date": "2027-02-13",
-      "time": "6:00 P.M. CT",
+      "time": "6:00 PM",
       "opponent": "Omaha",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2639,13 +2342,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16663
+      "final": false
     },
     {
       "date": "2027-02-19",
-      "time": "6 p.m.",
+      "time": "6:00 PM",
       "opponent": "Minnesota",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2654,13 +2355,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16699
+      "final": false
     },
     {
       "date": "2027-02-20",
-      "time": "1:30 P.M. CT",
+      "time": "1:30 PM",
       "opponent": "Concordia-St. Paul",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2669,13 +2368,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16832
+      "final": false
     },
     {
       "date": "2027-02-20",
-      "time": "3:30 P.M. CT",
+      "time": "3:30 PM",
       "opponent": "Concordia-St. Paul",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2684,13 +2381,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16865
+      "final": false
     },
     {
       "date": "2027-02-26",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "St. Thomas",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2699,13 +2394,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16666
+      "final": false
     },
     {
       "date": "2027-02-27",
-      "time": "6:00 P.M. CT",
+      "time": "6:00 PM",
       "opponent": "St. Thomas",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2714,28 +2407,24 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16667
+      "final": false
     },
     {
       "date": "2027-03-10",
-      "time": null,
+      "time": "TBD",
       "opponent": "NCAA Championships",
       "venue": "",
       "city": "Indianapolis, Ind.",
       "home": true,
       "conference": false,
       "sport": "Men's Swim & Dive",
-      "sport_key": "men-s-swim-dive",
+      "sport_key": "mens-swimming",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16960
+      "final": false
     },
     {
       "date": "2027-03-10",
-      "time": null,
+      "time": "TBD",
       "opponent": "NCAA Championships",
       "venue": "",
       "city": "Indianapolis, Ind.",
@@ -2744,13 +2433,11 @@
       "sport": "Women's Swim & Dive",
       "sport_key": "womens-swimming",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16929
+      "final": false
     },
     {
       "date": "2027-03-20",
-      "time": "12:00 P.M. CT",
+      "time": "12:00 PM",
       "opponent": "Bemidji State",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
@@ -2759,13 +2446,11 @@
       "sport": "Baseball",
       "sport_key": "baseball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 17018
+      "final": false
     },
     {
       "date": "2027-03-20",
-      "time": "12:00 P.M. CT",
+      "time": "2:00 PM",
       "opponent": "Bemidji State",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
@@ -2774,30 +2459,13 @@
       "sport": "Baseball",
       "sport_key": "baseball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 17020
-    },
-    {
-      "date": "2027-03-20",
-      "time": "2:00 P.M. CT",
-      "opponent": "Bemidji State",
-      "venue": "Joe Faber Field",
-      "city": "St. Cloud, Minn.",
-      "home": true,
-      "conference": true,
-      "sport": "Baseball",
-      "sport_key": "baseball",
-      "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 17019
+      "final": false
     }
   ],
   "next_home_games": [
     {
       "date": "2026-12-30",
-      "time": "6:00 P.M CT",
+      "time": "6:00 PM",
       "opponent": "Ripon (WI)",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2806,13 +2474,11 @@
       "sport": "Men's Basketball",
       "sport_key": "mens-basketball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16904
+      "final": false
     },
     {
       "date": "2027-01-01",
-      "time": "7:00 P.M. CT",
+      "time": "7:00 PM",
       "opponent": "Alaska",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2821,13 +2487,11 @@
       "sport": "Men's Hockey",
       "sport_key": "mens-ice-hockey",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16743
+      "final": false
     },
     {
       "date": "2027-01-08",
-      "time": "6 p.m.",
+      "time": "6:00 PM",
       "opponent": "Minnesota State",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
@@ -2836,13 +2500,11 @@
       "sport": "Women's Hockey",
       "sport_key": "womens-ice-hockey",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16687
+      "final": false
     },
     {
       "date": "2027-01-08",
-      "time": "7:30 P.M. CT",
+      "time": "7:30 PM",
       "opponent": "UMary",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2851,13 +2513,11 @@
       "sport": "Women's Basketball",
       "sport_key": "womens-basketball",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16852
+      "final": false
     },
     {
       "date": "2027-01-17",
-      "time": "1:00 P.M. CT",
+      "time": "1:00 PM",
       "opponent": "Northern State",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
@@ -2866,28 +2526,24 @@
       "sport": "Wrestling",
       "sport_key": "wrestling",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16880
+      "final": false
     },
     {
       "date": "2027-01-30",
-      "time": null,
+      "time": "TBD",
       "opponent": "SCSU Diving Invite",
       "venue": "Halenbeck Hall Aquatic Center",
       "city": "St. Cloud, Minn.",
       "home": true,
       "conference": false,
       "sport": "Men's Swim & Dive",
-      "sport_key": "men-s-swim-dive",
+      "sport_key": "mens-swimming",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16955
+      "final": false
     },
     {
       "date": "2027-01-30",
-      "time": null,
+      "time": "TBD",
       "opponent": "SCSU Diving Invite",
       "venue": "Halenbeck Hall Aquatic Center",
       "city": "St. Cloud, Minn.",
@@ -2896,13 +2552,11 @@
       "sport": "Women's Swim & Dive",
       "sport_key": "womens-swimming",
       "gender": "women",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 16924
+      "final": false
     },
     {
       "date": "2027-03-20",
-      "time": "12:00 P.M. CT",
+      "time": "12:00 PM",
       "opponent": "Bemidji State",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
@@ -2911,9 +2565,7 @@
       "sport": "Baseball",
       "sport_key": "baseball",
       "gender": "men",
-      "final": false,
-      "status": "SCHEDULED",
-      "id": 17018
+      "final": false
     }
   ]
 }
