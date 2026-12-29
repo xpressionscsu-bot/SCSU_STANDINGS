@@ -65,6 +65,62 @@ VENUES = {
 
 HOME_CITY = "St. Cloud, Minn."
 
+# Opponent name (as scsuhuskies.com writes it) -> (school, nickname).
+# Add a line here if the scraper prints "no nickname for ..." in the log.
+TEAMS = {
+    # NCHC / men's hockey
+    "Alaska": ("Alaska Fairbanks", "Nanooks"),
+    "Colorado College": ("Colorado College", "Tigers"),
+    "Denver": ("Denver", "Pioneers"),
+    "Miami": ("Miami (Ohio)", "RedHawks"),
+    "Omaha": ("Omaha", "Mavericks"),
+    "Western Michigan": ("Western Michigan", "Broncos"),
+    "North Dakota": ("North Dakota", "Fighting Hawks"),
+    "Arizona State": ("Arizona State", "Sun Devils"),
+    # WCHA / women's hockey
+    "Minnesota": ("Minnesota", "Golden Gophers"),
+    "Ohio State": ("Ohio State", "Buckeyes"),
+    "Wisconsin": ("Wisconsin", "Badgers"),
+    "Lindenwood": ("Lindenwood", "Lions"),
+    # Shared
+    "St. Thomas": ("St. Thomas", "Tommies"),
+    "Minnesota State": ("Minnesota State", "Mavericks"),
+    "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs"),
+    "Bemidji State": ("Bemidji State", "Beavers"),
+    # NSIC and other opponents
+    "Augustana": ("Augustana (S.D.)", "Vikings"),
+    "Concordia-St. Paul": ("Concordia-St. Paul", "Golden Bears"),
+    "Jamestown": ("Jamestown", "Jimmies"),
+    "Minnesota Crookston": ("Minnesota Crookston", "Golden Eagles"),
+    "Minot State": ("Minot State", "Beavers"),
+    "MSU Moorhead": ("Minnesota State Moorhead", "Dragons"),
+    "Northern State": ("Northern State", "Wolves"),
+    "Sioux Falls": ("Sioux Falls", "Cougars"),
+    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs"),
+    "UMary": ("University of Mary", "Marauders"),
+    "Wayne State": ("Wayne State (Neb.)", "Wildcats"),
+    "Winona State": ("Winona State", "Warriors"),
+    "Upper Iowa": ("Upper Iowa", "Peacocks"),
+    "Parkside": ("Wisconsin-Parkside", "Rangers"),
+    "Ripon (WI)": ("Ripon", "Red Hawks"),
+    "UC Colorado Springs": ("UC Colorado Springs", "Mountain Lions"),
+    "CSU-Pueblo": ("CSU Pueblo", "ThunderWolves"),
+    "Dominican New York": ("Dominican (N.Y.)", "Chargers"),
+    "Wheeling": ("Wheeling", "Cardinals"),
+    "Catawba": ("Catawba", "Indians"),
+}
+_TEAMS_LC = {k.lower(): v for k, v in TEAMS.items()}
+_missing_nicknames = set()
+
+
+def team_info(opponent):
+    """-> (full team name, nickname) or ("", "")."""
+    hit = _TEAMS_LC.get(opponent.lower())
+    if not hit:
+        return "", ""
+    return f"{hit[0]} {hit[1]}", hit[1]
+
+
 # Sports where the "opponent" is really a meet / invitational
 MEET_SPORTS = {
     "mens-swimming", "womens-swimming", "womens-track", "mens-track",
@@ -304,6 +360,12 @@ def parse_event(event):
     is_event = key in MEET_SPORTS or bool(EVENT_RE.search(opponent))
     t = parse_time(event)
 
+    team, nickname = ("", "")
+    if not is_event:
+        team, nickname = team_info(opponent)
+        if not team:
+            _missing_nicknames.add(opponent)
+
     return {
         "date": game_date,
         "time": t,
@@ -313,6 +375,8 @@ def parse_event(event):
             "home" if home else ("neutral" if neutral_site else "away")
         ),
         "opponent": opponent,
+        "team": team,
+        "nickname": nickname,
         "venue": venue,
         "city": city,
         "home": bool(home),
@@ -602,6 +666,9 @@ def main():
             )
 
         schedule = build_schedule(games)
+
+        for name in sorted(_missing_nicknames):
+            print(f"[schedule] no nickname for: {name}", file=sys.stderr)
 
         print("\n===== SCHEDULE SUMMARY =====")
 
