@@ -65,60 +65,60 @@ VENUES = {
 
 HOME_CITY = "St. Cloud, Minn."
 
-# Opponent name (as scsuhuskies.com writes it) -> (school, nickname).
+# Opponent name (as scsuhuskies.com writes it) -> (school, nickname, tricode).
 # Add a line here if the scraper prints "no nickname for ..." in the log.
 TEAMS = {
     # NCHC / men's hockey
-    "Alaska": ("Alaska Fairbanks", "Nanooks"),
-    "Colorado College": ("Colorado College", "Tigers"),
-    "Denver": ("Denver", "Pioneers"),
-    "Miami": ("Miami (Ohio)", "RedHawks"),
-    "Omaha": ("Omaha", "Mavericks"),
-    "Western Michigan": ("Western Michigan", "Broncos"),
-    "North Dakota": ("North Dakota", "Fighting Hawks"),
-    "Arizona State": ("Arizona State", "Sun Devils"),
+    "Alaska": ("Alaska Fairbanks", "Nanooks", "UAF"),
+    "Colorado College": ("Colorado College", "Tigers", "CCO"),
+    "Denver": ("Denver", "Pioneers", "DEN"),
+    "Miami": ("Miami (Ohio)", "RedHawks", "MIA"),
+    "Omaha": ("Omaha", "Mavericks", "UNO"),
+    "Western Michigan": ("Western Michigan", "Broncos", "WMU"),
+    "North Dakota": ("North Dakota", "Fighting Hawks", "UND"),
+    "Arizona State": ("Arizona State", "Sun Devils", "ASU"),
     # WCHA / women's hockey
-    "Minnesota": ("Minnesota", "Golden Gophers"),
-    "Ohio State": ("Ohio State", "Buckeyes"),
-    "Wisconsin": ("Wisconsin", "Badgers"),
-    "Lindenwood": ("Lindenwood", "Lions"),
+    "Minnesota": ("Minnesota", "Golden Gophers", "MIN"),
+    "Ohio State": ("Ohio State", "Buckeyes", "OSU"),
+    "Wisconsin": ("Wisconsin", "Badgers", "WIS"),
+    "Lindenwood": ("Lindenwood", "Lions", "LIN"),
     # Shared
-    "St. Thomas": ("St. Thomas", "Tommies"),
-    "Minnesota State": ("Minnesota State", "Mavericks"),
-    "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs"),
-    "Bemidji State": ("Bemidji State", "Beavers"),
+    "St. Thomas": ("St. Thomas", "Tommies", "UST"),
+    "Minnesota State": ("Minnesota State", "Mavericks", "MNS"),
+    "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs", "UMD"),
+    "Bemidji State": ("Bemidji State", "Beavers", "BSU"),
     # NSIC and other opponents
-    "Augustana": ("Augustana (S.D.)", "Vikings"),
-    "Concordia-St. Paul": ("Concordia-St. Paul", "Golden Bears"),
-    "Jamestown": ("Jamestown", "Jimmies"),
-    "Minnesota Crookston": ("Minnesota Crookston", "Golden Eagles"),
-    "Minot State": ("Minot State", "Beavers"),
-    "MSU Moorhead": ("Minnesota State Moorhead", "Dragons"),
-    "Northern State": ("Northern State", "Wolves"),
-    "Sioux Falls": ("Sioux Falls", "Cougars"),
-    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs"),
-    "UMary": ("University of Mary", "Marauders"),
-    "Wayne State": ("Wayne State (Neb.)", "Wildcats"),
-    "Winona State": ("Winona State", "Warriors"),
-    "Upper Iowa": ("Upper Iowa", "Peacocks"),
-    "Parkside": ("Wisconsin-Parkside", "Rangers"),
-    "Ripon (WI)": ("Ripon", "Red Hawks"),
-    "UC Colorado Springs": ("UC Colorado Springs", "Mountain Lions"),
-    "CSU-Pueblo": ("CSU Pueblo", "ThunderWolves"),
-    "Dominican New York": ("Dominican (N.Y.)", "Chargers"),
-    "Wheeling": ("Wheeling", "Cardinals"),
-    "Catawba": ("Catawba", "Indians"),
+    "Augustana": ("Augustana (S.D.)", "Vikings", "AUG"),
+    "Concordia-St. Paul": ("Concordia-St. Paul", "Golden Bears", "CSP"),
+    "Jamestown": ("Jamestown", "Jimmies", "JAM"),
+    "Minnesota Crookston": ("Minnesota Crookston", "Golden Eagles", "UMC"),
+    "Minot State": ("Minot State", "Beavers", "MNO"),
+    "MSU Moorhead": ("Minnesota State Moorhead", "Dragons", "MSM"),
+    "Northern State": ("Northern State", "Wolves", "NSU"),
+    "Sioux Falls": ("Sioux Falls", "Cougars", "USF"),
+    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs", "SMS"),
+    "UMary": ("University of Mary", "Marauders", "UMY"),
+    "Wayne State": ("Wayne State (Neb.)", "Wildcats", "WSC"),
+    "Winona State": ("Winona State", "Warriors", "WSU"),
+    "Upper Iowa": ("Upper Iowa", "Peacocks", "UIU"),
+    "Parkside": ("Wisconsin-Parkside", "Rangers", "PAR"),
+    "Ripon (WI)": ("Ripon", "Red Hawks", "RIP"),
+    "UC Colorado Springs": ("UC Colorado Springs", "Mountain Lions", "UCS"),
+    "CSU-Pueblo": ("CSU Pueblo", "ThunderWolves", "PUE"),
+    "Dominican New York": ("Dominican (N.Y.)", "Chargers", "DOM"),
+    "Wheeling": ("Wheeling", "Cardinals", "WHL"),
+    "Catawba": ("Catawba", "Indians", "CAT"),
 }
 _TEAMS_LC = {k.lower(): v for k, v in TEAMS.items()}
 _missing_nicknames = set()
 
 
 def team_info(opponent):
-    """-> (full team name, nickname) or ("", "")."""
+    """-> (full team name, nickname, tricode) or ("", "", "")."""
     hit = _TEAMS_LC.get(opponent.lower())
     if not hit:
-        return "", ""
-    return f"{hit[0]} {hit[1]}", hit[1]
+        return "", "", ""
+    return f"{hit[0]} {hit[1]}", hit[1], hit[2]
 
 
 # Sports where the "opponent" is really a meet / invitational
@@ -360,9 +360,9 @@ def parse_event(event):
     is_event = key in MEET_SPORTS or bool(EVENT_RE.search(opponent))
     t = parse_time(event)
 
-    team, nickname = ("", "")
+    team, nickname, tricode = ("", "", "")
     if not is_event:
-        team, nickname = team_info(opponent)
+        team, nickname, tricode = team_info(opponent)
         if not team:
             _missing_nicknames.add(opponent)
 
@@ -377,6 +377,7 @@ def parse_event(event):
         "opponent": opponent,
         "team": team,
         "nickname": nickname,
+        "tricode": tricode,
         "venue": venue,
         "city": city,
         "home": bool(home),
@@ -588,6 +589,23 @@ def build_schedule(games):
         game["date"] = f"{d.strftime('%B')} {d.day}"
         game["date_iso"] = iso
 
+    # Tree of every opponent: tricode -> school, nickname, sports faced
+    teams = {}
+    for g in games:
+        if not g.get("tricode"):
+            continue
+        school = g["team"][: -len(g["nickname"])].strip()
+        t = teams.setdefault(g["tricode"], {
+            "name": g["opponent"],
+            "school": school,
+            "nickname": g["nickname"],
+            "team": g["team"],
+            "sports": [],
+        })
+        if g["sport_key"] not in t["sports"]:
+            t["sports"].append(g["sport_key"])
+    teams = dict(sorted(teams.items()))
+
     return {
         "generated_at": now_iso(),
         "source": f"{BASE}/calendar",
@@ -596,6 +614,7 @@ def build_schedule(games):
         "sports": sports,
         "home_games": home_games,
         "next_home_games": next_home_games,
+        "teams": teams,
     }
 
 
