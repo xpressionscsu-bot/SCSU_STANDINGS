@@ -559,7 +559,11 @@ def build_schedule(games):
         if key not in next_by_sport:
             next_by_sport[key] = game
 
-    next_home_games = sorted(next_by_sport.values(), key=sort_key)
+    # Keyed by sport (mens-ice-hockey, womens-basketball, ...), soonest first
+    next_home_games = {
+        g["sport_key"]: g
+        for g in sorted(next_by_sport.values(), key=sort_key)
+    }
 
     # Include sports with no scheduled games in the output
     known_sports = {}
