@@ -623,10 +623,12 @@ def build_schedule(games):
         else:
             name = game["opponent"]
         name = re.sub(r"\s*\(.*?\)", "", name)  # "Miami (Ohio)" -> "Miami"
+        name = name.upper()
         return {
             "date": f"{d.strftime('%b').upper()} {d.day}",
             "time": f"@ {game['time']}",
-            "team": name.upper(),
+            "team": name,
+            "logo": f"D:\\HOCKEY\\Images\\TEAM LOGO\\{name}.png",
         }
 
     hockey_next_home_games = {}
