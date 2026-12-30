@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-29T20:16:47Z",
+  "generated_at": "2026-12-30T18:32:50Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
+  "today": "2026-12-30",
   "sports": [
     {
       "key": "baseball",
@@ -30,7 +31,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 31",
@@ -50,7 +53,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-31"
+          "date_iso": "2027-01-31",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 1",
@@ -70,7 +75,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-01"
+          "date_iso": "2027-02-01",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 4",
@@ -90,7 +97,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-04"
+          "date_iso": "2027-02-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 5",
@@ -110,7 +119,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-05"
+          "date_iso": "2027-02-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 5",
@@ -130,7 +141,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-05"
+          "date_iso": "2027-02-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 19",
@@ -150,7 +163,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-19"
+          "date_iso": "2027-02-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -170,7 +185,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 21",
@@ -190,7 +207,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-21"
+          "date_iso": "2027-02-21",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 6",
@@ -210,7 +229,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-06"
+          "date_iso": "2027-03-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 7",
@@ -230,7 +251,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-07"
+          "date_iso": "2027-03-07",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 8",
@@ -250,7 +273,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-08"
+          "date_iso": "2027-03-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 10",
@@ -270,7 +295,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-10"
+          "date_iso": "2027-03-10",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 11",
@@ -290,7 +317,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-11"
+          "date_iso": "2027-03-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 11",
@@ -310,7 +339,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-11"
+          "date_iso": "2027-03-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 12",
@@ -330,7 +361,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-12"
+          "date_iso": "2027-03-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 20",
@@ -350,7 +383,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-20"
+          "date_iso": "2027-03-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 20",
@@ -370,7 +405,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-20"
+          "date_iso": "2027-03-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 26",
@@ -390,7 +427,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-26"
+          "date_iso": "2027-03-26",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 26",
@@ -410,7 +449,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-26"
+          "date_iso": "2027-03-26",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 27",
@@ -430,7 +471,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-27"
+          "date_iso": "2027-03-27",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 3",
@@ -450,7 +493,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-03"
+          "date_iso": "2027-04-03",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 3",
@@ -470,7 +515,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-03"
+          "date_iso": "2027-04-03",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 4",
@@ -490,7 +537,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-04"
+          "date_iso": "2027-04-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 7",
@@ -510,7 +559,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-07"
+          "date_iso": "2027-04-07",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 7",
@@ -530,7 +581,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-07"
+          "date_iso": "2027-04-07",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 14",
@@ -550,7 +603,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-14"
+          "date_iso": "2027-04-14",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 17",
@@ -570,7 +625,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-17"
+          "date_iso": "2027-04-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 17",
@@ -590,7 +647,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-17"
+          "date_iso": "2027-04-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 18",
@@ -610,7 +669,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-18"
+          "date_iso": "2027-04-18",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 21",
@@ -630,7 +691,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-21"
+          "date_iso": "2027-04-21",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 21",
@@ -650,7 +713,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-21"
+          "date_iso": "2027-04-21",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 24",
@@ -670,7 +735,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-24"
+          "date_iso": "2027-04-24",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 24",
@@ -690,7 +757,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-24"
+          "date_iso": "2027-04-24",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 25",
@@ -710,7 +779,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-25"
+          "date_iso": "2027-04-25",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 28",
@@ -730,7 +801,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-28"
+          "date_iso": "2027-04-28",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 28",
@@ -750,7 +823,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-28"
+          "date_iso": "2027-04-28",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 1",
@@ -770,7 +845,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-01"
+          "date_iso": "2027-05-01",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 1",
@@ -790,7 +867,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-01"
+          "date_iso": "2027-05-01",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 2",
@@ -810,7 +889,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-02"
+          "date_iso": "2027-05-02",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 4",
@@ -830,7 +911,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-04"
+          "date_iso": "2027-05-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 4",
@@ -850,7 +933,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-04"
+          "date_iso": "2027-05-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 7",
@@ -870,7 +955,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-07"
+          "date_iso": "2027-05-07",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 8",
@@ -890,7 +977,9 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-08"
+          "date_iso": "2027-05-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 12",
@@ -910,9 +999,55 @@
           "sport_key": "baseball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-05-12"
+          "date_iso": "2027-05-12",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 30",
+        "time": "1:00 PM",
+        "start": "2027-01-30T13:00:00-06:00",
+        "type": "game",
+        "location": "away",
+        "opponent": "UC Colorado Springs",
+        "team": "UC Colorado Springs Mountain Lions",
+        "nickname": "Mountain Lions",
+        "tricode": "UCS",
+        "venue": "",
+        "city": "Colorado Springs, Colo.",
+        "home": false,
+        "conference": false,
+        "sport": "Baseball",
+        "sport_key": "baseball",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-30",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "March 20",
+        "time": "12:00 PM",
+        "start": "2027-03-20T12:00:00-05:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Bemidji State",
+        "team": "Bemidji State Beavers",
+        "nickname": "Beavers",
+        "tricode": "BSU",
+        "venue": "Joe Faber Field",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Baseball",
+        "sport_key": "baseball",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-03-20",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "mens-basketball",
@@ -940,7 +1075,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2026-12-30"
+          "date_iso": "2026-12-30",
+          "is_today": true,
+          "day_label": "Today"
         },
         {
           "date": "January 2",
@@ -960,7 +1097,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-02"
+          "date_iso": "2027-01-02",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 8",
@@ -980,7 +1119,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-08"
+          "date_iso": "2027-01-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 9",
@@ -1000,7 +1141,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-09"
+          "date_iso": "2027-01-09",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 15",
@@ -1020,7 +1163,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 16",
@@ -1040,7 +1185,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-16"
+          "date_iso": "2027-01-16",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 22",
@@ -1060,7 +1207,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-22"
+          "date_iso": "2027-01-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -1080,7 +1229,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 29",
@@ -1100,7 +1251,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-29"
+          "date_iso": "2027-01-29",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -1120,7 +1273,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 4",
@@ -1140,7 +1295,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-04"
+          "date_iso": "2027-02-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -1160,7 +1317,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 11",
@@ -1180,7 +1339,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-11"
+          "date_iso": "2027-02-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 13",
@@ -1200,7 +1361,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-13"
+          "date_iso": "2027-02-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 17",
@@ -1220,7 +1383,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-17"
+          "date_iso": "2027-02-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -1240,7 +1405,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 24",
@@ -1260,7 +1427,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-24"
+          "date_iso": "2027-02-24",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 13",
@@ -1280,7 +1449,9 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-13"
+          "date_iso": "2027-03-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 23",
@@ -1300,9 +1471,55 @@
           "sport_key": "mens-basketball",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-23"
+          "date_iso": "2027-03-23",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "December 30",
+        "time": "6:00 PM",
+        "start": "2026-12-30T18:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Ripon (WI)",
+        "team": "Ripon Red Hawks",
+        "nickname": "Red Hawks",
+        "tricode": "RIP",
+        "venue": "Halenbeck Hall",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": false,
+        "sport": "Men's Basketball",
+        "sport_key": "mens-basketball",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2026-12-30",
+        "is_today": true,
+        "day_label": "Today"
+      },
+      "next_home_game": {
+        "date": "January 8",
+        "time": "5:30 PM",
+        "start": "2027-01-08T17:30:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "UMary",
+        "team": "University of Mary Marauders",
+        "nickname": "Marauders",
+        "tricode": "UMY",
+        "venue": "Halenbeck Hall",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Men's Basketball",
+        "sport_key": "mens-basketball",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "mens-cross-country",
@@ -1311,7 +1528,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "mens-golf",
@@ -1320,7 +1539,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "mens-ice-hockey",
@@ -1348,7 +1569,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-01"
+          "date_iso": "2027-01-01",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 2",
@@ -1368,7 +1591,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-02"
+          "date_iso": "2027-01-02",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 8",
@@ -1388,7 +1613,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-08"
+          "date_iso": "2027-01-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 9",
@@ -1408,7 +1635,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-09"
+          "date_iso": "2027-01-09",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 15",
@@ -1428,7 +1657,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 16",
@@ -1448,7 +1679,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-16"
+          "date_iso": "2027-01-16",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 22",
@@ -1468,7 +1701,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-22"
+          "date_iso": "2027-01-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -1488,7 +1723,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -1508,7 +1745,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 5",
@@ -1528,7 +1767,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-05"
+          "date_iso": "2027-02-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -1548,7 +1789,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 12",
@@ -1568,7 +1811,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-12"
+          "date_iso": "2027-02-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 13",
@@ -1588,7 +1833,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-13"
+          "date_iso": "2027-02-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 19",
@@ -1608,7 +1855,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-19"
+          "date_iso": "2027-02-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -1628,7 +1877,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 26",
@@ -1648,7 +1899,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-26"
+          "date_iso": "2027-02-26",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 27",
@@ -1668,7 +1921,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-27"
+          "date_iso": "2027-02-27",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 5",
@@ -1688,7 +1943,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-05"
+          "date_iso": "2027-03-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 12",
@@ -1708,7 +1965,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-12"
+          "date_iso": "2027-03-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 13",
@@ -1728,7 +1987,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-13"
+          "date_iso": "2027-03-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 19",
@@ -1748,7 +2009,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-19"
+          "date_iso": "2027-03-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 25",
@@ -1768,7 +2031,9 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-25"
+          "date_iso": "2027-03-25",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 8",
@@ -1788,9 +2053,55 @@
           "sport_key": "mens-ice-hockey",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-04-08"
+          "date_iso": "2027-04-08",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 1",
+        "time": "7:00 PM",
+        "start": "2027-01-01T19:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Alaska",
+        "team": "Alaska Fairbanks Nanooks",
+        "nickname": "Nanooks",
+        "tricode": "UAF",
+        "venue": "Herb Brooks National Hockey Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": false,
+        "sport": "Men's Hockey",
+        "sport_key": "mens-ice-hockey",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-01",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 1",
+        "time": "7:00 PM",
+        "start": "2027-01-01T19:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Alaska",
+        "team": "Alaska Fairbanks Nanooks",
+        "nickname": "Nanooks",
+        "tricode": "UAF",
+        "venue": "Herb Brooks National Hockey Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": false,
+        "sport": "Men's Hockey",
+        "sport_key": "mens-ice-hockey",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-01",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "mens-soccer",
@@ -1799,7 +2110,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "mens-swimming",
@@ -1827,7 +2140,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -1847,7 +2162,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -1867,7 +2184,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 17",
@@ -1887,7 +2206,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-17"
+          "date_iso": "2027-02-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 18",
@@ -1907,7 +2228,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-18"
+          "date_iso": "2027-02-18",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 19",
@@ -1927,7 +2250,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-19"
+          "date_iso": "2027-02-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -1947,7 +2272,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 10",
@@ -1967,7 +2294,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-10"
+          "date_iso": "2027-03-10",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 11",
@@ -1987,7 +2316,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-11"
+          "date_iso": "2027-03-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 12",
@@ -2007,7 +2338,9 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-12"
+          "date_iso": "2027-03-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 13",
@@ -2027,9 +2360,55 @@
           "sport_key": "mens-swimming",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-13"
+          "date_iso": "2027-03-13",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 15",
+        "time": "TBD",
+        "start": null,
+        "type": "event",
+        "location": "away",
+        "opponent": "South Dakota State",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "",
+        "city": "Brookings, S.D.",
+        "home": false,
+        "conference": false,
+        "sport": "Men's Swim & Dive",
+        "sport_key": "mens-swimming",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-15",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 30",
+        "time": "TBD",
+        "start": null,
+        "type": "event",
+        "location": "home",
+        "opponent": "SCSU Diving Invite",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "Halenbeck Hall Aquatic Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": false,
+        "sport": "Men's Swim & Dive",
+        "sport_key": "mens-swimming",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-30",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "nordic-skiing",
@@ -2038,7 +2417,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "softball",
@@ -2047,7 +2428,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "volleyball",
@@ -2056,7 +2439,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "womens-basketball",
@@ -2084,7 +2469,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-02"
+          "date_iso": "2027-01-02",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 8",
@@ -2104,7 +2491,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-08"
+          "date_iso": "2027-01-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 9",
@@ -2124,7 +2513,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-09"
+          "date_iso": "2027-01-09",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 15",
@@ -2144,7 +2535,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 16",
@@ -2164,7 +2557,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-16"
+          "date_iso": "2027-01-16",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 22",
@@ -2184,7 +2579,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-22"
+          "date_iso": "2027-01-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -2204,7 +2601,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 29",
@@ -2224,7 +2623,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-29"
+          "date_iso": "2027-01-29",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -2244,7 +2645,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 4",
@@ -2264,7 +2667,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-04"
+          "date_iso": "2027-02-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -2284,7 +2689,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 11",
@@ -2304,7 +2711,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-11"
+          "date_iso": "2027-02-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 13",
@@ -2324,7 +2733,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-13"
+          "date_iso": "2027-02-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 17",
@@ -2344,7 +2755,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-17"
+          "date_iso": "2027-02-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -2364,7 +2777,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 24",
@@ -2384,7 +2799,9 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-24"
+          "date_iso": "2027-02-24",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 27",
@@ -2404,9 +2821,55 @@
           "sport_key": "womens-basketball",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-27"
+          "date_iso": "2027-02-27",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 2",
+        "time": "3:00 PM",
+        "start": "2027-01-02T15:00:00-06:00",
+        "type": "game",
+        "location": "away",
+        "opponent": "Minnesota State",
+        "team": "Minnesota State Mavericks",
+        "nickname": "Mavericks",
+        "tricode": "MNS",
+        "venue": "",
+        "city": "Mankato, Minn.",
+        "home": false,
+        "conference": true,
+        "sport": "Women's Basketball",
+        "sport_key": "womens-basketball",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-02",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 8",
+        "time": "7:30 PM",
+        "start": "2027-01-08T19:30:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "UMary",
+        "team": "University of Mary Marauders",
+        "nickname": "Marauders",
+        "tricode": "UMY",
+        "venue": "Halenbeck Hall",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Women's Basketball",
+        "sport_key": "womens-basketball",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "womens-cross-country",
@@ -2415,7 +2878,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "womens-golf",
@@ -2424,7 +2889,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "womens-ice-hockey",
@@ -2452,7 +2919,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-08"
+          "date_iso": "2027-01-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 9",
@@ -2472,7 +2941,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-09"
+          "date_iso": "2027-01-09",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 15",
@@ -2492,7 +2963,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 16",
@@ -2512,7 +2985,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-16"
+          "date_iso": "2027-01-16",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 22",
@@ -2532,7 +3007,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-22"
+          "date_iso": "2027-01-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -2552,7 +3029,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 29",
@@ -2572,7 +3051,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-29"
+          "date_iso": "2027-01-29",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -2592,7 +3073,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 5",
@@ -2612,7 +3095,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-05"
+          "date_iso": "2027-02-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -2632,7 +3117,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 12",
@@ -2652,7 +3139,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-12"
+          "date_iso": "2027-02-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 13",
@@ -2672,7 +3161,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-13"
+          "date_iso": "2027-02-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 19",
@@ -2692,7 +3183,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-19"
+          "date_iso": "2027-02-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 20",
@@ -2712,7 +3205,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-20"
+          "date_iso": "2027-02-20",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 26",
@@ -2732,7 +3227,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-26"
+          "date_iso": "2027-02-26",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 4",
@@ -2752,7 +3249,9 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-04"
+          "date_iso": "2027-03-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 6",
@@ -2772,9 +3271,55 @@
           "sport_key": "womens-ice-hockey",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-06"
+          "date_iso": "2027-03-06",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 8",
+        "time": "6:00 PM",
+        "start": "2027-01-08T18:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Minnesota State",
+        "team": "Minnesota State Mavericks",
+        "nickname": "Mavericks",
+        "tricode": "MNS",
+        "venue": "Herb Brooks National Hockey Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Women's Hockey",
+        "sport_key": "womens-ice-hockey",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 8",
+        "time": "6:00 PM",
+        "start": "2027-01-08T18:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Minnesota State",
+        "team": "Minnesota State Mavericks",
+        "nickname": "Mavericks",
+        "tricode": "MNS",
+        "venue": "Herb Brooks National Hockey Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Women's Hockey",
+        "sport_key": "womens-ice-hockey",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "womens-soccer",
@@ -2783,7 +3328,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "womens-swimming",
@@ -2811,7 +3358,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -2831,7 +3380,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 10",
@@ -2851,7 +3402,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-10"
+          "date_iso": "2027-02-10",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 11",
@@ -2871,7 +3424,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-11"
+          "date_iso": "2027-02-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 12",
@@ -2891,7 +3446,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-12"
+          "date_iso": "2027-02-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 13",
@@ -2911,7 +3468,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-13"
+          "date_iso": "2027-02-13",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 10",
@@ -2931,7 +3490,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-10"
+          "date_iso": "2027-03-10",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 11",
@@ -2951,7 +3512,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-11"
+          "date_iso": "2027-03-11",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 12",
@@ -2971,7 +3534,9 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-12"
+          "date_iso": "2027-03-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 13",
@@ -2991,9 +3556,55 @@
           "sport_key": "womens-swimming",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-13"
+          "date_iso": "2027-03-13",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 23",
+        "time": "TBD",
+        "start": null,
+        "type": "event",
+        "location": "away",
+        "opponent": "MSU Moorhead Invite",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "",
+        "city": "West Fargo, N.D.",
+        "home": false,
+        "conference": false,
+        "sport": "Women's Swim & Dive",
+        "sport_key": "womens-swimming",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-23",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 30",
+        "time": "TBD",
+        "start": null,
+        "type": "event",
+        "location": "home",
+        "opponent": "SCSU Diving Invite",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "Halenbeck Hall Aquatic Center",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": false,
+        "sport": "Women's Swim & Dive",
+        "sport_key": "womens-swimming",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-30",
+        "is_today": false,
+        "day_label": ""
+      }
     },
     {
       "key": "womens-tennis",
@@ -3002,7 +3613,9 @@
       "status": "ok",
       "game_count": 0,
       "home_count": 0,
-      "games": []
+      "games": [],
+      "next_game": null,
+      "next_home_game": null
     },
     {
       "key": "womens-track",
@@ -3030,7 +3643,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-15"
+          "date_iso": "2027-01-15",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 22",
@@ -3050,7 +3665,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-22"
+          "date_iso": "2027-01-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 23",
@@ -3070,7 +3687,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-23"
+          "date_iso": "2027-01-23",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 29",
@@ -3090,7 +3709,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-01-29"
+          "date_iso": "2027-01-29",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 5",
@@ -3110,7 +3731,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-05"
+          "date_iso": "2027-02-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -3130,7 +3753,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 19",
@@ -3150,7 +3775,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-19"
+          "date_iso": "2027-02-19",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 26",
@@ -3170,7 +3797,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-02-26"
+          "date_iso": "2027-02-26",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 27",
@@ -3190,7 +3819,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-03-27"
+          "date_iso": "2027-03-27",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 2",
@@ -3210,7 +3841,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-04-02"
+          "date_iso": "2027-04-02",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 10",
@@ -3230,7 +3863,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-04-10"
+          "date_iso": "2027-04-10",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 17",
@@ -3250,7 +3885,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-04-17"
+          "date_iso": "2027-04-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 22",
@@ -3270,7 +3907,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-04-22"
+          "date_iso": "2027-04-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "April 22",
@@ -3290,7 +3929,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-04-22"
+          "date_iso": "2027-04-22",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 5",
@@ -3310,7 +3951,9 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-05-05"
+          "date_iso": "2027-05-05",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "May 13",
@@ -3330,9 +3973,34 @@
           "sport_key": "womens-track",
           "gender": "women",
           "final": false,
-          "date_iso": "2027-05-13"
+          "date_iso": "2027-05-13",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 15",
+        "time": "1:00 PM",
+        "start": "2027-01-15T13:00:00-06:00",
+        "type": "event",
+        "location": "away",
+        "opponent": "Tommie Indoor Invitational",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "",
+        "city": "Anderson Athletic and Recreation Complex (AARC) • St. Paul, Minn.",
+        "home": false,
+        "conference": false,
+        "sport": "Women's Track & Field",
+        "sport_key": "womens-track",
+        "gender": "women",
+        "final": false,
+        "date_iso": "2027-01-15",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": null
     },
     {
       "key": "wrestling",
@@ -3360,7 +4028,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-08"
+          "date_iso": "2027-01-08",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 16",
@@ -3380,7 +4050,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-16"
+          "date_iso": "2027-01-16",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 17",
@@ -3400,7 +4072,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-17"
+          "date_iso": "2027-01-17",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 21",
@@ -3420,7 +4094,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-21"
+          "date_iso": "2027-01-21",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 30",
@@ -3440,7 +4116,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-30"
+          "date_iso": "2027-01-30",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "January 31",
@@ -3460,7 +4138,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-01-31"
+          "date_iso": "2027-01-31",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 4",
@@ -3480,7 +4160,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-04"
+          "date_iso": "2027-02-04",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -3500,7 +4182,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 6",
@@ -3520,7 +4204,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-06"
+          "date_iso": "2027-02-06",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 12",
@@ -3540,7 +4226,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-12"
+          "date_iso": "2027-02-12",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "February 27",
@@ -3560,7 +4248,9 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-02-27"
+          "date_iso": "2027-02-27",
+          "is_today": false,
+          "day_label": ""
         },
         {
           "date": "March 12",
@@ -3580,9 +4270,55 @@
           "sport_key": "wrestling",
           "gender": "men",
           "final": false,
-          "date_iso": "2027-03-12"
+          "date_iso": "2027-03-12",
+          "is_today": false,
+          "day_label": ""
         }
-      ]
+      ],
+      "next_game": {
+        "date": "January 8",
+        "time": "TBD",
+        "start": null,
+        "type": "event",
+        "location": "away",
+        "opponent": "NWCA National Duals",
+        "team": "",
+        "nickname": "",
+        "tricode": "",
+        "venue": "",
+        "city": "Cedar Falls, Iowa",
+        "home": false,
+        "conference": false,
+        "sport": "Wrestling",
+        "sport_key": "wrestling",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
+      },
+      "next_home_game": {
+        "date": "January 17",
+        "time": "1:00 PM",
+        "start": "2027-01-17T13:00:00-06:00",
+        "type": "game",
+        "location": "home",
+        "opponent": "Northern State",
+        "team": "Northern State Wolves",
+        "nickname": "Wolves",
+        "tricode": "NSU",
+        "venue": "Halenbeck Hall",
+        "city": "St. Cloud, Minn.",
+        "home": true,
+        "conference": true,
+        "sport": "Wrestling",
+        "sport_key": "wrestling",
+        "gender": "men",
+        "final": false,
+        "date_iso": "2027-01-17",
+        "is_today": false,
+        "day_label": ""
+      }
     }
   ],
   "home_games": [
@@ -3604,7 +4340,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2026-12-30"
+      "date_iso": "2026-12-30",
+      "is_today": true,
+      "day_label": "Today"
     },
     {
       "date": "January 1",
@@ -3624,7 +4362,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-01"
+      "date_iso": "2027-01-01",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 2",
@@ -3644,7 +4384,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-02"
+      "date_iso": "2027-01-02",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 8",
@@ -3664,7 +4406,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-08"
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 8",
@@ -3684,7 +4428,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-08"
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 8",
@@ -3704,7 +4450,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-08"
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 9",
@@ -3724,7 +4472,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-09"
+      "date_iso": "2027-01-09",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 9",
@@ -3744,7 +4494,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-09"
+      "date_iso": "2027-01-09",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 9",
@@ -3764,7 +4516,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-09"
+      "date_iso": "2027-01-09",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 15",
@@ -3784,7 +4538,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-15"
+      "date_iso": "2027-01-15",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 15",
@@ -3804,7 +4560,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-15"
+      "date_iso": "2027-01-15",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 16",
@@ -3824,7 +4582,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-16"
+      "date_iso": "2027-01-16",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 16",
@@ -3844,7 +4604,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-16"
+      "date_iso": "2027-01-16",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 17",
@@ -3864,7 +4626,9 @@
       "sport_key": "wrestling",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-17"
+      "date_iso": "2027-01-17",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 22",
@@ -3884,7 +4648,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-22"
+      "date_iso": "2027-01-22",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 22",
@@ -3904,7 +4670,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-22"
+      "date_iso": "2027-01-22",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 23",
@@ -3924,7 +4692,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-23"
+      "date_iso": "2027-01-23",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 23",
@@ -3944,7 +4714,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-23"
+      "date_iso": "2027-01-23",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 29",
@@ -3964,7 +4736,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-29"
+      "date_iso": "2027-01-29",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 30",
@@ -3984,7 +4758,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-30"
+      "date_iso": "2027-01-30",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 30",
@@ -4004,7 +4780,9 @@
       "sport_key": "mens-swimming",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-30"
+      "date_iso": "2027-01-30",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 30",
@@ -4024,7 +4802,9 @@
       "sport_key": "womens-swimming",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-30"
+      "date_iso": "2027-01-30",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 4",
@@ -4044,7 +4824,9 @@
       "sport_key": "wrestling",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-04"
+      "date_iso": "2027-02-04",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 6",
@@ -4064,7 +4846,9 @@
       "sport_key": "wrestling",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-06"
+      "date_iso": "2027-02-06",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 11",
@@ -4084,7 +4868,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-11"
+      "date_iso": "2027-02-11",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 11",
@@ -4104,7 +4890,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-02-11"
+      "date_iso": "2027-02-11",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 12",
@@ -4124,7 +4912,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-12"
+      "date_iso": "2027-02-12",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 12",
@@ -4144,7 +4934,9 @@
       "sport_key": "wrestling",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-12"
+      "date_iso": "2027-02-12",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 13",
@@ -4164,7 +4956,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-13"
+      "date_iso": "2027-02-13",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 13",
@@ -4184,7 +4978,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-02-13"
+      "date_iso": "2027-02-13",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 13",
@@ -4204,7 +5000,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-13"
+      "date_iso": "2027-02-13",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 19",
@@ -4224,7 +5022,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-02-19"
+      "date_iso": "2027-02-19",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 20",
@@ -4244,7 +5044,9 @@
       "sport_key": "mens-basketball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-20"
+      "date_iso": "2027-02-20",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 20",
@@ -4264,7 +5066,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-02-20"
+      "date_iso": "2027-02-20",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 26",
@@ -4284,7 +5088,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-26"
+      "date_iso": "2027-02-26",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "February 27",
@@ -4304,7 +5110,9 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-02-27"
+      "date_iso": "2027-02-27",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "March 20",
@@ -4324,7 +5132,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-03-20"
+      "date_iso": "2027-03-20",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "March 20",
@@ -4344,7 +5154,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-03-20"
+      "date_iso": "2027-03-20",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 3",
@@ -4364,7 +5176,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-03"
+      "date_iso": "2027-04-03",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 3",
@@ -4384,7 +5198,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-03"
+      "date_iso": "2027-04-03",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 4",
@@ -4404,7 +5220,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-04"
+      "date_iso": "2027-04-04",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 14",
@@ -4424,7 +5242,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-14"
+      "date_iso": "2027-04-14",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 21",
@@ -4444,7 +5264,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-21"
+      "date_iso": "2027-04-21",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "April 21",
@@ -4464,7 +5286,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-04-21"
+      "date_iso": "2027-04-21",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "May 1",
@@ -4484,7 +5308,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-05-01"
+      "date_iso": "2027-05-01",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "May 1",
@@ -4504,7 +5330,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-05-01"
+      "date_iso": "2027-05-01",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "May 2",
@@ -4524,7 +5352,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-05-02"
+      "date_iso": "2027-05-02",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "May 4",
@@ -4544,7 +5374,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-05-04"
+      "date_iso": "2027-05-04",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "May 4",
@@ -4564,30 +5396,56 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-05-04"
+      "date_iso": "2027-05-04",
+      "is_today": false,
+      "day_label": ""
     }
   ],
+  "next_game": {
+    "date": "December 30",
+    "time": "6:00 PM",
+    "start": "2026-12-30T18:00:00-06:00",
+    "type": "game",
+    "location": "home",
+    "opponent": "Ripon (WI)",
+    "team": "Ripon Red Hawks",
+    "nickname": "Red Hawks",
+    "tricode": "RIP",
+    "venue": "Halenbeck Hall",
+    "city": "St. Cloud, Minn.",
+    "home": true,
+    "conference": false,
+    "sport": "Men's Basketball",
+    "sport_key": "mens-basketball",
+    "gender": "men",
+    "final": false,
+    "date_iso": "2026-12-30",
+    "is_today": true,
+    "day_label": "Today"
+  },
+  "next_home_game": {
+    "date": "January 1",
+    "time": "7:00 PM",
+    "start": "2027-01-01T19:00:00-06:00",
+    "type": "game",
+    "location": "home",
+    "opponent": "Alaska",
+    "team": "Alaska Fairbanks Nanooks",
+    "nickname": "Nanooks",
+    "tricode": "UAF",
+    "venue": "Herb Brooks National Hockey Center",
+    "city": "St. Cloud, Minn.",
+    "home": true,
+    "conference": false,
+    "sport": "Men's Hockey",
+    "sport_key": "mens-ice-hockey",
+    "gender": "men",
+    "final": false,
+    "date_iso": "2027-01-01",
+    "is_today": false,
+    "day_label": ""
+  },
   "next_home_games": [
-    {
-      "date": "December 30",
-      "time": "6:00 PM",
-      "start": "2026-12-30T18:00:00-06:00",
-      "type": "game",
-      "location": "home",
-      "opponent": "Ripon (WI)",
-      "team": "Ripon Red Hawks",
-      "nickname": "Red Hawks",
-      "tricode": "RIP",
-      "venue": "Halenbeck Hall",
-      "city": "St. Cloud, Minn.",
-      "home": true,
-      "conference": false,
-      "sport": "Men's Basketball",
-      "sport_key": "mens-basketball",
-      "gender": "men",
-      "final": false,
-      "date_iso": "2026-12-30"
-    },
     {
       "date": "January 1",
       "time": "7:00 PM",
@@ -4606,7 +5464,31 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-01"
+      "date_iso": "2027-01-01",
+      "is_today": false,
+      "day_label": ""
+    },
+    {
+      "date": "January 8",
+      "time": "5:30 PM",
+      "start": "2027-01-08T17:30:00-06:00",
+      "type": "game",
+      "location": "home",
+      "opponent": "UMary",
+      "team": "University of Mary Marauders",
+      "nickname": "Marauders",
+      "tricode": "UMY",
+      "venue": "Halenbeck Hall",
+      "city": "St. Cloud, Minn.",
+      "home": true,
+      "conference": true,
+      "sport": "Men's Basketball",
+      "sport_key": "mens-basketball",
+      "gender": "men",
+      "final": false,
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 8",
@@ -4626,7 +5508,9 @@
       "sport_key": "womens-ice-hockey",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-08"
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 8",
@@ -4646,7 +5530,9 @@
       "sport_key": "womens-basketball",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-08"
+      "date_iso": "2027-01-08",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 17",
@@ -4666,7 +5552,9 @@
       "sport_key": "wrestling",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-17"
+      "date_iso": "2027-01-17",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 30",
@@ -4686,7 +5574,9 @@
       "sport_key": "mens-swimming",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-30"
+      "date_iso": "2027-01-30",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "January 30",
@@ -4706,7 +5596,9 @@
       "sport_key": "womens-swimming",
       "gender": "women",
       "final": false,
-      "date_iso": "2027-01-30"
+      "date_iso": "2027-01-30",
+      "is_today": false,
+      "day_label": ""
     },
     {
       "date": "March 20",
@@ -4726,7 +5618,9 @@
       "sport_key": "baseball",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-03-20"
+      "date_iso": "2027-03-20",
+      "is_today": false,
+      "day_label": ""
     }
   ],
   "teams": {
