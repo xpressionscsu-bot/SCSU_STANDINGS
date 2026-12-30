@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:22:18Z",
+  "generated_at": "2026-12-30T21:39:23Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
@@ -5375,34 +5375,34 @@
     "mens-hockey": [
       {
         "date": "JAN 1",
-        "time": "7:00 PM",
+        "time": "@ 7:00 PM",
         "team": "ALASKA FAIRBANKS"
       },
       {
         "date": "JAN 2",
-        "time": "6:00 PM",
+        "time": "@ 6:00 PM",
         "team": "ALASKA FAIRBANKS"
       },
       {
         "date": "JAN 15",
-        "time": "7:00 PM",
+        "time": "@ 7:00 PM",
         "team": "MIAMI"
       }
     ],
     "womens-hockey": [
       {
         "date": "JAN 8",
-        "time": "6:00 PM",
+        "time": "@ 6:00 PM",
         "team": "MINNESOTA STATE"
       },
       {
         "date": "JAN 9",
-        "time": "1:00 PM",
+        "time": "@ 1:00 PM",
         "team": "MINNESOTA STATE"
       },
       {
         "date": "JAN 15",
-        "time": "2:00 PM",
+        "time": "@ 2:00 PM",
         "team": "ST. THOMAS"
       }
     ]
