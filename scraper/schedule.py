@@ -625,7 +625,7 @@ def build_schedule(games):
         name = re.sub(r"\s*\(.*?\)", "", name)  # "Miami (Ohio)" -> "Miami"
         return {
             "date": f"{d.strftime('%b').upper()} {d.day}",
-            "time": game["time"],
+            "time": f"@ {game['time']}",
             "team": name.upper(),
         }
 
