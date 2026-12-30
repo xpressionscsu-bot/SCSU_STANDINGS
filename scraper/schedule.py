@@ -615,6 +615,33 @@ def build_schedule(games):
             [g for g in sport["games"] if g["home"]]
         )
 
+    # Next 3 home games for each hockey team (skips games today)
+    def short(game):
+        d = dt.date.fromisoformat(game["date_iso"])
+        if game["team"]:
+            name = game["team"][: -len(game["nickname"])].strip()
+        else:
+            name = game["opponent"]
+        name = re.sub(r"\s*\(.*?\)", "", name)  # "Miami (Ohio)" -> "Miami"
+        return {
+            "date": f"{d.strftime('%b').upper()} {d.day}",
+            "time": game["time"],
+            "team": name.upper(),
+        }
+
+    hockey_next_home_games = {}
+    for label, key in (
+        ("mens-hockey", "mens-ice-hockey"),
+        ("womens-hockey", "womens-ice-hockey"),
+    ):
+        hockey_next_home_games[label] = [
+            short(g)
+            for g in games
+            if g["sport_key"] == key
+            and g["home"]
+            and g["date_iso"] > today_date.isoformat()
+        ][:3]
+
     # Tree of every opponent: tricode -> school, nickname, sports faced
     teams = {}
     for g in games:
@@ -641,6 +668,7 @@ def build_schedule(games):
         "sports": sports,
         "home_games": home_games,
         "next_home_games": next_home_games,
+        "hockey_next_home_games": hockey_next_home_games,
         "teams": teams,
     }
 
