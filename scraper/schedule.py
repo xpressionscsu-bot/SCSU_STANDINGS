@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 import argparse
 import datetime as dt
 import json
@@ -63,8 +65,10 @@ VENUES = {
 
 HOME_CITY = "St. Cloud, Minn."
 
-# Opponent name -> (school, nickname, tricode)
+# Opponent name (as scsuhuskies.com writes it) -> (school, nickname, tricode).
+# Add a line here if the scraper prints "no nickname for ..." in the log.
 TEAMS = {
+    # NCHC / men's hockey
     "Alaska": ("Alaska Fairbanks", "Nanooks", "UAF"),
     "Colorado College": ("Colorado College", "Tigers", "CCO"),
     "Denver": ("Denver", "Pioneers", "DEN"),
@@ -73,17 +77,17 @@ TEAMS = {
     "Western Michigan": ("Western Michigan", "Broncos", "WMU"),
     "North Dakota": ("North Dakota", "Fighting Hawks", "UND"),
     "Arizona State": ("Arizona State", "Sun Devils", "ASU"),
-
+    # WCHA / women's hockey
     "Minnesota": ("Minnesota", "Golden Gophers", "MIN"),
     "Ohio State": ("Ohio State", "Buckeyes", "OSU"),
     "Wisconsin": ("Wisconsin", "Badgers", "WIS"),
     "Lindenwood": ("Lindenwood", "Lions", "LIN"),
-
+    # Shared
     "St. Thomas": ("St. Thomas", "Tommies", "UST"),
     "Minnesota State": ("Minnesota State", "Mavericks", "MNS"),
     "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs", "UMD"),
     "Bemidji State": ("Bemidji State", "Beavers", "BSU"),
-
+    # NSIC and other opponents
     "Augustana": ("Augustana (S.D.)", "Vikings", "AUG"),
     "Concordia-St. Paul": ("Concordia-St. Paul", "Golden Bears", "CSP"),
     "Jamestown": ("Jamestown", "Jimmies", "JAM"),
@@ -105,16 +109,24 @@ TEAMS = {
     "Wheeling": ("Wheeling", "Cardinals", "WHL"),
     "Catawba": ("Catawba", "Indians", "CAT"),
 }
-
 _TEAMS_LC = {k.lower(): v for k, v in TEAMS.items()}
 _missing_nicknames = set()
 
+
+def team_info(opponent):
+    """-> (full team name, nickname, tricode) or ("", "", "")."""
+    hit = _TEAMS_LC.get(opponent.lower())
+    if not hit:
+        return "", "", ""
+    return f"{hit[0]} {hit[1]}", hit[1], hit[2]
+
+
+# Sports where the "opponent" is really a meet / invitational
 MEET_SPORTS = {
     "mens-swimming", "womens-swimming", "womens-track", "mens-track",
     "mens-cross-country", "womens-cross-country",
     "mens-golf", "womens-golf", "nordic-skiing",
 }
-
 EVENT_RE = re.compile(
     r"championship|invit|classic|tournament|playoff|regional|duals|"
     r"quarterfinal|semifinal|first round|final faceoff|\bopen\b|"
@@ -122,20 +134,10 @@ EVENT_RE = re.compile(
     re.I,
 )
 
-def team_info(opponent):
-    """Return full team name, nickname, and tricode."""
-    hit = _TEAMS_LC.get(opponent.lower())
-
-    if not hit:
-        return "", "", ""
-
-    return f"{hit[0]} {hit[1]}", hit[1], hit[2]
-
 
 def clean(value):
     if value is None:
         return ""
-
     return re.sub(r"\s+", " ", str(value)).strip()
 
 
@@ -167,7 +169,6 @@ def sport_info(sport):
     key = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
     gender = ""
-
     if name.lower().startswith("men"):
         gender = "men"
     elif name.lower().startswith("women"):
@@ -178,43 +179,30 @@ def sport_info(sport):
 
 def parse_time(event):
     t = _parse_time(event)
-
     if not t or t.upper() in ("TBD", "TBA", "TBA/TBD"):
         return "TBD"
-
     return t
 
 
 def time_minutes(t):
     m = re.match(r"(\d{1,2}):(\d{2}) ([AP])M", t or "")
-
     if not m:
         return None
-
     h = int(m.group(1)) % 12 + (12 if m.group(3) == "P" else 0)
-
     return h * 60 + int(m.group(2))
 
 
 def start_iso(date, t):
     mins = time_minutes(t)
-
     if mins is None:
         return None
-
     d = dt.datetime.fromisoformat(date) + dt.timedelta(minutes=mins)
-
     return d.replace(tzinfo=TZ).isoformat()
 
 
 def sort_key(g):
     m = time_minutes(g["time"])
-
-    return (
-        g["date"],
-        9999 if m is None else m,
-        g["sport"],
-    )
+    return (g["date"], 9999 if m is None else m, g["sport"])
 
 
 def _parse_time(event):
@@ -222,7 +210,10 @@ def _parse_time(event):
 
     if not value:
         date_value = clean(event.get("date"))
-        match = re.search(r"T(\d{2}):(\d{2})", date_value)
+        match = re.search(
+            r"T(\d{2}):(\d{2})",
+            date_value
+        )
 
         if match:
             hour = int(match.group(1))
@@ -257,8 +248,14 @@ def _parse_time(event):
 
 
 def parse_home(event):
-    indicator = clean(event.get("locationIndicator")).upper()
-    at_vs = clean(event.get("atVs")).lower()
+    indicator = clean(
+        event.get("locationIndicator")
+    ).upper()
+
+    at_vs = clean(
+        event.get("atVs")
+    ).lower()
+
     neutral = event.get("neutralHometeam")
 
     if indicator == "H":
@@ -273,7 +270,6 @@ def parse_home(event):
     if at_vs in ("vs", "vs."):
         if neutral:
             return False
-
         return True
 
     if at_vs == "at":
@@ -287,7 +283,11 @@ def parse_event(event):
         return None
 
     date_value = clean(event.get("date"))
-    match = re.match(r"(\d{4}-\d{2}-\d{2})", date_value)
+
+    match = re.match(
+        r"(\d{4}-\d{2}-\d{2})",
+        date_value
+    )
 
     if not match:
         return None
@@ -300,7 +300,9 @@ def parse_event(event):
     opponent_data = event.get("opponent") or {}
 
     if isinstance(opponent_data, dict):
-        opponent = clean(opponent_data.get("title"))
+        opponent = clean(
+            opponent_data.get("title")
+        )
     else:
         opponent = clean(opponent_data)
 
@@ -313,7 +315,6 @@ def parse_event(event):
                 for x in opponents
                 if isinstance(x, dict)
             ]
-
             opponent = ", ".join(x for x in names if x)
 
     if not opponent:
@@ -327,7 +328,6 @@ def parse_event(event):
     facility = event.get("facility") or {}
 
     venue = ""
-
     if isinstance(facility, dict):
         venue = clean(facility.get("title"))
 
@@ -336,10 +336,10 @@ def parse_event(event):
 
     location = clean(event.get("location"))
 
+    # A "home" game played in another city is a neutral-site event
     neutral_site = bool(
         home and location and "cloud" not in location.lower()
     )
-
     if neutral_site:
         home = False
 
@@ -348,21 +348,21 @@ def parse_event(event):
     else:
         city = location
 
-    state = clean(event.get("gameStateDisplay")).upper()
+    state = clean(
+        event.get("gameStateDisplay")
+    ).upper()
+
     final = state == "GAMECOMPLETE"
 
     if final:
         return None
 
     is_event = key in MEET_SPORTS or bool(EVENT_RE.search(opponent))
-
     t = parse_time(event)
 
     team, nickname, tricode = ("", "", "")
-
     if not is_event:
         team, nickname, tricode = team_info(opponent)
-
         if not team:
             _missing_nicknames.add(opponent)
 
@@ -389,16 +389,26 @@ def parse_event(event):
         "home_known": home is not None,
     }
 
-def fetch_day(session, date):
-    url = f"{BASE}/api/v2/Calendar/at/{date.isoformat()}"
 
-    response = session.get(url, timeout=30)
+def fetch_day(session, date):
+    url = (
+        f"{BASE}/api/v2/Calendar/at/"
+        f"{date.isoformat()}"
+    )
+
+    response = session.get(
+        url,
+        timeout=30
+    )
+
     response.raise_for_status()
 
     data = response.json()
 
     if not isinstance(data, list):
-        raise ValueError(f"Unexpected API response for {date}")
+        raise ValueError(
+            f"Unexpected API response for {date}"
+        )
 
     return data
 
@@ -428,12 +438,10 @@ def fetch_games(days):
 
         events = None
         last_exc = None
-
         for attempt in range(3):
             try:
                 events = fetch_day(session, date)
                 break
-
             except Exception as exc:
                 last_exc = exc
                 time.sleep(1.5 * (attempt + 1))
@@ -467,7 +475,6 @@ def fetch_games(days):
         time.sleep(0.05)
 
     games.sort(key=sort_key)
-
     mark_series_conference(games)
 
     print(
@@ -484,34 +491,25 @@ def fetch_games(days):
 
 
 def mark_series_conference(games):
-    """Back-to-back games vs the same opponent share conference flag."""
+    """The API sometimes flags only some games of a series as conference.
+    Back-to-back games vs the same opponent share the flag."""
     groups = {}
-
     for g in games:
         if g["type"] == "game":
-            groups.setdefault(
-                (g["sport_key"], g["opponent"]), []
-            ).append(g)
-
+            groups.setdefault((g["sport_key"], g["opponent"]), []).append(g)
     for lst in groups.values():
         lst.sort(key=lambda g: g["date"])
         series = [lst[0]]
-
         for g in lst[1:] + [None]:
             prev = dt.date.fromisoformat(series[-1]["date"])
-
-            if g and (
-                dt.date.fromisoformat(g["date"]) - prev
-            ).days <= 4:
+            if g and (dt.date.fromisoformat(g["date"]) - prev).days <= 4:
                 series.append(g)
                 continue
-
             flag = any(x["conference"] for x in series)
-
             for x in series:
                 x["conference"] = flag
-
             series = [g] if g else []
+
 
 def build_schedule(games):
     by_sport = {}
@@ -535,9 +533,7 @@ def build_schedule(games):
             "gender": first["gender"],
             "status": "ok",
             "game_count": len(sport_games),
-            "home_count": sum(
-                1 for g in sport_games if g["home"]
-            ),
+            "home_count": sum(1 for g in sport_games if g["home"]),
             "games": sport_games,
         })
 
@@ -548,6 +544,19 @@ def build_schedule(games):
 
     home_games.sort(key=sort_key)
 
+    # One next upcoming home game per sport
+    next_home_games = []
+    next_by_sport = {}
+
+    for game in home_games:
+        key = game["sport_key"]
+
+        if key not in next_by_sport:
+            next_by_sport[key] = game
+
+    next_home_games = sorted(next_by_sport.values(), key=sort_key)
+
+    # Include sports with no scheduled games in the output
     known_sports = {}
 
     for key, name, gender in SPORTS.values():
@@ -572,88 +581,40 @@ def build_schedule(games):
     )
 
     today_date = dt.datetime.now(TZ).date()
-    today_iso = today_date.isoformat()
 
-    # Format dates and add today/tomorrow labels.
+    # Remove internal parser field; make `date` read like "January 23"
+    # (the sortable ISO date is kept in `date_iso`)
     for game in games:
         game.pop("home_known", None)
-
         iso = game["date"]
         d = dt.date.fromisoformat(iso)
-
         game["date"] = f"{d.strftime('%B')} {d.day}"
         game["date_iso"] = iso
-
         delta = (d - today_date).days
-
         game["is_today"] = delta == 0
-
         game["day_label"] = (
-            "Today" if delta == 0
-            else "Tomorrow" if delta == 1
-            else ""
+            "Today" if delta == 0 else "Tomorrow" if delta == 1 else ""
         )
 
+    # Next game / next home game for every sport (today counts as "next")
     def first(lst):
         for g in lst:
-            if g["date_iso"] >= today_iso:
+            if g["date_iso"] >= today_date.isoformat():
                 return g
-
         return None
 
-    # IMPORTANT:
-    # Each sport independently skips today's home games.
-    def first_home_after_today(lst):
-        upcoming_home_games = [
-            g for g in lst
-            if g["home"]
-            and g["date_iso"] > today_iso
-        ]
-
-        if not upcoming_home_games:
-            return None
-
-        return min(upcoming_home_games, key=sort_key)
-
- # Calculate next home game independently for every sport.
-    next_home_games = []
-
     for sport in sports:
-        # Preserve the existing next-game field.
         sport["next_game"] = first(sport["games"])
-
-        # Find upcoming home games, excluding today.
-        upcoming_home_games = [
-            game for game in sport["games"]
-            if game.get("home") is True
-            and game.get("date_iso", "") > today_iso
-        ]
-
-        upcoming_home_games.sort(key=sort_key)
-
-        next_home = (
-            upcoming_home_games[0]
-            if upcoming_home_games
-            else None
+        sport["next_home_game"] = first(
+            [g for g in sport["games"] if g["home"]]
         )
 
-        sport["next_home_game"] = next_home
-
-        if next_home:
-            next_home_games.append(next_home)
-
-    # Sort the combined list by date.
-    next_home_games.sort(key=sort_key)
-
-    # Opponent lookup tree.
+    # Tree of every opponent: tricode -> school, nickname, sports faced
     teams = {}
-
     for g in games:
         if not g.get("tricode"):
             continue
-
         school = g["team"][: -len(g["nickname"])].strip()
-
         t = teams.setdefault(g["tricode"], {
             "name": g["opponent"],
             "school": school,
@@ -661,10 +622,8 @@ def build_schedule(games):
             "team": g["team"],
             "sports": [],
         })
-
         if g["sport_key"] not in t["sports"]:
             t["sports"].append(g["sport_key"])
-
     teams = dict(sorted(teams.items()))
 
     return {
@@ -672,16 +631,14 @@ def build_schedule(games):
         "source": f"{BASE}/calendar",
         "status": "ok",
         "timezone": "America/Chicago",
-        "today": today_iso,
+        "today": today_date.isoformat(),
         "sports": sports,
         "home_games": home_games,
         "next_game": first(games),
-
-        # One upcoming home game per sport.
         "next_home_games": next_home_games,
-
         "teams": teams,
     }
+
 
 def main():
     global BASE
@@ -752,16 +709,19 @@ def main():
         schedule = build_schedule(games)
 
         for name in sorted(_missing_nicknames):
-            print(
-                f"[schedule] no nickname for: {name}",
-                file=sys.stderr
-            )
+            print(f"[schedule] no nickname for: {name}", file=sys.stderr)
 
         print("\n===== SCHEDULE SUMMARY =====")
 
         print(f"Total games: {len(games)}")
-        print(f"Sports: {len(schedule['sports'])}")
-        print(f"Home games: {len(schedule['home_games'])}")
+
+        print(
+            f"Sports: {len(schedule['sports'])}"
+        )
+
+        print(
+            f"Home games: {len(schedule['home_games'])}"
+        )
 
         print(
             f"Next home games: "
@@ -780,34 +740,16 @@ def main():
                 f"{home_count} home"
             )
 
-            next_home = sport.get("next_home_game")
-
-            if next_home:
-                print(
-                    f"  Next home game: "
-                    f"{next_home['date']} vs "
-                    f"{next_home['opponent']}"
-                )
-            else:
-                print("  Next home game: None scheduled")
-
         out.parent.mkdir(
             parents=True,
             exist_ok=True
         )
 
-        # Preserve old timestamp when nothing changed.
+        # Keep the old timestamp when nothing changed, so the workflow
+        # doesn't make a commit every day.
         if old and old.get("generated_at"):
-            a = {
-                k: v for k, v in old.items()
-                if k != "generated_at"
-            }
-
-            b = {
-                k: v for k, v in schedule.items()
-                if k != "generated_at"
-            }
-
+            a = {k: v for k, v in old.items() if k != "generated_at"}
+            b = {k: v for k, v in schedule.items() if k != "generated_at"}
             if a == b:
                 schedule["generated_at"] = old["generated_at"]
 
