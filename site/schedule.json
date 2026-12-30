@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:57:13Z",
+  "generated_at": "2026-12-30T22:03:22Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
@@ -5393,22 +5393,19 @@
         "date": "JAN 1",
         "time": "@ 7:00 PM",
         "team": "ALASKA FAIRBANKS",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ALASKA FAIRBANKS.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ALASKA FAIRBANKS.png"
       },
       {
         "date": "JAN 2",
         "time": "@ 6:00 PM",
         "team": "ALASKA FAIRBANKS",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ALASKA FAIRBANKS.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ALASKA FAIRBANKS.png"
       },
       {
         "date": "JAN 15",
         "time": "@ 7:00 PM",
         "team": "MIAMI",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MIAMI.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MIA.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MIAMI.png"
       }
     ],
     "womens-hockey": [
@@ -5416,22 +5413,19 @@
         "date": "JAN 8",
         "time": "@ 6:00 PM",
         "team": "MINNESOTA STATE",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MINNESOTA STATE.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MNS.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MINNESOTA STATE.png"
       },
       {
         "date": "JAN 9",
         "time": "@ 1:00 PM",
         "team": "MINNESOTA STATE",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MINNESOTA STATE.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MNS.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MINNESOTA STATE.png"
       },
       {
         "date": "JAN 15",
         "time": "@ 2:00 PM",
         "team": "ST. THOMAS",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ST. THOMAS.png",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UST.png"
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ST. THOMAS.png"
       }
     ]
   },
