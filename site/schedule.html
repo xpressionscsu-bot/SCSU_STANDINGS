@@ -61,6 +61,9 @@ section { background: var(--surface); border: 1px solid var(--line); border-radi
 .card .opp { font-weight: 600; }
 .card .date { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
 .card .meta { color: var(--muted); font-size: 0.85rem; }
+.card.today { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.card.today .date { color: var(--accent); }
+.game.today { background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .card.none { border-left-color: var(--line); opacity: 0.7; }
 .stale { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 16px; font-size: 0.85rem; }
 .empty { padding: 20px 16px; color: var(--muted); }
@@ -92,6 +95,13 @@ function todayCentral() {
 }
 function parts(iso) { var p = iso.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
 function fmtDay(iso) { return parts(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" }); }
+function dayLabel(iso) {
+  var t = todayCentral();
+  if (iso === t) return "Today";
+  var tm = parts(t); tm.setUTCDate(tm.getUTCDate() + 1);
+  if (iso === tm.toISOString().slice(0, 10)) return "Tomorrow";
+  return fmtDay(iso);
+}
 function fmtMonth(iso) { return parts(iso).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }); }
 function fmtStamp(iso) { return iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : ""; }
 
@@ -111,7 +121,7 @@ function renderNext() {
   var none = (DATA.sports || []).filter(function (s) { return !seen[s.key]; });
   var html = '<h2>Next home game for each team</h2><div class="cards">' + cards.map(function (g) {
     var where = [g.venue, g.city].filter(Boolean).join(" · ");
-    return '<div class="card"><span class="sport">' + esc(g.sport) + '</span><span class="date">' + esc(fmtDay(g.date)) +
+    return '<div class="card' + (g.date === today ? " today" : "") + '"><span class="sport">' + esc(g.sport) + '</span><span class="date">' + esc(dayLabel(g.date)) +
       " · " + esc(g.time || "Time TBA") + '</span><span class="opp">vs ' + esc(g.team || g.opponent) + "</span>" +
       (where ? '<span class="meta">' + esc(where) + "</span>" : "") + "</div>";
   }).join("") + none.map(function (s) {
@@ -146,7 +156,7 @@ function render() {
     var m = fmtMonth(g.date);
     if (m !== month) { month = m; html += '<h2 class="month">' + esc(m) + "</h2>"; }
     var where = [g.venue, g.city].filter(Boolean).join(" · ");
-    html += '<div class="game' + (g.date < today ? " past" : "") + '"><div class="when">' + esc(fmtDay(g.date)) +
+    html += '<div class="game' + (g.date < today ? " past" : "") + (g.date === today ? " today" : "") + '"><div class="when">' + esc(dayLabel(g.date)) +
       "<small>" + esc(g.time || "Time TBA") + "</small></div>" +
       '<div class="what"><span class="sport">' + esc(g.sport) + "</span>" + (g.home ? "vs " : "at ") + esc(g.team || g.opponent) +
       (g.conference ? '<span class="tag">Conf.</span>' : "") + "</div>" +
@@ -181,7 +191,7 @@ if (typeof document !== "undefined" && typeof module === "undefined") {
       var seenG = [];
       function fix(g) { if (g.date_iso && seenG.indexOf(g) < 0) { seenG.push(g); g.date = g.date_iso; } }
       (d.home_games || []).forEach(fix);
-      (d.next_home_games || []).forEach(fix);
+      (Array.isArray(d.next_home_games) ? d.next_home_games : Object.values(d.next_home_games || {})).forEach(fix);
       (d.sports || []).forEach(function (sp) { (sp.games || []).forEach(fix); });
       $("asof").innerHTML = (d.generated_at ? "Updated " + esc(fmtStamp(d.generated_at)) + ". " : "") +
         '<a href="schedule.json">View the JSON</a>.';
