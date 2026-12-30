@@ -615,27 +615,35 @@ def build_schedule(games):
 
         return min(upcoming_home_games, key=sort_key)
 
-    # Calculate next home game separately for every sport.
+ # Calculate next home game independently for every sport.
+    next_home_games = []
+
     for sport in sports:
+        # Preserve the existing next-game field.
         sport["next_game"] = first(sport["games"])
 
-        sport["next_home_game"] = first_home_after_today(
-            sport["games"]
+        # Find upcoming home games, excluding today.
+        upcoming_home_games = [
+            game for game in sport["games"]
+            if game.get("home") is True
+            and game.get("date_iso", "") > today_iso
+        ]
+
+        upcoming_home_games.sort(key=sort_key)
+
+        next_home = (
+            upcoming_home_games[0]
+            if upcoming_home_games
+            else None
         )
 
-    # Build one next home game per sport.
-    next_by_sport = {}
+        sport["next_home_game"] = next_home
 
-    for sport in sports:
-        next_home = sport["next_home_game"]
+        if next_home:
+            next_home_games.append(next_home)
 
-        if next_home is not None:
-            next_by_sport[sport["key"]] = next_home
-
-    next_home_games = sorted(
-        next_by_sport.values(),
-        key=sort_key
-    )
+    # Sort the combined list by date.
+    next_home_games.sort(key=sort_key)
 
     # Opponent lookup tree.
     teams = {}
