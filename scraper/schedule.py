@@ -511,6 +511,13 @@ def mark_series_conference(games):
             series = [g] if g else []
 
 
+def next_game_logo(game):
+    code = game.get("tricode")
+    if not code:
+        return ""
+    return f"D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\{code}.png"
+
+
 def build_schedule(games):
     today_date = dt.datetime.now(TZ).date()
     by_sport = {}
@@ -610,10 +617,17 @@ def build_schedule(games):
                 return g
         return None
 
+    def with_logo(g):
+        return None if g is None else {**g, "next_game_logo": next_game_logo(g)}
+
     for sport in sports:
-        sport["next_home_game"] = first(
+        sport["next_home_game"] = with_logo(first(
             [g for g in sport["games"] if g["home"]]
-        )
+        ))
+
+    next_home_games = {
+        k: with_logo(g) for k, g in next_home_games.items()
+    }
 
     # Next 3 home games for each hockey team (skips games today)
     def short(game):
@@ -629,10 +643,6 @@ def build_schedule(games):
             "time": f"@ {game['time']}",
             "team": name,
             "logo": f"D:\\HOCKEY\\Images\\TEAM LOGO\\{name}.png",
-            "next_game_logo": (
-                f"D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\{game['tricode']}.png"
-                if game.get("tricode") else ""
-            ),
         }
 
     hockey_next_home_games = {}
