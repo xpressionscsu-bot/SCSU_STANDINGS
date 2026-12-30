@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:41:01Z",
+  "generated_at": "2026-12-30T20:44:41Z",
   "womens": {
     "poll": {
       "source": "https://www.uscho.com/rankings/d-i-womens-poll/",
@@ -158,8 +158,9 @@
           "last_rank": 14
         }
       ],
-      "status": "ok",
-      "updated_at": "2026-12-27T17:13:22+00:00"
+      "status": "stale",
+      "updated_at": "2026-12-27T17:13:22+00:00",
+      "error": "Page.wait_for_selector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"table tbody tr\") to be visible\n"
     },
     "standings": {
       "source": "https://wcha.com/standings.aspx?standings=7&path=whockey",
@@ -402,7 +403,7 @@
       "status": "ok",
       "updated_at": "2026-12-27T04:22:04+00:00"
     },
-    "generated_at": "2026-12-27T17:13:22+00:00"
+    "generated_at": "2026-12-30T20:43:53+00:00"
   },
   "mens": {
     "poll": {

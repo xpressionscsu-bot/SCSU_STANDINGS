@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:09:24Z",
+  "generated_at": "2026-12-30T20:46:34Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
@@ -1004,28 +1004,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 30",
-        "time": "1:00 PM",
-        "start": "2027-01-30T13:00:00-06:00",
-        "type": "game",
-        "location": "away",
-        "opponent": "UC Colorado Springs",
-        "team": "UC Colorado Springs Mountain Lions",
-        "nickname": "Mountain Lions",
-        "tricode": "UCS",
-        "venue": "",
-        "city": "Colorado Springs, Colo.",
-        "home": false,
-        "conference": false,
-        "sport": "Baseball",
-        "sport_key": "baseball",
-        "gender": "men",
-        "final": false,
-        "date_iso": "2027-01-30",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "March 20",
         "time": "12:00 PM",
@@ -1476,49 +1454,27 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "December 30",
-        "time": "6:00 PM",
-        "start": "2026-12-30T18:00:00-06:00",
-        "type": "game",
-        "location": "home",
-        "opponent": "Ripon (WI)",
-        "team": "Ripon Red Hawks",
-        "nickname": "Red Hawks",
-        "tricode": "RIP",
-        "venue": "Halenbeck Hall",
-        "city": "St. Cloud, Minn.",
-        "home": true,
-        "conference": false,
-        "sport": "Men's Basketball",
-        "sport_key": "mens-basketball",
-        "gender": "men",
-        "final": false,
-        "date_iso": "2026-12-30",
-        "is_today": true,
-        "day_label": "Today"
-      },
       "next_home_game": {
-        "date": "December 30",
-        "time": "6:00 PM",
-        "start": "2026-12-30T18:00:00-06:00",
+        "date": "January 8",
+        "time": "5:30 PM",
+        "start": "2027-01-08T17:30:00-06:00",
         "type": "game",
         "location": "home",
-        "opponent": "Ripon (WI)",
-        "team": "Ripon Red Hawks",
-        "nickname": "Red Hawks",
-        "tricode": "RIP",
+        "opponent": "UMary",
+        "team": "University of Mary Marauders",
+        "nickname": "Marauders",
+        "tricode": "UMY",
         "venue": "Halenbeck Hall",
         "city": "St. Cloud, Minn.",
         "home": true,
-        "conference": false,
+        "conference": true,
         "sport": "Men's Basketball",
         "sport_key": "mens-basketball",
         "gender": "men",
         "final": false,
-        "date_iso": "2026-12-30",
-        "is_today": true,
-        "day_label": "Today"
+        "date_iso": "2027-01-08",
+        "is_today": false,
+        "day_label": ""
       }
     },
     {
@@ -1529,7 +1485,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -1540,7 +1495,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2058,28 +2012,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 1",
-        "time": "7:00 PM",
-        "start": "2027-01-01T19:00:00-06:00",
-        "type": "game",
-        "location": "home",
-        "opponent": "Alaska",
-        "team": "Alaska Fairbanks Nanooks",
-        "nickname": "Nanooks",
-        "tricode": "UAF",
-        "venue": "Herb Brooks National Hockey Center",
-        "city": "St. Cloud, Minn.",
-        "home": true,
-        "conference": false,
-        "sport": "Men's Hockey",
-        "sport_key": "mens-ice-hockey",
-        "gender": "men",
-        "final": false,
-        "date_iso": "2027-01-01",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 1",
         "time": "7:00 PM",
@@ -2111,7 +2043,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2365,28 +2296,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 15",
-        "time": "TBD",
-        "start": null,
-        "type": "event",
-        "location": "away",
-        "opponent": "South Dakota State",
-        "team": "",
-        "nickname": "",
-        "tricode": "",
-        "venue": "",
-        "city": "Brookings, S.D.",
-        "home": false,
-        "conference": false,
-        "sport": "Men's Swim & Dive",
-        "sport_key": "mens-swimming",
-        "gender": "men",
-        "final": false,
-        "date_iso": "2027-01-15",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 30",
         "time": "TBD",
@@ -2418,7 +2327,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2429,7 +2337,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2440,7 +2347,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2826,28 +2732,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 2",
-        "time": "3:00 PM",
-        "start": "2027-01-02T15:00:00-06:00",
-        "type": "game",
-        "location": "away",
-        "opponent": "Minnesota State",
-        "team": "Minnesota State Mavericks",
-        "nickname": "Mavericks",
-        "tricode": "MNS",
-        "venue": "",
-        "city": "Mankato, Minn.",
-        "home": false,
-        "conference": true,
-        "sport": "Women's Basketball",
-        "sport_key": "womens-basketball",
-        "gender": "women",
-        "final": false,
-        "date_iso": "2027-01-02",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 8",
         "time": "7:30 PM",
@@ -2879,7 +2763,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -2890,7 +2773,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -3276,28 +3158,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 8",
-        "time": "6:00 PM",
-        "start": "2027-01-08T18:00:00-06:00",
-        "type": "game",
-        "location": "home",
-        "opponent": "Minnesota State",
-        "team": "Minnesota State Mavericks",
-        "nickname": "Mavericks",
-        "tricode": "MNS",
-        "venue": "Herb Brooks National Hockey Center",
-        "city": "St. Cloud, Minn.",
-        "home": true,
-        "conference": true,
-        "sport": "Women's Hockey",
-        "sport_key": "womens-ice-hockey",
-        "gender": "women",
-        "final": false,
-        "date_iso": "2027-01-08",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 8",
         "time": "6:00 PM",
@@ -3329,7 +3189,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -3561,28 +3420,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 23",
-        "time": "TBD",
-        "start": null,
-        "type": "event",
-        "location": "away",
-        "opponent": "MSU Moorhead Invite",
-        "team": "",
-        "nickname": "",
-        "tricode": "",
-        "venue": "",
-        "city": "West Fargo, N.D.",
-        "home": false,
-        "conference": false,
-        "sport": "Women's Swim & Dive",
-        "sport_key": "womens-swimming",
-        "gender": "women",
-        "final": false,
-        "date_iso": "2027-01-23",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 30",
         "time": "TBD",
@@ -3614,7 +3451,6 @@
       "game_count": 0,
       "home_count": 0,
       "games": [],
-      "next_game": null,
       "next_home_game": null
     },
     {
@@ -3978,28 +3814,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 15",
-        "time": "1:00 PM",
-        "start": "2027-01-15T13:00:00-06:00",
-        "type": "event",
-        "location": "away",
-        "opponent": "Tommie Indoor Invitational",
-        "team": "",
-        "nickname": "",
-        "tricode": "",
-        "venue": "",
-        "city": "Anderson Athletic and Recreation Complex (AARC) • St. Paul, Minn.",
-        "home": false,
-        "conference": false,
-        "sport": "Women's Track & Field",
-        "sport_key": "womens-track",
-        "gender": "women",
-        "final": false,
-        "date_iso": "2027-01-15",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": null
     },
     {
@@ -4275,28 +4089,6 @@
           "day_label": ""
         }
       ],
-      "next_game": {
-        "date": "January 8",
-        "time": "TBD",
-        "start": null,
-        "type": "event",
-        "location": "away",
-        "opponent": "NWCA National Duals",
-        "team": "",
-        "nickname": "",
-        "tricode": "",
-        "venue": "",
-        "city": "Cedar Falls, Iowa",
-        "home": false,
-        "conference": false,
-        "sport": "Wrestling",
-        "sport_key": "wrestling",
-        "gender": "men",
-        "final": false,
-        "date_iso": "2027-01-08",
-        "is_today": false,
-        "day_label": ""
-      },
       "next_home_game": {
         "date": "January 17",
         "time": "1:00 PM",
@@ -5401,51 +5193,7 @@
       "day_label": ""
     }
   ],
-  "next_game": {
-    "date": "December 30",
-    "time": "6:00 PM",
-    "start": "2026-12-30T18:00:00-06:00",
-    "type": "game",
-    "location": "home",
-    "opponent": "Ripon (WI)",
-    "team": "Ripon Red Hawks",
-    "nickname": "Red Hawks",
-    "tricode": "RIP",
-    "venue": "Halenbeck Hall",
-    "city": "St. Cloud, Minn.",
-    "home": true,
-    "conference": false,
-    "sport": "Men's Basketball",
-    "sport_key": "mens-basketball",
-    "gender": "men",
-    "final": false,
-    "date_iso": "2026-12-30",
-    "is_today": true,
-    "day_label": "Today"
-  },
   "next_home_games": [
-    {
-      "date": "December 30",
-      "time": "6:00 PM",
-      "start": "2026-12-30T18:00:00-06:00",
-      "type": "game",
-      "location": "home",
-      "opponent": "Ripon (WI)",
-      "team": "Ripon Red Hawks",
-      "nickname": "Red Hawks",
-      "tricode": "RIP",
-      "venue": "Halenbeck Hall",
-      "city": "St. Cloud, Minn.",
-      "home": true,
-      "conference": false,
-      "sport": "Men's Basketball",
-      "sport_key": "mens-basketball",
-      "gender": "men",
-      "final": false,
-      "date_iso": "2026-12-30",
-      "is_today": true,
-      "day_label": "Today"
-    },
     {
       "date": "January 1",
       "time": "7:00 PM",
@@ -5465,6 +5213,28 @@
       "gender": "men",
       "final": false,
       "date_iso": "2027-01-01",
+      "is_today": false,
+      "day_label": ""
+    },
+    {
+      "date": "January 8",
+      "time": "5:30 PM",
+      "start": "2027-01-08T17:30:00-06:00",
+      "type": "game",
+      "location": "home",
+      "opponent": "UMary",
+      "team": "University of Mary Marauders",
+      "nickname": "Marauders",
+      "tricode": "UMY",
+      "venue": "Halenbeck Hall",
+      "city": "St. Cloud, Minn.",
+      "home": true,
+      "conference": true,
+      "sport": "Men's Basketball",
+      "sport_key": "mens-basketball",
+      "gender": "men",
+      "final": false,
+      "date_iso": "2027-01-08",
       "is_today": false,
       "day_label": ""
     },
