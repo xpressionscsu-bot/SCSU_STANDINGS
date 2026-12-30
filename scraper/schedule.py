@@ -512,6 +512,7 @@ def mark_series_conference(games):
 
 
 def build_schedule(games):
+    today_date = dt.datetime.now(TZ).date()
     by_sport = {}
 
     for game in games:
@@ -551,6 +552,10 @@ def build_schedule(games):
     for game in home_games:
         key = game["sport_key"]
 
+        # "next home game" skips games happening today
+        if game["date"] <= today_date.isoformat():
+            continue
+
         if key not in next_by_sport:
             next_by_sport[key] = game
 
@@ -580,8 +585,6 @@ def build_schedule(games):
         key=lambda s: s["name"]
     )
 
-    today_date = dt.datetime.now(TZ).date()
-
     # Remove internal parser field; make `date` read like "January 23"
     # (the sortable ISO date is kept in `date_iso`)
     for game in games:
@@ -596,15 +599,14 @@ def build_schedule(games):
             "Today" if delta == 0 else "Tomorrow" if delta == 1 else ""
         )
 
-    # Next game / next home game for every sport (today counts as "next")
+    # Next home game for every sport (games today are skipped)
     def first(lst):
         for g in lst:
-            if g["date_iso"] >= today_date.isoformat():
+            if g["date_iso"] > today_date.isoformat():
                 return g
         return None
 
     for sport in sports:
-        sport["next_game"] = first(sport["games"])
         sport["next_home_game"] = first(
             [g for g in sport["games"] if g["home"]]
         )
@@ -634,7 +636,6 @@ def build_schedule(games):
         "today": today_date.isoformat(),
         "sports": sports,
         "home_games": home_games,
-        "next_game": first(games),
         "next_home_games": next_home_games,
         "teams": teams,
     }
