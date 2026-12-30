@@ -629,6 +629,10 @@ def build_schedule(games):
             "time": f"@ {game['time']}",
             "team": name,
             "logo": f"D:\\HOCKEY\\Images\\TEAM LOGO\\{name}.png",
+            "next_game_logo": (
+                f"D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\{game['tricode']}.png"
+                if game.get("tricode") else ""
+            ),
         }
 
     hockey_next_home_games = {}
