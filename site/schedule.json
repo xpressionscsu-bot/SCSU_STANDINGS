@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:03:22Z",
+  "generated_at": "2026-12-31T22:31:16Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
-  "today": "2026-12-30",
+  "today": "2026-12-31",
   "sports": [
     {
       "key": "baseball",
@@ -1033,31 +1033,9 @@
       "name": "Men's Basketball",
       "gender": "men",
       "status": "ok",
-      "game_count": 19,
-      "home_count": 8,
+      "game_count": 18,
+      "home_count": 7,
       "games": [
-        {
-          "date": "December 30",
-          "time": "6:00 PM",
-          "start": "2026-12-30T18:00:00-06:00",
-          "type": "game",
-          "location": "home",
-          "opponent": "Ripon (WI)",
-          "team": "Ripon Red Hawks",
-          "nickname": "Red Hawks",
-          "tricode": "RIP",
-          "venue": "Halenbeck Hall",
-          "city": "St. Cloud, Minn.",
-          "home": true,
-          "conference": false,
-          "sport": "Men's Basketball",
-          "sport_key": "mens-basketball",
-          "gender": "men",
-          "final": false,
-          "date_iso": "2026-12-30",
-          "is_today": true,
-          "day_label": "Today"
-        },
         {
           "date": "January 2",
           "time": "1:00 PM",
@@ -1527,7 +1505,7 @@
           "final": false,
           "date_iso": "2027-01-01",
           "is_today": false,
-          "day_label": ""
+          "day_label": "Tomorrow"
         },
         {
           "date": "January 2",
@@ -2034,7 +2012,7 @@
         "final": false,
         "date_iso": "2027-01-01",
         "is_today": false,
-        "day_label": "",
+        "day_label": "Tomorrow",
         "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
       }
     },
@@ -4123,28 +4101,6 @@
   ],
   "home_games": [
     {
-      "date": "December 30",
-      "time": "6:00 PM",
-      "start": "2026-12-30T18:00:00-06:00",
-      "type": "game",
-      "location": "home",
-      "opponent": "Ripon (WI)",
-      "team": "Ripon Red Hawks",
-      "nickname": "Red Hawks",
-      "tricode": "RIP",
-      "venue": "Halenbeck Hall",
-      "city": "St. Cloud, Minn.",
-      "home": true,
-      "conference": false,
-      "sport": "Men's Basketball",
-      "sport_key": "mens-basketball",
-      "gender": "men",
-      "final": false,
-      "date_iso": "2026-12-30",
-      "is_today": true,
-      "day_label": "Today"
-    },
-    {
       "date": "January 1",
       "time": "7:00 PM",
       "start": "2027-01-01T19:00:00-06:00",
@@ -4164,7 +4120,7 @@
       "final": false,
       "date_iso": "2027-01-01",
       "is_today": false,
-      "day_label": ""
+      "day_label": "Tomorrow"
     },
     {
       "date": "January 2",
@@ -5222,7 +5178,7 @@
       "final": false,
       "date_iso": "2027-01-01",
       "is_today": false,
-      "day_label": "",
+      "day_label": "Tomorrow",
       "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
     },
     "mens-basketball": {
@@ -5602,15 +5558,6 @@
       "team": "CSU Pueblo ThunderWolves",
       "sports": [
         "baseball"
-      ]
-    },
-    "RIP": {
-      "name": "Ripon (WI)",
-      "school": "Ripon",
-      "nickname": "Red Hawks",
-      "team": "Ripon Red Hawks",
-      "sports": [
-        "mens-basketball"
       ]
     },
     "SMS": {
