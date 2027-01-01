@@ -70,7 +70,7 @@ HOME_CITY = "St. Cloud, Minn."
 TEAMS = {
     # NCHC / men's hockey
     "Alaska": ("Alaska Fairbanks", "Nanooks", "UAF"),
-    "Colorado College": ("Colorado College", "Tigers", "CCO"),
+    "Colorado College": ("Colorado College", "Tigers", "CC"),
     "Denver": ("Denver", "Pioneers", "DEN"),
     "Miami": ("Miami (Ohio)", "RedHawks", "MIA"),
     "Omaha": ("Omaha", "Mavericks", "UNO"),
@@ -84,7 +84,7 @@ TEAMS = {
     "Lindenwood": ("Lindenwood", "Lions", "LIN"),
     # Shared
     "St. Thomas": ("St. Thomas", "Tommies", "UST"),
-    "Minnesota State": ("Minnesota State", "Mavericks", "MNS"),
+    "Minnesota State": ("Minnesota State", "Mavericks", "MSU"),
     "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs", "UMD"),
     "Bemidji State": ("Bemidji State", "Beavers", "BSU"),
     # NSIC and other opponents
@@ -96,8 +96,8 @@ TEAMS = {
     "MSU Moorhead": ("Minnesota State Moorhead", "Dragons", "MSM"),
     "Northern State": ("Northern State", "Wolves", "NSU"),
     "Sioux Falls": ("Sioux Falls", "Cougars", "USF"),
-    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs", "SMS"),
-    "UMary": ("University of Mary", "Marauders", "UMY"),
+    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs", "SMSU"),
+    "UMary": ("University of Mary", "Marauders", "UMARY"),
     "Wayne State": ("Wayne State (Neb.)", "Wildcats", "WSC"),
     "Winona State": ("Winona State", "Warriors", "WSU"),
     "Upper Iowa": ("Upper Iowa", "Peacocks", "UIU"),
