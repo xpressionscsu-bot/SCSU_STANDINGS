@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:30:48Z",
+  "generated_at": "2027-01-01T21:08:45Z",
   "womens": {
     "league": "WCHA",
     "sport": "icehockey-women",
@@ -8969,9 +8969,9 @@
     "league": "NCHC",
     "sport": "icehockey-men",
     "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual",
-    "through": "2026-12-30",
+    "through": "2026-12-31",
     "status": "ok",
-    "generated_at": "2026-12-31T22:30:48+00:00",
+    "generated_at": "2027-01-01T21:08:45+00:00",
     "conference_name": "NCHC",
     "conference_teams": [
       "Arizona State",
@@ -9728,7 +9728,7 @@
           "short": "A/G",
           "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual/171",
           "status": "ok",
-          "total": 65,
+          "total": 64,
           "columns": [
             {
               "field": "name",
@@ -10066,7 +10066,7 @@
           "short": "PPG",
           "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual/176",
           "status": "ok",
-          "total": 84,
+          "total": 85,
           "columns": [
             {
               "field": "name",
@@ -10173,7 +10173,7 @@
               "name": "Justin Poirier",
               "team": "Penn St.",
               "cl": "So.",
-              "ind_games": "17",
+              "ind_games": "18",
               "ppg": "5",
               "conference": null,
               "school": null
@@ -10604,17 +10604,6 @@
             {
               "rank": "T5",
               "rank_number": 5,
-              "name": "Jack Richard",
-              "team": "Niagara",
-              "cl": "So.",
-              "ind_games": "19",
-              "gwg": "3",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "T5",
-              "rank_number": 5,
               "name": "Nick Ring",
               "team": "New Hampshire",
               "cl": "Sr.",
@@ -10652,6 +10641,17 @@
               "name": "Nace Langus",
               "team": "Augustana (SD)",
               "cl": "Jr.",
+              "ind_games": "20",
+              "gwg": "3",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "T5",
+              "rank_number": 5,
+              "name": "Jack Richard",
+              "team": "Niagara",
+              "cl": "So.",
               "ind_games": "20",
               "gwg": "3",
               "conference": null,
@@ -10926,31 +10926,6 @@
             {
               "rank": "18",
               "rank_number": 18,
-              "name": "Charles-Edward Gravel",
-              "team": "Niagara",
-              "cl": "So.",
-              "ga": "28",
-              "saves": "342",
-              "pct": ".924",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "19",
-              "rank_number": 19,
-              "name": "Jackson Unger",
-              "team": "Colorado Col.",
-              "cl": "So.",
-              "ga": "33",
-              "saves": "402",
-              "pct": ".924",
-              "conference": "NCHC",
-              "school": "Colorado College",
-              "conference_rank": "4"
-            },
-            {
-              "rank": "20",
-              "rank_number": 20,
               "name": "Eli Pulver",
               "team": "Brown",
               "cl": "Jr.",
@@ -10961,8 +10936,8 @@
               "school": null
             },
             {
-              "rank": "21",
-              "rank_number": 21,
+              "rank": "19",
+              "rank_number": 19,
               "name": "Luca Di Pasquo",
               "team": "Minnesota",
               "cl": "Sr.",
@@ -10973,13 +10948,38 @@
               "school": null
             },
             {
-              "rank": "22",
-              "rank_number": 22,
+              "rank": "20",
+              "rank_number": 20,
+              "name": "Jackson Unger",
+              "team": "Colorado Col.",
+              "cl": "So.",
+              "ga": "35",
+              "saves": "417",
+              "pct": ".923",
+              "conference": "NCHC",
+              "school": "Colorado College",
+              "conference_rank": "4"
+            },
+            {
+              "rank": "21",
+              "rank_number": 21,
               "name": "Charlie Schenkel",
               "team": "Robert Morris",
               "cl": "So.",
               "ga": "38",
               "saves": "450",
+              "pct": ".922",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "22",
+              "rank_number": 22,
+              "name": "Charles-Edward Gravel",
+              "team": "Niagara",
+              "cl": "So.",
+              "ga": "29",
+              "saves": "343",
               "pct": ".922",
               "conference": null,
               "school": null
@@ -11259,9 +11259,9 @@
               "name": "Jackson Unger",
               "team": "Colorado Col.",
               "cl": "So.",
-              "goalie_mins": "952",
-              "ga": "33",
-              "gaavg": "2.079",
+              "goalie_mins": "1017",
+              "ga": "35",
+              "gaavg": "2.064",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "5"
@@ -11466,19 +11466,6 @@
             {
               "rank": "5",
               "rank_number": 5,
-              "name": "Tomas Anderson",
-              "team": "Niagara",
-              "cl": "So.",
-              "goalie_won": "5",
-              "goalie_loss": "1",
-              "goalie_tied": "1",
-              "pct": ".786",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "6",
-              "rank_number": 6,
               "name": "Jack Ivankovic",
               "team": "Michigan",
               "cl": "So.",
@@ -11490,8 +11477,8 @@
               "school": null
             },
             {
-              "rank": "T7",
-              "rank_number": 7,
+              "rank": "T6",
+              "rank_number": 6,
               "name": "Carl Axelsson",
               "team": "Minn. Duluth",
               "cl": "Fr.",
@@ -11504,8 +11491,8 @@
               "conference_rank": "1"
             },
             {
-              "rank": "T7",
-              "rank_number": 7,
+              "rank": "T6",
+              "rank_number": 6,
               "name": "Christian Kirsch",
               "team": "Quinnipiac",
               "cl": "Fr.",
@@ -11517,8 +11504,8 @@
               "school": null
             },
             {
-              "rank": "9",
-              "rank_number": 9,
+              "rank": "8",
+              "rank_number": 8,
               "name": "Caleb Heil",
               "team": "North Dakota",
               "cl": "Fr.",
@@ -11531,8 +11518,8 @@
               "conference_rank": "2"
             },
             {
-              "rank": "10",
-              "rank_number": 10,
+              "rank": "9",
+              "rank_number": 9,
               "name": "Linards Feldbergs",
               "team": "Merrimack",
               "cl": "Fr.",
@@ -11544,8 +11531,8 @@
               "school": null
             },
             {
-              "rank": "11",
-              "rank_number": 11,
+              "rank": "10",
+              "rank_number": 10,
               "name": "Johnny Hicks",
               "team": "Denver",
               "cl": "So.",
@@ -11556,6 +11543,19 @@
               "conference": "NCHC",
               "school": "Denver",
               "conference_rank": "3"
+            },
+            {
+              "rank": "11",
+              "rank_number": 11,
+              "name": "Tomas Anderson",
+              "team": "Niagara",
+              "cl": "So.",
+              "goalie_won": "5",
+              "goalie_loss": "2",
+              "goalie_tied": "1",
+              "pct": ".688",
+              "conference": null,
+              "school": null
             },
             {
               "rank": "T12",
@@ -11725,8 +11725,8 @@
               "cl": "So.",
               "goalie_won": "9",
               "goalie_loss": "6",
-              "goalie_tied": "1",
-              "pct": ".594",
+              "goalie_tied": "2",
+              "pct": ".588",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "8"
@@ -11962,23 +11962,23 @@
             {
               "rank": "19",
               "rank_number": 19,
-              "team": "Colorado Col.",
-              "gm": "20",
-              "goals": "65",
-              "avg": "3.25",
-              "conference": "NCHC",
-              "school": "Colorado College",
-              "conference_rank": "7"
-            },
-            {
-              "rank": "20",
-              "rank_number": 20,
               "team": "Lindenwood",
               "gm": "18",
               "goals": "58",
               "avg": "3.22",
               "conference": null,
               "school": null
+            },
+            {
+              "rank": "20",
+              "rank_number": 20,
+              "team": "Colorado Col.",
+              "gm": "21",
+              "goals": "67",
+              "avg": "3.19",
+              "conference": "NCHC",
+              "school": "Colorado College",
+              "conference_rank": "7"
             },
             {
               "rank": "21",
@@ -12114,10 +12114,10 @@
             {
               "rank": "34",
               "rank_number": 34,
-              "team": "Niagara",
-              "gm": "20",
-              "goals": "54",
-              "avg": "2.70",
+              "team": "Penn St.",
+              "gm": "18",
+              "goals": "49",
+              "avg": "2.72",
               "conference": null,
               "school": null
             },
@@ -12142,7 +12142,7 @@
               "school": null
             },
             {
-              "rank": "37",
+              "rank": "T37",
               "rank_number": 37,
               "team": "Harvard",
               "gm": "12",
@@ -12152,8 +12152,18 @@
               "school": null
             },
             {
-              "rank": "38",
-              "rank_number": 38,
+              "rank": "T37",
+              "rank_number": 37,
+              "team": "Niagara",
+              "gm": "21",
+              "goals": "56",
+              "avg": "2.67",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "39",
+              "rank_number": 39,
               "team": "Robert Morris",
               "gm": "17",
               "goals": "45",
@@ -12162,8 +12172,8 @@
               "school": null
             },
             {
-              "rank": "T39",
-              "rank_number": 39,
+              "rank": "T40",
+              "rank_number": 40,
               "team": "Canisius",
               "gm": "18",
               "goals": "46",
@@ -12172,8 +12182,8 @@
               "school": null
             },
             {
-              "rank": "T39",
-              "rank_number": 39,
+              "rank": "T40",
+              "rank_number": 40,
               "team": "Colgate",
               "gm": "18",
               "goals": "46",
@@ -12182,22 +12192,12 @@
               "school": null
             },
             {
-              "rank": "T39",
-              "rank_number": 39,
+              "rank": "T40",
+              "rank_number": 40,
               "team": "Rensselaer",
               "gm": "18",
               "goals": "46",
               "avg": "2.56",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "42",
-              "rank_number": 42,
-              "team": "Alas. Anchorage",
-              "gm": "20",
-              "goals": "51",
-              "avg": "2.55",
               "conference": null,
               "school": null
             },
@@ -12214,10 +12214,10 @@
             {
               "rank": "44",
               "rank_number": 44,
-              "team": "Penn St.",
-              "gm": "17",
-              "goals": "43",
-              "avg": "2.53",
+              "team": "Alas. Anchorage",
+              "gm": "21",
+              "goals": "53",
+              "avg": "2.52",
               "conference": null,
               "school": null
             },
@@ -12538,9 +12538,9 @@
               "rank": "11",
               "rank_number": 11,
               "team": "Colorado Col.",
-              "gm": "20",
-              "opp_goals": "45",
-              "avg": "2.25",
+              "gm": "21",
+              "opp_goals": "47",
+              "avg": "2.24",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "5"
@@ -12732,9 +12732,9 @@
               "rank": "30",
               "rank_number": 30,
               "team": "Niagara",
-              "gm": "20",
-              "opp_goals": "58",
-              "avg": "2.90",
+              "gm": "21",
+              "opp_goals": "64",
+              "avg": "3.05",
               "conference": null,
               "school": null
             },
@@ -12900,8 +12900,18 @@
               "school": null
             },
             {
-              "rank": "47",
-              "rank_number": 47,
+              "rank": "T45",
+              "rank_number": 45,
+              "team": "Penn St.",
+              "gm": "18",
+              "opp_goals": "60",
+              "avg": "3.33",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "48",
+              "rank_number": 48,
               "team": "Arizona St.",
               "gm": "20",
               "opp_goals": "67",
@@ -12911,8 +12921,8 @@
               "conference_rank": "10"
             },
             {
-              "rank": "48",
-              "rank_number": 48,
+              "rank": "49",
+              "rank_number": 49,
               "team": "RIT",
               "gm": "17",
               "opp_goals": "57",
@@ -12921,22 +12931,12 @@
               "school": null
             },
             {
-              "rank": "49",
-              "rank_number": 49,
+              "rank": "50",
+              "rank_number": 50,
               "team": "Colgate",
               "gm": "18",
               "opp_goals": "61",
               "avg": "3.39",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "50",
-              "rank_number": 50,
-              "team": "Penn St.",
-              "gm": "17",
-              "opp_goals": "58",
-              "avg": "3.41",
               "conference": null,
               "school": null
             },
@@ -13054,9 +13054,9 @@
               "rank": "62",
               "rank_number": 62,
               "team": "Alas. Anchorage",
-              "gm": "20",
-              "opp_goals": "105",
-              "avg": "5.25",
+              "gm": "21",
+              "opp_goals": "107",
+              "avg": "5.10",
               "conference": null,
               "school": null
             }
@@ -13231,10 +13231,10 @@
               "rank": "13",
               "rank_number": 13,
               "team": "Colorado Col.",
-              "gm": "20",
-              "goals": "65",
-              "opp_goals": "45",
-              "margin": "1.00",
+              "gm": "21",
+              "goals": "67",
+              "opp_goals": "47",
+              "margin": ".95",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "5"
@@ -13465,17 +13465,6 @@
             {
               "rank": "34",
               "rank_number": 34,
-              "team": "Niagara",
-              "gm": "20",
-              "goals": "54",
-              "opp_goals": "58",
-              "margin": "-0.20",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "35",
-              "rank_number": 35,
               "team": "New Hampshire",
               "gm": "19",
               "goals": "51",
@@ -13485,8 +13474,8 @@
               "school": null
             },
             {
-              "rank": "36",
-              "rank_number": 36,
+              "rank": "35",
+              "rank_number": 35,
               "team": "Union (NY)",
               "gm": "19",
               "goals": "62",
@@ -13496,8 +13485,8 @@
               "school": null
             },
             {
-              "rank": "37",
-              "rank_number": 37,
+              "rank": "36",
+              "rank_number": 36,
               "team": "St. Thomas (MN)",
               "gm": "18",
               "goals": "45",
@@ -13508,13 +13497,24 @@
               "conference_rank": "9"
             },
             {
-              "rank": "38",
-              "rank_number": 38,
+              "rank": "37",
+              "rank_number": 37,
               "team": "Minnesota St.",
               "gm": "20",
               "goals": "48",
               "opp_goals": "55",
               "margin": "-0.35",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "38",
+              "rank_number": 38,
+              "team": "Niagara",
+              "gm": "21",
+              "goals": "56",
+              "opp_goals": "64",
+              "margin": "-0.38",
               "conference": null,
               "school": null
             },
@@ -13530,7 +13530,18 @@
               "school": null
             },
             {
-              "rank": "40",
+              "rank": "T40",
+              "rank_number": 40,
+              "team": "Penn St.",
+              "gm": "18",
+              "goals": "49",
+              "opp_goals": "60",
+              "margin": "-0.61",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "T40",
               "rank_number": 40,
               "team": "Rensselaer",
               "gm": "18",
@@ -13541,8 +13552,8 @@
               "school": null
             },
             {
-              "rank": "41",
-              "rank_number": 41,
+              "rank": "42",
+              "rank_number": 42,
               "team": "Bemidji St.",
               "gm": "20",
               "goals": "50",
@@ -13552,8 +13563,8 @@
               "school": null
             },
             {
-              "rank": "42",
-              "rank_number": 42,
+              "rank": "43",
+              "rank_number": 43,
               "team": "Lake Superior St.",
               "gm": "16",
               "goals": "43",
@@ -13563,8 +13574,8 @@
               "school": null
             },
             {
-              "rank": "T43",
-              "rank_number": 43,
+              "rank": "T44",
+              "rank_number": 44,
               "team": "Colgate",
               "gm": "18",
               "goals": "46",
@@ -13574,8 +13585,8 @@
               "school": null
             },
             {
-              "rank": "T43",
-              "rank_number": 43,
+              "rank": "T44",
+              "rank_number": 44,
               "team": "Notre Dame",
               "gm": "18",
               "goals": "53",
@@ -13585,24 +13596,13 @@
               "school": null
             },
             {
-              "rank": "45",
-              "rank_number": 45,
+              "rank": "46",
+              "rank_number": 46,
               "team": "Alas. Fairbanks",
               "gm": "20",
               "goals": "46",
               "opp_goals": "63",
               "margin": "-0.85",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "46",
-              "rank_number": 46,
-              "team": "Penn St.",
-              "gm": "17",
-              "goals": "43",
-              "opp_goals": "58",
-              "margin": "-0.88",
               "conference": null,
               "school": null
             },
@@ -13776,10 +13776,10 @@
               "rank": "62",
               "rank_number": 62,
               "team": "Alas. Anchorage",
-              "gm": "20",
-              "goals": "51",
-              "opp_goals": "105",
-              "margin": "-2.70",
+              "gm": "21",
+              "goals": "53",
+              "opp_goals": "107",
+              "margin": "-2.57",
               "conference": null,
               "school": null
             }
@@ -13924,20 +13924,20 @@
             {
               "rank": "12",
               "rank_number": 12,
-              "team": "Penn St.",
-              "ppg": "14",
-              "ppa": "55",
-              "pct": ".255",
+              "team": "UConn",
+              "ppg": "16",
+              "ppa": "63",
+              "pct": ".254",
               "conference": null,
               "school": null
             },
             {
               "rank": "13",
               "rank_number": 13,
-              "team": "UConn",
-              "ppg": "16",
-              "ppa": "63",
-              "pct": ".254",
+              "team": "Penn St.",
+              "ppg": "14",
+              "ppa": "57",
+              "pct": ".246",
               "conference": null,
               "school": null
             },
@@ -14161,6 +14161,17 @@
             {
               "rank": "35",
               "rank_number": 35,
+              "team": "Colorado Col.",
+              "ppg": "12",
+              "ppa": "62",
+              "pct": ".194",
+              "conference": "NCHC",
+              "school": "Colorado College",
+              "conference_rank": "9"
+            },
+            {
+              "rank": "36",
+              "rank_number": 36,
               "team": "Northern Mich.",
               "ppg": "12",
               "ppa": "63",
@@ -14169,8 +14180,8 @@
               "school": null
             },
             {
-              "rank": "36",
-              "rank_number": 36,
+              "rank": "37",
+              "rank_number": 37,
               "team": "Notre Dame",
               "ppg": "9",
               "ppa": "48",
@@ -14179,8 +14190,8 @@
               "school": null
             },
             {
-              "rank": "37",
-              "rank_number": 37,
+              "rank": "38",
+              "rank_number": 38,
               "team": "Augustana (SD)",
               "ppg": "12",
               "ppa": "65",
@@ -14189,19 +14200,18 @@
               "school": null
             },
             {
-              "rank": "T38",
-              "rank_number": 38,
-              "team": "Colorado Col.",
+              "rank": "T39",
+              "rank_number": 39,
+              "team": "Alas. Anchorage",
               "ppg": "11",
               "ppa": "60",
               "pct": ".183",
-              "conference": "NCHC",
-              "school": "Colorado College",
-              "conference_rank": "9"
+              "conference": null,
+              "school": null
             },
             {
-              "rank": "T38",
-              "rank_number": 38,
+              "rank": "T39",
+              "rank_number": 39,
               "team": "New Hampshire",
               "ppg": "11",
               "ppa": "60",
@@ -14210,8 +14220,8 @@
               "school": null
             },
             {
-              "rank": "T40",
-              "rank_number": 40,
+              "rank": "T41",
+              "rank_number": 41,
               "team": "Rensselaer",
               "ppg": "10",
               "ppa": "55",
@@ -14220,22 +14230,12 @@
               "school": null
             },
             {
-              "rank": "T40",
-              "rank_number": 40,
+              "rank": "T41",
+              "rank_number": 41,
               "team": "Vermont",
               "ppg": "12",
               "ppa": "66",
               "pct": ".182",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "42",
-              "rank_number": 42,
-              "team": "Alas. Anchorage",
-              "ppg": "10",
-              "ppa": "58",
-              "pct": ".172",
               "conference": null,
               "school": null
             },
@@ -14363,20 +14363,20 @@
             {
               "rank": "55",
               "rank_number": 55,
-              "team": "Maine",
-              "ppg": "9",
-              "ppa": "66",
-              "pct": ".136",
+              "team": "Niagara",
+              "ppg": "10",
+              "ppa": "72",
+              "pct": ".139",
               "conference": null,
               "school": null
             },
             {
               "rank": "56",
               "rank_number": 56,
-              "team": "Niagara",
+              "team": "Maine",
               "ppg": "9",
-              "ppa": "69",
-              "pct": ".130",
+              "ppa": "66",
+              "pct": ".136",
               "conference": null,
               "school": null
             },
@@ -14604,6 +14604,16 @@
             {
               "rank": "14",
               "rank_number": 14,
+              "team": "Niagara",
+              "opp_ppg": "12",
+              "opp_pp_att": "83",
+              "pct": ".855",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "15",
+              "rank_number": 15,
               "team": "North Dakota",
               "opp_ppg": "7",
               "opp_pp_att": "48",
@@ -14613,22 +14623,12 @@
               "conference_rank": "5"
             },
             {
-              "rank": "15",
-              "rank_number": 15,
+              "rank": "16",
+              "rank_number": 16,
               "team": "Quinnipiac",
               "opp_ppg": "10",
               "opp_pp_att": "68",
               "pct": ".853",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "16",
-              "rank_number": 16,
-              "team": "Niagara",
-              "opp_ppg": "12",
-              "opp_pp_att": "81",
-              "pct": ".852",
               "conference": null,
               "school": null
             },
@@ -14645,23 +14645,23 @@
             {
               "rank": "18",
               "rank_number": 18,
-              "team": "Colorado Col.",
-              "opp_ppg": "11",
-              "opp_pp_att": "68",
-              "pct": ".838",
-              "conference": "NCHC",
-              "school": "Colorado College",
-              "conference_rank": "6"
-            },
-            {
-              "rank": "19",
-              "rank_number": 19,
               "team": "Vermont",
               "opp_ppg": "8",
               "opp_pp_att": "48",
               "pct": ".833",
               "conference": null,
               "school": null
+            },
+            {
+              "rank": "19",
+              "rank_number": 19,
+              "team": "Colorado Col.",
+              "opp_ppg": "12",
+              "opp_pp_att": "70",
+              "pct": ".829",
+              "conference": "NCHC",
+              "school": "Colorado College",
+              "conference_rank": "6"
             },
             {
               "rank": "20",
@@ -14870,9 +14870,9 @@
               "rank": "40",
               "rank_number": 40,
               "team": "Penn St.",
-              "opp_ppg": "14",
-              "opp_pp_att": "62",
-              "pct": ".774",
+              "opp_ppg": "15",
+              "opp_pp_att": "65",
+              "pct": ".769",
               "conference": null,
               "school": null
             },
@@ -14989,20 +14989,20 @@
             {
               "rank": "52",
               "rank_number": 52,
-              "team": "Alas. Anchorage",
-              "opp_ppg": "20",
-              "opp_pp_att": "78",
-              "pct": ".744",
+              "team": "Air Force",
+              "opp_ppg": "17",
+              "opp_pp_att": "66",
+              "pct": ".742",
               "conference": null,
               "school": null
             },
             {
               "rank": "53",
               "rank_number": 53,
-              "team": "Air Force",
-              "opp_ppg": "17",
-              "opp_pp_att": "66",
-              "pct": ".742",
+              "team": "Alas. Anchorage",
+              "opp_ppg": "21",
+              "opp_pp_att": "80",
+              "pct": ".738",
               "conference": null,
               "school": null
             },
@@ -15198,9 +15198,9 @@
               "rank": "8",
               "rank_number": 8,
               "team": "Niagara",
-              "gm": "20",
-              "tm_pen_min": "283",
-              "avg": "14.15",
+              "gm": "21",
+              "tm_pen_min": "287",
+              "avg": "13.67",
               "conference": null,
               "school": null
             },
@@ -15268,9 +15268,9 @@
               "rank": "15",
               "rank_number": 15,
               "team": "Alas. Anchorage",
-              "gm": "20",
-              "tm_pen_min": "252",
-              "avg": "12.60",
+              "gm": "21",
+              "tm_pen_min": "260",
+              "avg": "12.38",
               "conference": null,
               "school": null
             },
@@ -15348,16 +15348,6 @@
             {
               "rank": "23",
               "rank_number": 23,
-              "team": "Penn St.",
-              "gm": "17",
-              "tm_pen_min": "189",
-              "avg": "11.12",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "24",
-              "rank_number": 24,
               "team": "Miami (OH)",
               "gm": "18",
               "tm_pen_min": "197",
@@ -15365,6 +15355,16 @@
               "conference": "NCHC",
               "school": "Miami",
               "conference_rank": "2"
+            },
+            {
+              "rank": "24",
+              "rank_number": 24,
+              "team": "Penn St.",
+              "gm": "18",
+              "tm_pen_min": "195",
+              "avg": "10.83",
+              "conference": null,
+              "school": null
             },
             {
               "rank": "25",
@@ -15482,9 +15482,9 @@
               "rank": "36",
               "rank_number": 36,
               "team": "Colorado Col.",
-              "gm": "20",
-              "tm_pen_min": "189",
-              "avg": "9.45",
+              "gm": "21",
+              "tm_pen_min": "197",
+              "avg": "9.38",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "5"
@@ -15878,6 +15878,18 @@
             {
               "rank": "9",
               "rank_number": 9,
+              "team": "Colorado Col.",
+              "gm": "21",
+              "fo_won": "672",
+              "fo_lost": "576",
+              "pct": ".538",
+              "conference": "NCHC",
+              "school": "Colorado College",
+              "conference_rank": "3"
+            },
+            {
+              "rank": "10",
+              "rank_number": 10,
               "team": "St. Cloud St.",
               "gm": "18",
               "fo_won": "568",
@@ -15885,11 +15897,11 @@
               "pct": ".537",
               "conference": "NCHC",
               "school": "St. Cloud State",
-              "conference_rank": "3"
+              "conference_rank": "4"
             },
             {
-              "rank": "10",
-              "rank_number": 10,
+              "rank": "11",
+              "rank_number": 11,
               "team": "Cornell",
               "gm": "12",
               "fo_won": "405",
@@ -15899,8 +15911,8 @@
               "school": null
             },
             {
-              "rank": "11",
-              "rank_number": 11,
+              "rank": "12",
+              "rank_number": 12,
               "team": "Ohio St.",
               "gm": "18",
               "fo_won": "571",
@@ -15910,8 +15922,8 @@
               "school": null
             },
             {
-              "rank": "12",
-              "rank_number": 12,
+              "rank": "13",
+              "rank_number": 13,
               "team": "Bowling Green",
               "gm": "19",
               "fo_won": "639",
@@ -15921,31 +15933,8 @@
               "school": null
             },
             {
-              "rank": "13",
-              "rank_number": 13,
-              "team": "Colorado Col.",
-              "gm": "20",
-              "fo_won": "640",
-              "fo_lost": "559",
-              "pct": ".534",
-              "conference": "NCHC",
-              "school": "Colorado College",
-              "conference_rank": "4"
-            },
-            {
               "rank": "14",
               "rank_number": 14,
-              "team": "Niagara",
-              "gm": "20",
-              "fo_won": "663",
-              "fo_lost": "585",
-              "pct": ".531",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "15",
-              "rank_number": 15,
               "team": "Princeton",
               "gm": "12",
               "fo_won": "390",
@@ -15955,8 +15944,8 @@
               "school": null
             },
             {
-              "rank": "16",
-              "rank_number": 16,
+              "rank": "15",
+              "rank_number": 15,
               "team": "Arizona St.",
               "gm": "20",
               "fo_won": "667",
@@ -15965,6 +15954,17 @@
               "conference": "NCHC",
               "school": "Arizona State",
               "conference_rank": "5"
+            },
+            {
+              "rank": "16",
+              "rank_number": 16,
+              "team": "Niagara",
+              "gm": "21",
+              "fo_won": "690",
+              "fo_lost": "623",
+              "pct": ".526",
+              "conference": null,
+              "school": null
             },
             {
               "rank": "17",
@@ -16013,22 +16013,22 @@
             {
               "rank": "21",
               "rank_number": 21,
-              "team": "Stonehill",
-              "gm": "17",
-              "fo_won": "523",
-              "fo_lost": "487",
-              "pct": ".518",
+              "team": "Penn St.",
+              "gm": "18",
+              "fo_won": "595",
+              "fo_lost": "552",
+              "pct": ".519",
               "conference": null,
               "school": null
             },
             {
               "rank": "22",
               "rank_number": 22,
-              "team": "Penn St.",
+              "team": "Stonehill",
               "gm": "17",
-              "fo_won": "557",
-              "fo_lost": "525",
-              "pct": ".515",
+              "fo_won": "523",
+              "fo_lost": "487",
+              "pct": ".518",
               "conference": null,
               "school": null
             },
@@ -16425,22 +16425,22 @@
             {
               "rank": "58",
               "rank_number": 58,
-              "team": "Alas. Anchorage",
-              "gm": "20",
-              "fo_won": "529",
-              "fo_lost": "637",
-              "pct": ".454",
+              "team": "Canisius",
+              "gm": "18",
+              "fo_won": "507",
+              "fo_lost": "614",
+              "pct": ".452",
               "conference": null,
               "school": null
             },
             {
               "rank": "59",
               "rank_number": 59,
-              "team": "Canisius",
-              "gm": "18",
-              "fo_won": "507",
-              "fo_lost": "614",
-              "pct": ".452",
+              "team": "Alas. Anchorage",
+              "gm": "21",
+              "fo_won": "546",
+              "fo_lost": "669",
+              "pct": ".449",
               "conference": null,
               "school": null
             },
@@ -16740,26 +16740,15 @@
               "team": "Colorado Col.",
               "goalie_won": "11",
               "goalie_loss": "8",
-              "goalie_tied": "1",
-              "pct": ".575",
+              "goalie_tied": "2",
+              "pct": ".571",
               "conference": "NCHC",
               "school": "Colorado College",
               "conference_rank": "7"
             },
             {
-              "rank": "22",
+              "rank": "T22",
               "rank_number": 22,
-              "team": "Niagara",
-              "goalie_won": "10",
-              "goalie_loss": "8",
-              "goalie_tied": "2",
-              "pct": ".550",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "T23",
-              "rank_number": 23,
               "team": "Harvard",
               "goalie_won": "6",
               "goalie_loss": "5",
@@ -16769,8 +16758,8 @@
               "school": null
             },
             {
-              "rank": "T23",
-              "rank_number": 23,
+              "rank": "T22",
+              "rank_number": 22,
               "team": "Princeton",
               "goalie_won": "6",
               "goalie_loss": "5",
@@ -16780,8 +16769,8 @@
               "school": null
             },
             {
-              "rank": "T25",
-              "rank_number": 25,
+              "rank": "T24",
+              "rank_number": 24,
               "team": "Minnesota",
               "goalie_won": "8",
               "goalie_loss": "7",
@@ -16791,8 +16780,8 @@
               "school": null
             },
             {
-              "rank": "T25",
-              "rank_number": 25,
+              "rank": "T24",
+              "rank_number": 24,
               "team": "Notre Dame",
               "goalie_won": "9",
               "goalie_loss": "8",
@@ -16802,8 +16791,8 @@
               "school": null
             },
             {
-              "rank": "T25",
-              "rank_number": 25,
+              "rank": "T24",
+              "rank_number": 24,
               "team": "Sacred Heart",
               "goalie_won": "9",
               "goalie_loss": "8",
@@ -16813,8 +16802,8 @@
               "school": null
             },
             {
-              "rank": "28",
-              "rank_number": 28,
+              "rank": "27",
+              "rank_number": 27,
               "team": "Vermont",
               "goalie_won": "9",
               "goalie_loss": "8",
@@ -16824,8 +16813,8 @@
               "school": null
             },
             {
-              "rank": "T29",
-              "rank_number": 29,
+              "rank": "T28",
+              "rank_number": 28,
               "team": "Arizona St.",
               "goalie_won": "10",
               "goalie_loss": "9",
@@ -16836,13 +16825,24 @@
               "conference_rank": "8"
             },
             {
-              "rank": "T29",
-              "rank_number": 29,
+              "rank": "T28",
+              "rank_number": 28,
               "team": "Boston U.",
               "goalie_won": "10",
               "goalie_loss": "9",
               "goalie_tied": "1",
               "pct": ".525",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "30",
+              "rank_number": 30,
+              "team": "Niagara",
+              "goalie_won": "10",
+              "goalie_loss": "9",
+              "goalie_tied": "2",
+              "pct": ".524",
               "conference": null,
               "school": null
             },
@@ -17079,7 +17079,7 @@
               "school": null
             },
             {
-              "rank": "52",
+              "rank": "T52",
               "rank_number": 52,
               "team": "Canisius",
               "goalie_won": "5",
@@ -17090,8 +17090,19 @@
               "school": null
             },
             {
-              "rank": "53",
-              "rank_number": 53,
+              "rank": "T52",
+              "rank_number": 52,
+              "team": "Penn St.",
+              "goalie_won": "5",
+              "goalie_loss": "11",
+              "goalie_tied": "2",
+              "pct": ".333",
+              "conference": null,
+              "school": null
+            },
+            {
+              "rank": "54",
+              "rank_number": 54,
               "team": "RIT",
               "goalie_won": "5",
               "goalie_loss": "11",
@@ -17101,8 +17112,8 @@
               "school": null
             },
             {
-              "rank": "54",
-              "rank_number": 54,
+              "rank": "55",
+              "rank_number": 55,
               "team": "Holy Cross",
               "goalie_won": "6",
               "goalie_loss": "13",
@@ -17112,8 +17123,8 @@
               "school": null
             },
             {
-              "rank": "55",
-              "rank_number": 55,
+              "rank": "56",
+              "rank_number": 56,
               "team": "St. Cloud St.",
               "goalie_won": "4",
               "goalie_loss": "11",
@@ -17124,19 +17135,8 @@
               "conference_rank": "10"
             },
             {
-              "rank": "T56",
-              "rank_number": 56,
-              "team": "Penn St.",
-              "goalie_won": "4",
-              "goalie_loss": "11",
-              "goalie_tied": "2",
-              "pct": ".294",
-              "conference": null,
-              "school": null
-            },
-            {
-              "rank": "T56",
-              "rank_number": 56,
+              "rank": "57",
+              "rank_number": 57,
               "team": "UMass Lowell",
               "goalie_won": "5",
               "goalie_loss": "12",
@@ -17195,8 +17195,8 @@
               "team": "Alas. Anchorage",
               "goalie_won": "2",
               "goalie_loss": "18",
-              "goalie_tied": "0",
-              "pct": ".100",
+              "goalie_tied": "1",
+              "pct": ".119",
               "conference": null,
               "school": null
             }
@@ -17728,7 +17728,7 @@
           "short": "A/G",
           "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual/171",
           "status": "ok",
-          "total": 65,
+          "total": 64,
           "columns": [
             {
               "field": "name",
@@ -17862,8 +17862,8 @@
             },
             {
               "rank": "T9",
-              "national_rank": "T54",
-              "rank_number": 54,
+              "national_rank": "T53",
+              "rank_number": 53,
               "name": "Matteo Giampa",
               "team": "Miami (OH)",
               "cl": "Sr.",
@@ -17875,8 +17875,8 @@
             },
             {
               "rank": "T9",
-              "national_rank": "T54",
-              "rank_number": 54,
+              "national_rank": "T53",
+              "rank_number": 53,
               "name": "Marcus Nguyen",
               "team": "Omaha",
               "cl": "So.",
@@ -17893,7 +17893,7 @@
           "short": "PPG",
           "source": "https://www.ncaa.com/stats/icehockey-men/d1/current/individual/176",
           "status": "ok",
-          "total": 84,
+          "total": 85,
           "columns": [
             {
               "field": "name",
@@ -18228,18 +18228,6 @@
               "rank": "T6",
               "national_rank": "T25",
               "rank_number": 25,
-              "name": "Carmelo Crandell",
-              "team": "Colorado Col.",
-              "cl": "So.",
-              "ind_games": "16",
-              "gwg": "2",
-              "conference": "NCHC",
-              "school": "Colorado College"
-            },
-            {
-              "rank": "T6",
-              "national_rank": "T25",
-              "rank_number": 25,
               "name": "David Deputy",
               "team": "Miami (OH)",
               "cl": "So.",
@@ -18247,6 +18235,18 @@
               "gwg": "2",
               "conference": "NCHC",
               "school": "Miami"
+            },
+            {
+              "rank": "T6",
+              "national_rank": "T25",
+              "rank_number": 25,
+              "name": "Carmelo Crandell",
+              "team": "Colorado Col.",
+              "cl": "So.",
+              "ind_games": "17",
+              "gwg": "2",
+              "conference": "NCHC",
+              "school": "Colorado College"
             },
             {
               "rank": "T6",
@@ -18363,7 +18363,7 @@
               "name": "Klavs Veinbergs",
               "team": "Colorado Col.",
               "cl": "Sr.",
-              "ind_games": "20",
+              "ind_games": "21",
               "gwg": "2",
               "conference": "NCHC",
               "school": "Colorado College"
@@ -18446,14 +18446,14 @@
             },
             {
               "rank": "4",
-              "national_rank": "19",
-              "rank_number": 19,
+              "national_rank": "20",
+              "rank_number": 20,
               "name": "Jackson Unger",
               "team": "Colorado Col.",
               "cl": "So.",
-              "ga": "33",
-              "saves": "402",
-              "pct": ".924",
+              "ga": "35",
+              "saves": "417",
+              "pct": ".923",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -18642,9 +18642,9 @@
               "name": "Jackson Unger",
               "team": "Colorado Col.",
               "cl": "So.",
-              "goalie_mins": "952",
-              "ga": "33",
-              "gaavg": "2.079",
+              "goalie_mins": "1017",
+              "ga": "35",
+              "gaavg": "2.064",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -18676,8 +18676,8 @@
             },
             {
               "rank": "8",
-              "national_rank": "28",
-              "rank_number": 28,
+              "national_rank": "27",
+              "rank_number": 27,
               "name": "Tyler Krivtsov",
               "team": "Denver",
               "cl": "Jr.",
@@ -18689,8 +18689,8 @@
             },
             {
               "rank": "9",
-              "national_rank": "30",
-              "rank_number": 30,
+              "national_rank": "29",
+              "rank_number": 29,
               "name": "William Lacelle",
               "team": "Omaha",
               "cl": "Fr.",
@@ -18702,8 +18702,8 @@
             },
             {
               "rank": "10",
-              "national_rank": "37",
-              "rank_number": 37,
+              "national_rank": "36",
+              "rank_number": 36,
               "name": "William Ingemann",
               "team": "St. Thomas (MN)",
               "cl": "So.",
@@ -18715,8 +18715,8 @@
             },
             {
               "rank": "11",
-              "national_rank": "44",
-              "rank_number": 44,
+              "national_rank": "45",
+              "rank_number": 45,
               "name": "Yan Shostak",
               "team": "St. Cloud St.",
               "cl": "So.",
@@ -18776,8 +18776,8 @@
           "players": [
             {
               "rank": "1",
-              "national_rank": "T7",
-              "rank_number": 7,
+              "national_rank": "T6",
+              "rank_number": 6,
               "name": "Carl Axelsson",
               "team": "Minn. Duluth",
               "cl": "Fr.",
@@ -18790,8 +18790,8 @@
             },
             {
               "rank": "2",
-              "national_rank": "9",
-              "rank_number": 9,
+              "national_rank": "8",
+              "rank_number": 8,
               "name": "Caleb Heil",
               "team": "North Dakota",
               "cl": "Fr.",
@@ -18804,8 +18804,8 @@
             },
             {
               "rank": "3",
-              "national_rank": "11",
-              "rank_number": 11,
+              "national_rank": "10",
+              "rank_number": 10,
               "name": "Johnny Hicks",
               "team": "Denver",
               "cl": "So.",
@@ -18881,8 +18881,8 @@
               "cl": "So.",
               "goalie_won": "9",
               "goalie_loss": "6",
-              "goalie_tied": "1",
-              "pct": ".594",
+              "goalie_tied": "2",
+              "pct": ".588",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19011,12 +19011,12 @@
             },
             {
               "rank": "7",
-              "national_rank": "19",
-              "rank_number": 19,
+              "national_rank": "20",
+              "rank_number": 20,
               "team": "Colorado Col.",
-              "gm": "20",
-              "goals": "65",
-              "avg": "3.25",
+              "gm": "21",
+              "goals": "67",
+              "avg": "3.19",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19129,9 +19129,9 @@
               "national_rank": "11",
               "rank_number": 11,
               "team": "Colorado Col.",
-              "gm": "20",
-              "opp_goals": "45",
-              "avg": "2.25",
+              "gm": "21",
+              "opp_goals": "47",
+              "avg": "2.24",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19181,8 +19181,8 @@
             },
             {
               "rank": "10",
-              "national_rank": "47",
-              "rank_number": 47,
+              "national_rank": "48",
+              "rank_number": 48,
               "team": "Arizona St.",
               "gm": "20",
               "opp_goals": "67",
@@ -19274,10 +19274,10 @@
               "national_rank": "13",
               "rank_number": 13,
               "team": "Colorado Col.",
-              "gm": "20",
-              "goals": "65",
-              "opp_goals": "45",
-              "margin": "1.00",
+              "gm": "21",
+              "goals": "67",
+              "opp_goals": "47",
+              "margin": ".95",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19319,8 +19319,8 @@
             },
             {
               "rank": "9",
-              "national_rank": "37",
-              "rank_number": 37,
+              "national_rank": "36",
+              "rank_number": 36,
               "team": "St. Thomas (MN)",
               "gm": "18",
               "goals": "45",
@@ -19458,12 +19458,12 @@
             },
             {
               "rank": "9",
-              "national_rank": "T38",
-              "rank_number": 38,
+              "national_rank": "35",
+              "rank_number": 35,
               "team": "Colorado Col.",
-              "ppg": "11",
-              "ppa": "60",
-              "pct": ".183",
+              "ppg": "12",
+              "ppa": "62",
+              "pct": ".194",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19551,8 +19551,8 @@
             },
             {
               "rank": "5",
-              "national_rank": "14",
-              "rank_number": 14,
+              "national_rank": "15",
+              "rank_number": 15,
               "team": "North Dakota",
               "opp_ppg": "7",
               "opp_pp_att": "48",
@@ -19562,12 +19562,12 @@
             },
             {
               "rank": "6",
-              "national_rank": "18",
-              "rank_number": 18,
+              "national_rank": "19",
+              "rank_number": 19,
               "team": "Colorado Col.",
-              "opp_ppg": "11",
-              "opp_pp_att": "68",
-              "pct": ".838",
+              "opp_ppg": "12",
+              "opp_pp_att": "70",
+              "pct": ".829",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19655,8 +19655,8 @@
             },
             {
               "rank": "2",
-              "national_rank": "24",
-              "rank_number": 24,
+              "national_rank": "23",
+              "rank_number": 23,
               "team": "Miami (OH)",
               "gm": "18",
               "tm_pen_min": "197",
@@ -19691,9 +19691,9 @@
               "national_rank": "36",
               "rank_number": 36,
               "team": "Colorado Col.",
-              "gm": "20",
-              "tm_pen_min": "189",
-              "avg": "9.45",
+              "gm": "21",
+              "tm_pen_min": "197",
+              "avg": "9.38",
               "conference": "NCHC",
               "school": "Colorado College"
             },
@@ -19811,6 +19811,18 @@
               "rank": "3",
               "national_rank": "9",
               "rank_number": 9,
+              "team": "Colorado Col.",
+              "gm": "21",
+              "fo_won": "672",
+              "fo_lost": "576",
+              "pct": ".538",
+              "conference": "NCHC",
+              "school": "Colorado College"
+            },
+            {
+              "rank": "4",
+              "national_rank": "10",
+              "rank_number": 10,
               "team": "St. Cloud St.",
               "gm": "18",
               "fo_won": "568",
@@ -19820,21 +19832,9 @@
               "school": "St. Cloud State"
             },
             {
-              "rank": "4",
-              "national_rank": "13",
-              "rank_number": 13,
-              "team": "Colorado Col.",
-              "gm": "20",
-              "fo_won": "640",
-              "fo_lost": "559",
-              "pct": ".534",
-              "conference": "NCHC",
-              "school": "Colorado College"
-            },
-            {
               "rank": "5",
-              "national_rank": "16",
-              "rank_number": 16,
+              "national_rank": "15",
+              "rank_number": 15,
               "team": "Arizona St.",
               "gm": "20",
               "fo_won": "667",
@@ -20013,15 +20013,15 @@
               "team": "Colorado Col.",
               "goalie_won": "11",
               "goalie_loss": "8",
-              "goalie_tied": "1",
-              "pct": ".575",
+              "goalie_tied": "2",
+              "pct": ".571",
               "conference": "NCHC",
               "school": "Colorado College"
             },
             {
               "rank": "8",
-              "national_rank": "T29",
-              "rank_number": 29,
+              "national_rank": "T28",
+              "rank_number": 28,
               "team": "Arizona St.",
               "goalie_won": "10",
               "goalie_loss": "9",
@@ -20044,8 +20044,8 @@
             },
             {
               "rank": "10",
-              "national_rank": "55",
-              "rank_number": 55,
+              "national_rank": "56",
+              "rank_number": 56,
               "team": "St. Cloud St.",
               "goalie_won": "4",
               "goalie_loss": "11",

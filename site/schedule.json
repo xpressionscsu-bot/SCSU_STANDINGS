@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T22:31:16Z",
+  "generated_at": "2027-01-01T21:09:22Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "sports": [
     {
       "key": "baseball",
@@ -1056,7 +1056,7 @@
           "final": false,
           "date_iso": "2027-01-02",
           "is_today": false,
-          "day_label": ""
+          "day_label": "Tomorrow"
         },
         {
           "date": "January 8",
@@ -1504,8 +1504,8 @@
           "gender": "men",
           "final": false,
           "date_iso": "2027-01-01",
-          "is_today": false,
-          "day_label": "Tomorrow"
+          "is_today": true,
+          "day_label": "Today"
         },
         {
           "date": "January 2",
@@ -1527,7 +1527,7 @@
           "final": false,
           "date_iso": "2027-01-02",
           "is_today": false,
-          "day_label": ""
+          "day_label": "Tomorrow"
         },
         {
           "date": "January 8",
@@ -1993,9 +1993,9 @@
         }
       ],
       "next_home_game": {
-        "date": "January 1",
-        "time": "7:00 PM",
-        "start": "2027-01-01T19:00:00-06:00",
+        "date": "January 2",
+        "time": "6:00 PM",
+        "start": "2027-01-02T18:00:00-06:00",
         "type": "game",
         "location": "home",
         "opponent": "Alaska",
@@ -2010,7 +2010,7 @@
         "sport_key": "mens-ice-hockey",
         "gender": "men",
         "final": false,
-        "date_iso": "2027-01-01",
+        "date_iso": "2027-01-02",
         "is_today": false,
         "day_label": "Tomorrow",
         "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
@@ -2359,7 +2359,7 @@
           "final": false,
           "date_iso": "2027-01-02",
           "is_today": false,
-          "day_label": ""
+          "day_label": "Tomorrow"
         },
         {
           "date": "January 8",
@@ -4119,8 +4119,8 @@
       "gender": "men",
       "final": false,
       "date_iso": "2027-01-01",
-      "is_today": false,
-      "day_label": "Tomorrow"
+      "is_today": true,
+      "day_label": "Today"
     },
     {
       "date": "January 2",
@@ -4142,7 +4142,7 @@
       "final": false,
       "date_iso": "2027-01-02",
       "is_today": false,
-      "day_label": ""
+      "day_label": "Tomorrow"
     },
     {
       "date": "January 8",
@@ -5159,9 +5159,9 @@
   ],
   "next_home_games": {
     "mens-ice-hockey": {
-      "date": "January 1",
-      "time": "7:00 PM",
-      "start": "2027-01-01T19:00:00-06:00",
+      "date": "January 2",
+      "time": "6:00 PM",
+      "start": "2027-01-02T18:00:00-06:00",
       "type": "game",
       "location": "home",
       "opponent": "Alaska",
@@ -5176,7 +5176,7 @@
       "sport_key": "mens-ice-hockey",
       "gender": "men",
       "final": false,
-      "date_iso": "2027-01-01",
+      "date_iso": "2027-01-02",
       "is_today": false,
       "day_label": "Tomorrow",
       "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UAF.png"
@@ -5346,12 +5346,6 @@
   "hockey_next_home_games": {
     "mens-hockey": [
       {
-        "date": "JAN 1",
-        "time": "@ 7:00 PM",
-        "team": "ALASKA FAIRBANKS",
-        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\ALASKA FAIRBANKS.png"
-      },
-      {
         "date": "JAN 2",
         "time": "@ 6:00 PM",
         "team": "ALASKA FAIRBANKS",
@@ -5360,6 +5354,12 @@
       {
         "date": "JAN 15",
         "time": "@ 7:00 PM",
+        "team": "MIAMI",
+        "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MIAMI.png"
+      },
+      {
+        "date": "JAN 16",
+        "time": "@ 6:00 PM",
         "team": "MIAMI",
         "logo": "D:\\HOCKEY\\Images\\TEAM LOGO\\MIAMI.png"
       }
