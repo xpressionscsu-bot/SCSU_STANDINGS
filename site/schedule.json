@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:09:22Z",
+  "generated_at": "2027-01-01T21:15:29Z",
   "source": "https://scsuhuskies.com/calendar",
   "status": "ok",
   "timezone": "America/Chicago",
@@ -484,7 +484,7 @@
           "opponent": "Southwest Minnesota State",
           "team": "Southwest Minnesota State Mustangs",
           "nickname": "Mustangs",
-          "tricode": "SMS",
+          "tricode": "SMSU",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -506,7 +506,7 @@
           "opponent": "Southwest Minnesota State",
           "team": "Southwest Minnesota State Mustangs",
           "nickname": "Mustangs",
-          "tricode": "SMS",
+          "tricode": "SMSU",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -528,7 +528,7 @@
           "opponent": "Southwest Minnesota State",
           "team": "Southwest Minnesota State Mustangs",
           "nickname": "Mustangs",
-          "tricode": "SMS",
+          "tricode": "SMSU",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -902,7 +902,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -924,7 +924,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "Joe Faber Field",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -946,7 +946,7 @@
           "opponent": "UMary",
           "team": "University of Mary Marauders",
           "nickname": "Marauders",
-          "tricode": "UMY",
+          "tricode": "UMARY",
           "venue": "",
           "city": "Bismarck, N.D.",
           "home": false,
@@ -968,7 +968,7 @@
           "opponent": "UMary",
           "team": "University of Mary Marauders",
           "nickname": "Marauders",
-          "tricode": "UMY",
+          "tricode": "UMARY",
           "venue": "",
           "city": "Bismarck, N.D.",
           "home": false,
@@ -1045,7 +1045,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "",
           "city": "Mankato, Minn.",
           "home": false,
@@ -1067,7 +1067,7 @@
           "opponent": "UMary",
           "team": "University of Mary Marauders",
           "nickname": "Marauders",
-          "tricode": "UMY",
+          "tricode": "UMARY",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -1243,7 +1243,7 @@
           "opponent": "Southwest Minnesota State",
           "team": "Southwest Minnesota State Mustangs",
           "nickname": "Mustangs",
-          "tricode": "SMS",
+          "tricode": "SMSU",
           "venue": "",
           "city": "Marshall, Minn.",
           "home": false,
@@ -1442,7 +1442,7 @@
         "opponent": "UMary",
         "team": "University of Mary Marauders",
         "nickname": "Marauders",
-        "tricode": "UMY",
+        "tricode": "UMARY",
         "venue": "Halenbeck Hall",
         "city": "St. Cloud, Minn.",
         "home": true,
@@ -1454,7 +1454,7 @@
         "date_iso": "2027-01-08",
         "is_today": false,
         "day_label": "",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMY.png"
+        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMARY.png"
       }
     },
     {
@@ -1626,7 +1626,7 @@
           "opponent": "Colorado College",
           "team": "Colorado College Tigers",
           "nickname": "Tigers",
-          "tricode": "CCO",
+          "tricode": "CC",
           "venue": "",
           "city": "Ed Robson Arena | Colorado Springs, Colo.",
           "home": false,
@@ -1648,7 +1648,7 @@
           "opponent": "Colorado College",
           "team": "Colorado College Tigers",
           "nickname": "Tigers",
-          "tricode": "CCO",
+          "tricode": "CC",
           "venue": "",
           "city": "Ed Robson Arena | Colorado Springs, Colo.",
           "home": false,
@@ -2348,7 +2348,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "",
           "city": "Mankato, Minn.",
           "home": false,
@@ -2370,7 +2370,7 @@
           "opponent": "UMary",
           "team": "University of Mary Marauders",
           "nickname": "Marauders",
-          "tricode": "UMY",
+          "tricode": "UMARY",
           "venue": "Halenbeck Hall",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -2546,7 +2546,7 @@
           "opponent": "Southwest Minnesota State",
           "team": "Southwest Minnesota State Mustangs",
           "nickname": "Mustangs",
-          "tricode": "SMS",
+          "tricode": "SMSU",
           "venue": "",
           "city": "Marshall, Minn.",
           "home": false,
@@ -2723,7 +2723,7 @@
         "opponent": "UMary",
         "team": "University of Mary Marauders",
         "nickname": "Marauders",
-        "tricode": "UMY",
+        "tricode": "UMARY",
         "venue": "Halenbeck Hall",
         "city": "St. Cloud, Minn.",
         "home": true,
@@ -2735,7 +2735,7 @@
         "date_iso": "2027-01-08",
         "is_today": false,
         "day_label": "",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMY.png"
+        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMARY.png"
       }
     },
     {
@@ -2775,7 +2775,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -2797,7 +2797,7 @@
           "opponent": "Minnesota State",
           "team": "Minnesota State Mavericks",
           "nickname": "Mavericks",
-          "tricode": "MNS",
+          "tricode": "MSU",
           "venue": "Herb Brooks National Hockey Center",
           "city": "St. Cloud, Minn.",
           "home": true,
@@ -3150,7 +3150,7 @@
         "opponent": "Minnesota State",
         "team": "Minnesota State Mavericks",
         "nickname": "Mavericks",
-        "tricode": "MNS",
+        "tricode": "MSU",
         "venue": "Herb Brooks National Hockey Center",
         "city": "St. Cloud, Minn.",
         "home": true,
@@ -3162,7 +3162,7 @@
         "date_iso": "2027-01-08",
         "is_today": false,
         "day_label": "",
-        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MNS.png"
+        "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MSU.png"
       }
     },
     {
@@ -3884,7 +3884,7 @@
           "opponent": "UMary",
           "team": "University of Mary Marauders",
           "nickname": "Marauders",
-          "tricode": "UMY",
+          "tricode": "UMARY",
           "venue": "",
           "city": "Bismarck, N.D.",
           "home": false,
@@ -4153,7 +4153,7 @@
       "opponent": "UMary",
       "team": "University of Mary Marauders",
       "nickname": "Marauders",
-      "tricode": "UMY",
+      "tricode": "UMARY",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4175,7 +4175,7 @@
       "opponent": "Minnesota State",
       "team": "Minnesota State Mavericks",
       "nickname": "Mavericks",
-      "tricode": "MNS",
+      "tricode": "MSU",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4197,7 +4197,7 @@
       "opponent": "UMary",
       "team": "University of Mary Marauders",
       "nickname": "Marauders",
-      "tricode": "UMY",
+      "tricode": "UMARY",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4219,7 +4219,7 @@
       "opponent": "Minnesota State",
       "team": "Minnesota State Mavericks",
       "nickname": "Mavericks",
-      "tricode": "MNS",
+      "tricode": "MSU",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4923,7 +4923,7 @@
       "opponent": "Southwest Minnesota State",
       "team": "Southwest Minnesota State Mustangs",
       "nickname": "Mustangs",
-      "tricode": "SMS",
+      "tricode": "SMSU",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4945,7 +4945,7 @@
       "opponent": "Southwest Minnesota State",
       "team": "Southwest Minnesota State Mustangs",
       "nickname": "Mustangs",
-      "tricode": "SMS",
+      "tricode": "SMSU",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -4967,7 +4967,7 @@
       "opponent": "Southwest Minnesota State",
       "team": "Southwest Minnesota State Mustangs",
       "nickname": "Mustangs",
-      "tricode": "SMS",
+      "tricode": "SMSU",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5121,7 +5121,7 @@
       "opponent": "Minnesota State",
       "team": "Minnesota State Mavericks",
       "nickname": "Mavericks",
-      "tricode": "MNS",
+      "tricode": "MSU",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5143,7 +5143,7 @@
       "opponent": "Minnesota State",
       "team": "Minnesota State Mavericks",
       "nickname": "Mavericks",
-      "tricode": "MNS",
+      "tricode": "MSU",
       "venue": "Joe Faber Field",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5190,7 +5190,7 @@
       "opponent": "UMary",
       "team": "University of Mary Marauders",
       "nickname": "Marauders",
-      "tricode": "UMY",
+      "tricode": "UMARY",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5202,7 +5202,7 @@
       "date_iso": "2027-01-08",
       "is_today": false,
       "day_label": "",
-      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMY.png"
+      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMARY.png"
     },
     "womens-ice-hockey": {
       "date": "January 8",
@@ -5213,7 +5213,7 @@
       "opponent": "Minnesota State",
       "team": "Minnesota State Mavericks",
       "nickname": "Mavericks",
-      "tricode": "MNS",
+      "tricode": "MSU",
       "venue": "Herb Brooks National Hockey Center",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5225,7 +5225,7 @@
       "date_iso": "2027-01-08",
       "is_today": false,
       "day_label": "",
-      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MNS.png"
+      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\MSU.png"
     },
     "womens-basketball": {
       "date": "January 8",
@@ -5236,7 +5236,7 @@
       "opponent": "UMary",
       "team": "University of Mary Marauders",
       "nickname": "Marauders",
-      "tricode": "UMY",
+      "tricode": "UMARY",
       "venue": "Halenbeck Hall",
       "city": "St. Cloud, Minn.",
       "home": true,
@@ -5248,7 +5248,7 @@
       "date_iso": "2027-01-08",
       "is_today": false,
       "day_label": "",
-      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMY.png"
+      "next_game_logo": "D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\UMARY.png"
     },
     "wrestling": {
       "date": "January 17",
@@ -5419,7 +5419,7 @@
         "baseball"
       ]
     },
-    "CCO": {
+    "CC": {
       "name": "Colorado College",
       "school": "Colorado College",
       "nickname": "Tigers",
@@ -5499,7 +5499,17 @@
         "baseball"
       ]
     },
-    "MNS": {
+    "MSM": {
+      "name": "MSU Moorhead",
+      "school": "Minnesota State Moorhead",
+      "nickname": "Dragons",
+      "team": "Minnesota State Moorhead Dragons",
+      "sports": [
+        "mens-basketball",
+        "womens-basketball"
+      ]
+    },
+    "MSU": {
       "name": "Minnesota State",
       "school": "Minnesota State",
       "nickname": "Mavericks",
@@ -5509,16 +5519,6 @@
         "womens-basketball",
         "womens-ice-hockey",
         "baseball"
-      ]
-    },
-    "MSM": {
-      "name": "MSU Moorhead",
-      "school": "Minnesota State Moorhead",
-      "nickname": "Dragons",
-      "team": "Minnesota State Moorhead Dragons",
-      "sports": [
-        "mens-basketball",
-        "womens-basketball"
       ]
     },
     "NSU": {
@@ -5560,7 +5560,7 @@
         "baseball"
       ]
     },
-    "SMS": {
+    "SMSU": {
       "name": "Southwest Minnesota State",
       "school": "Southwest Minnesota State",
       "nickname": "Mustangs",
@@ -5589,6 +5589,18 @@
         "baseball"
       ]
     },
+    "UMARY": {
+      "name": "UMary",
+      "school": "University of Mary",
+      "nickname": "Marauders",
+      "team": "University of Mary Marauders",
+      "sports": [
+        "mens-basketball",
+        "womens-basketball",
+        "wrestling",
+        "baseball"
+      ]
+    },
     "UMC": {
       "name": "Minnesota Crookston",
       "school": "Minnesota Crookston",
@@ -5609,18 +5621,6 @@
         "mens-basketball",
         "womens-basketball",
         "womens-ice-hockey",
-        "baseball"
-      ]
-    },
-    "UMY": {
-      "name": "UMary",
-      "school": "University of Mary",
-      "nickname": "Marauders",
-      "team": "University of Mary Marauders",
-      "sports": [
-        "mens-basketball",
-        "womens-basketball",
-        "wrestling",
         "baseball"
       ]
     },
