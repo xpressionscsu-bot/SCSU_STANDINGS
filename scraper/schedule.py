@@ -70,7 +70,7 @@ HOME_CITY = "St. Cloud, Minn."
 TEAMS = {
     # NCHC / men's hockey
     "Alaska": ("Alaska Fairbanks", "Nanooks", "UAF"),
-    "Colorado College": ("Colorado College", "Tigers", "CC"),
+    "Colorado College": ("Colorado College", "Tigers", "CCO"),
     "Denver": ("Denver", "Pioneers", "DEN"),
     "Miami": ("Miami (Ohio)", "RedHawks", "MIA"),
     "Omaha": ("Omaha", "Mavericks", "UNO"),
@@ -84,7 +84,7 @@ TEAMS = {
     "Lindenwood": ("Lindenwood", "Lions", "LIN"),
     # Shared
     "St. Thomas": ("St. Thomas", "Tommies", "UST"),
-    "Minnesota State": ("Minnesota State", "Mavericks", "MSU"),
+    "Minnesota State": ("Minnesota State", "Mavericks", "MNS"),
     "Minnesota Duluth": ("Minnesota Duluth", "Bulldogs", "UMD"),
     "Bemidji State": ("Bemidji State", "Beavers", "BSU"),
     # NSIC and other opponents
@@ -96,8 +96,8 @@ TEAMS = {
     "MSU Moorhead": ("Minnesota State Moorhead", "Dragons", "MSM"),
     "Northern State": ("Northern State", "Wolves", "NSU"),
     "Sioux Falls": ("Sioux Falls", "Cougars", "USF"),
-    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs", "SMSU"),
-    "UMary": ("University of Mary", "Marauders", "UMARY"),
+    "Southwest Minnesota State": ("Southwest Minnesota State", "Mustangs", "SMS"),
+    "UMary": ("University of Mary", "Marauders", "UMY"),
     "Wayne State": ("Wayne State (Neb.)", "Wildcats", "WSC"),
     "Winona State": ("Winona State", "Warriors", "WSU"),
     "Upper Iowa": ("Upper Iowa", "Peacocks", "UIU"),
@@ -518,6 +518,15 @@ def next_game_logo(game):
     return f"D:\\HOCKEY\\Images\\NEXT GAME\\LOGOS\\{code}.png"
 
 
+def team_color(game):
+    """Path to the team-color image, named by school in capitals."""
+    if not game.get("team"):
+        return ""
+    name = game["team"][: -len(game["nickname"])].strip()
+    name = re.sub(r"\s*\(.*?\)", "", name).upper()
+    return f"D:\\HOCKEY\\Images\\TEAM COLORS\\{name}.png"
+
+
 def build_schedule(games):
     today_date = dt.datetime.now(TZ).date()
     by_sport = {}
@@ -618,7 +627,13 @@ def build_schedule(games):
         return None
 
     def with_logo(g):
-        return None if g is None else {**g, "next_game_logo": next_game_logo(g)}
+        if g is None:
+            return None
+        return {
+            **g,
+            "next_game_logo": next_game_logo(g),
+            "team_color": team_color(g),
+        }
 
     for sport in sports:
         sport["next_home_game"] = with_logo(first(
